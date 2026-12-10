@@ -6,8 +6,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-01,MCP & tool use,14.0,14.0,0.25455
 2026-01-01,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-01-01,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-01-01,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-01,"Courses, books & guides",0.0,0.0,0.0
+2026-01-01,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-01,Other AI apps,0.0,0.0,0.0
 2026-01-01,Mobile & desktop apps,3.0,3.0,0.05455
 2026-01-01,"Media, music & creative",10.0,10.0,0.18182
@@ -32,8 +32,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-02,MCP & tool use,0.0,7.0,0.12727
 2026-01-02,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-01-02,"Infra, cloud & self-hosting",8.0,4.0,0.07273
-2026-01-02,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-02,"Courses, books & guides",0.0,0.0,0.0
+2026-01-02,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-02,Other AI apps,0.0,0.0,0.0
 2026-01-02,Mobile & desktop apps,12.0,7.5,0.13636
 2026-01-02,"Media, music & creative",6.0,8.0,0.14545
@@ -58,8 +58,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-03,MCP & tool use,0.0,4.66667,0.08537
 2026-01-03,"CLI, editors & dev workflow",4.0,1.33333,0.02439
 2026-01-03,"Infra, cloud & self-hosting",5.0,4.33333,0.07927
-2026-01-03,"Systems, networking & hardware",2.0,0.66667,0.0122
 2026-01-03,"Courses, books & guides",6.0,2.0,0.03659
+2026-01-03,"Systems, networking & hardware",2.0,0.66667,0.0122
 2026-01-03,Other AI apps,0.0,0.0,0.0
 2026-01-03,Mobile & desktop apps,10.0,8.33333,0.15244
 2026-01-03,"Media, music & creative",0.0,5.33333,0.09756
@@ -84,8 +84,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-04,MCP & tool use,0.0,3.5,0.06481
 2026-01-04,"CLI, editors & dev workflow",0.0,1.0,0.01852
 2026-01-04,"Infra, cloud & self-hosting",10.0,5.75,0.10648
-2026-01-04,"Systems, networking & hardware",4.0,1.5,0.02778
 2026-01-04,"Courses, books & guides",0.0,1.5,0.02778
+2026-01-04,"Systems, networking & hardware",4.0,1.5,0.02778
 2026-01-04,Other AI apps,0.0,0.0,0.0
 2026-01-04,Mobile & desktop apps,6.0,7.75,0.14352
 2026-01-04,"Media, music & creative",3.0,4.75,0.08796
@@ -110,8 +110,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-05,MCP & tool use,0.0,2.8,0.05166
 2026-01-05,"CLI, editors & dev workflow",0.0,0.8,0.01476
 2026-01-05,"Infra, cloud & self-hosting",6.0,5.8,0.10701
-2026-01-05,"Systems, networking & hardware",0.0,1.2,0.02214
 2026-01-05,"Courses, books & guides",0.0,1.2,0.02214
+2026-01-05,"Systems, networking & hardware",0.0,1.2,0.02214
 2026-01-05,Other AI apps,5.0,1.0,0.01845
 2026-01-05,Mobile & desktop apps,9.0,8.0,0.1476
 2026-01-05,"Media, music & creative",0.0,3.8,0.07011
@@ -136,8 +136,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-06,MCP & tool use,0.0,2.33333,0.04294
 2026-01-06,"CLI, editors & dev workflow",0.0,0.66667,0.01227
 2026-01-06,"Infra, cloud & self-hosting",9.0,6.33333,0.11656
-2026-01-06,"Systems, networking & hardware",2.0,1.33333,0.02454
 2026-01-06,"Courses, books & guides",0.0,1.0,0.0184
+2026-01-06,"Systems, networking & hardware",2.0,1.33333,0.02454
 2026-01-06,Other AI apps,10.0,2.5,0.04601
 2026-01-06,Mobile & desktop apps,0.0,6.66667,0.1227
 2026-01-06,"Media, music & creative",0.0,3.16667,0.05828
@@ -162,8 +162,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-07,MCP & tool use,0.0,2.0,0.03675
 2026-01-07,"CLI, editors & dev workflow",0.0,0.57143,0.0105
 2026-01-07,"Infra, cloud & self-hosting",0.0,5.42857,0.09974
-2026-01-07,"Systems, networking & hardware",10.0,2.57143,0.04724
 2026-01-07,"Courses, books & guides",6.0,1.71429,0.0315
+2026-01-07,"Systems, networking & hardware",10.0,2.57143,0.04724
 2026-01-07,Other AI apps,0.0,2.14286,0.03937
 2026-01-07,Mobile & desktop apps,8.0,6.85714,0.12598
 2026-01-07,"Media, music & creative",0.0,2.71429,0.04987
@@ -188,8 +188,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-08,MCP & tool use,5.0,0.71429,0.01312
 2026-01-08,"CLI, editors & dev workflow",0.0,0.57143,0.0105
 2026-01-08,"Infra, cloud & self-hosting",0.0,5.42857,0.09974
-2026-01-08,"Systems, networking & hardware",15.0,4.71429,0.08661
 2026-01-08,"Courses, books & guides",1.0,1.85714,0.03412
+2026-01-08,"Systems, networking & hardware",15.0,4.71429,0.08661
 2026-01-08,Other AI apps,0.0,2.14286,0.03937
 2026-01-08,Mobile & desktop apps,7.0,7.42857,0.13648
 2026-01-08,"Media, music & creative",0.0,1.28571,0.02362
@@ -214,8 +214,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-09,MCP & tool use,10.0,2.14286,0.03937
 2026-01-09,"CLI, editors & dev workflow",0.0,0.57143,0.0105
 2026-01-09,"Infra, cloud & self-hosting",4.0,4.85714,0.08924
-2026-01-09,"Systems, networking & hardware",15.0,6.85714,0.12598
 2026-01-09,"Courses, books & guides",0.0,1.85714,0.03412
+2026-01-09,"Systems, networking & hardware",15.0,6.85714,0.12598
 2026-01-09,Other AI apps,0.0,2.14286,0.03937
 2026-01-09,Mobile & desktop apps,0.0,5.71429,0.10499
 2026-01-09,"Media, music & creative",0.0,0.42857,0.00787
@@ -240,8 +240,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-10,MCP & tool use,10.0,3.57143,0.06545
 2026-01-10,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-01-10,"Infra, cloud & self-hosting",5.0,4.85714,0.08901
-2026-01-10,"Systems, networking & hardware",2.0,6.85714,0.12565
 2026-01-10,"Courses, books & guides",0.0,1.0,0.01832
+2026-01-10,"Systems, networking & hardware",2.0,6.85714,0.12565
 2026-01-10,Other AI apps,0.0,2.14286,0.03927
 2026-01-10,Mobile & desktop apps,0.0,4.28571,0.07853
 2026-01-10,"Media, music & creative",0.0,0.42857,0.00785
@@ -266,8 +266,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-11,MCP & tool use,9.0,4.85714,0.08831
 2026-01-11,"CLI, editors & dev workflow",1.0,0.14286,0.0026
 2026-01-11,"Infra, cloud & self-hosting",6.0,4.28571,0.07792
-2026-01-11,"Systems, networking & hardware",5.0,7.0,0.12727
 2026-01-11,"Courses, books & guides",0.0,1.0,0.01818
+2026-01-11,"Systems, networking & hardware",5.0,7.0,0.12727
 2026-01-11,Other AI apps,0.0,2.14286,0.03896
 2026-01-11,Mobile & desktop apps,0.0,3.42857,0.06234
 2026-01-11,"Media, music & creative",0.0,0.0,0.0
@@ -292,8 +292,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-12,MCP & tool use,0.0,4.85714,0.08831
 2026-01-12,"CLI, editors & dev workflow",0.0,0.14286,0.0026
 2026-01-12,"Infra, cloud & self-hosting",0.0,3.42857,0.06234
-2026-01-12,"Systems, networking & hardware",0.0,7.0,0.12727
 2026-01-12,"Courses, books & guides",2.0,1.28571,0.02338
+2026-01-12,"Systems, networking & hardware",0.0,7.0,0.12727
 2026-01-12,Other AI apps,3.0,1.85714,0.03377
 2026-01-12,Mobile & desktop apps,0.0,2.14286,0.03896
 2026-01-12,"Media, music & creative",0.0,0.0,0.0
@@ -318,8 +318,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-13,MCP & tool use,0.0,4.85714,0.08831
 2026-01-13,"CLI, editors & dev workflow",1.0,0.28571,0.00519
 2026-01-13,"Infra, cloud & self-hosting",0.0,2.14286,0.03896
-2026-01-13,"Systems, networking & hardware",10.0,8.14286,0.14805
 2026-01-13,"Courses, books & guides",2.0,1.57143,0.02857
+2026-01-13,"Systems, networking & hardware",10.0,8.14286,0.14805
 2026-01-13,Other AI apps,0.0,0.42857,0.00779
 2026-01-13,Mobile & desktop apps,0.0,2.14286,0.03896
 2026-01-13,"Media, music & creative",6.0,0.85714,0.01558
@@ -344,8 +344,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-14,MCP & tool use,0.0,4.85714,0.08854
 2026-01-14,"CLI, editors & dev workflow",9.0,1.57143,0.02865
 2026-01-14,"Infra, cloud & self-hosting",0.0,2.14286,0.03906
-2026-01-14,"Systems, networking & hardware",0.0,6.71429,0.1224
 2026-01-14,"Courses, books & guides",10.0,2.14286,0.03906
+2026-01-14,"Systems, networking & hardware",0.0,6.71429,0.1224
 2026-01-14,Other AI apps,0.0,0.42857,0.00781
 2026-01-14,Mobile & desktop apps,0.0,1.0,0.01823
 2026-01-14,"Media, music & creative",0.0,0.85714,0.01562
@@ -370,8 +370,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-15,MCP & tool use,6.0,5.0,0.09259
 2026-01-15,"CLI, editors & dev workflow",0.0,1.57143,0.0291
 2026-01-15,"Infra, cloud & self-hosting",12.0,3.85714,0.07143
-2026-01-15,"Systems, networking & hardware",0.0,4.57143,0.08466
 2026-01-15,"Courses, books & guides",0.0,2.0,0.03704
+2026-01-15,"Systems, networking & hardware",0.0,4.57143,0.08466
 2026-01-15,Other AI apps,0.0,0.42857,0.00794
 2026-01-15,Mobile & desktop apps,5.0,0.71429,0.01323
 2026-01-15,"Media, music & creative",0.0,0.85714,0.01587
@@ -396,8 +396,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-16,MCP & tool use,0.0,3.57143,0.06614
 2026-01-16,"CLI, editors & dev workflow",6.0,2.42857,0.04497
 2026-01-16,"Infra, cloud & self-hosting",0.0,3.28571,0.06085
-2026-01-16,"Systems, networking & hardware",0.0,2.42857,0.04497
 2026-01-16,"Courses, books & guides",0.0,2.0,0.03704
+2026-01-16,"Systems, networking & hardware",0.0,2.42857,0.04497
 2026-01-16,Other AI apps,0.0,0.42857,0.00794
 2026-01-16,Mobile & desktop apps,0.0,0.71429,0.01323
 2026-01-16,"Media, music & creative",3.0,1.28571,0.02381
@@ -422,8 +422,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-17,MCP & tool use,0.0,2.14286,0.03979
 2026-01-17,"CLI, editors & dev workflow",9.0,3.71429,0.06897
 2026-01-17,"Infra, cloud & self-hosting",0.0,2.57143,0.04775
-2026-01-17,"Systems, networking & hardware",0.0,2.14286,0.03979
 2026-01-17,"Courses, books & guides",0.0,2.0,0.03714
+2026-01-17,"Systems, networking & hardware",0.0,2.14286,0.03979
 2026-01-17,Other AI apps,0.0,0.42857,0.00796
 2026-01-17,Mobile & desktop apps,0.0,0.71429,0.01326
 2026-01-17,"Media, music & creative",0.0,1.28571,0.02387
@@ -448,8 +448,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-18,MCP & tool use,0.0,0.85714,0.01657
 2026-01-18,"CLI, editors & dev workflow",0.0,3.57143,0.06906
 2026-01-18,"Infra, cloud & self-hosting",0.0,1.71429,0.03315
-2026-01-18,"Systems, networking & hardware",0.0,1.42857,0.02762
 2026-01-18,"Courses, books & guides",0.0,2.0,0.03867
+2026-01-18,"Systems, networking & hardware",0.0,1.42857,0.02762
 2026-01-18,Other AI apps,0.0,0.42857,0.00829
 2026-01-18,Mobile & desktop apps,0.0,0.71429,0.01381
 2026-01-18,"Media, music & creative",0.0,1.28571,0.02486
@@ -474,8 +474,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-19,MCP & tool use,0.0,0.85714,0.01662
 2026-01-19,"CLI, editors & dev workflow",9.0,4.85714,0.09418
 2026-01-19,"Infra, cloud & self-hosting",0.0,1.71429,0.03324
-2026-01-19,"Systems, networking & hardware",0.0,1.42857,0.0277
 2026-01-19,"Courses, books & guides",0.0,1.71429,0.03324
+2026-01-19,"Systems, networking & hardware",0.0,1.42857,0.0277
 2026-01-19,Other AI apps,0.0,0.0,0.0
 2026-01-19,Mobile & desktop apps,0.0,0.71429,0.01385
 2026-01-19,"Media, music & creative",4.0,1.85714,0.03601
@@ -500,8 +500,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-20,MCP & tool use,12.0,2.57143,0.05028
 2026-01-20,"CLI, editors & dev workflow",0.0,4.71429,0.09218
 2026-01-20,"Infra, cloud & self-hosting",0.0,1.71429,0.03352
-2026-01-20,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-20,"Courses, books & guides",0.0,1.42857,0.02793
+2026-01-20,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-20,Other AI apps,0.0,0.0,0.0
 2026-01-20,Mobile & desktop apps,3.0,1.14286,0.02235
 2026-01-20,"Media, music & creative",0.0,1.0,0.01955
@@ -526,8 +526,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-21,MCP & tool use,0.0,2.57143,0.05099
 2026-01-21,"CLI, editors & dev workflow",6.0,4.28571,0.08499
 2026-01-21,"Infra, cloud & self-hosting",0.0,1.71429,0.03399
-2026-01-21,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-21,"Courses, books & guides",0.0,0.0,0.0
+2026-01-21,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-21,Other AI apps,0.0,0.0,0.0
 2026-01-21,Mobile & desktop apps,4.0,1.71429,0.03399
 2026-01-21,"Media, music & creative",7.0,2.0,0.03966
@@ -552,8 +552,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-22,MCP & tool use,0.0,1.71429,0.03371
 2026-01-22,"CLI, editors & dev workflow",0.0,4.28571,0.08427
 2026-01-22,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-01-22,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-22,"Courses, books & guides",4.0,0.57143,0.01124
+2026-01-22,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-22,Other AI apps,0.0,0.0,0.0
 2026-01-22,Mobile & desktop apps,0.0,1.0,0.01966
 2026-01-22,"Media, music & creative",0.0,2.0,0.03933
@@ -578,8 +578,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-23,MCP & tool use,0.0,1.71429,0.03371
 2026-01-23,"CLI, editors & dev workflow",0.0,3.42857,0.06742
 2026-01-23,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-01-23,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-23,"Courses, books & guides",2.0,0.85714,0.01685
+2026-01-23,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-23,Other AI apps,0.0,0.0,0.0
 2026-01-23,Mobile & desktop apps,0.0,1.0,0.01966
 2026-01-23,"Media, music & creative",1.0,1.71429,0.03371
@@ -604,8 +604,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-24,MCP & tool use,6.0,2.57143,0.05042
 2026-01-24,"CLI, editors & dev workflow",0.0,2.14286,0.04202
 2026-01-24,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-01-24,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-24,"Courses, books & guides",5.0,1.57143,0.03081
+2026-01-24,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-24,Other AI apps,9.0,1.28571,0.02521
 2026-01-24,Mobile & desktop apps,0.0,1.0,0.01961
 2026-01-24,"Media, music & creative",0.0,1.71429,0.03361
@@ -630,8 +630,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-25,MCP & tool use,15.0,4.71429,0.08871
 2026-01-25,"CLI, editors & dev workflow",0.0,2.14286,0.04032
 2026-01-25,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-01-25,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-25,"Courses, books & guides",0.0,1.57143,0.02957
+2026-01-25,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-25,Other AI apps,3.0,1.71429,0.03226
 2026-01-25,Mobile & desktop apps,0.0,1.0,0.01882
 2026-01-25,"Media, music & creative",2.0,2.0,0.03763
@@ -656,8 +656,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-26,MCP & tool use,6.0,5.57143,0.10484
 2026-01-26,"CLI, editors & dev workflow",0.0,0.85714,0.01613
 2026-01-26,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-01-26,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-26,"Courses, books & guides",0.0,1.57143,0.02957
+2026-01-26,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-26,Other AI apps,5.0,2.42857,0.0457
 2026-01-26,Mobile & desktop apps,0.0,1.0,0.01882
 2026-01-26,"Media, music & creative",7.0,2.42857,0.0457
@@ -682,8 +682,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-27,MCP & tool use,0.0,3.85714,0.07258
 2026-01-27,"CLI, editors & dev workflow",0.0,0.85714,0.01613
 2026-01-27,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-01-27,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-27,"Courses, books & guides",0.0,1.57143,0.02957
+2026-01-27,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-27,Other AI apps,0.0,2.42857,0.0457
 2026-01-27,Mobile & desktop apps,0.0,0.57143,0.01075
 2026-01-27,"Media, music & creative",0.0,2.42857,0.0457
@@ -708,8 +708,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-28,MCP & tool use,0.0,3.85714,0.07337
 2026-01-28,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-01-28,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-01-28,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-28,"Courses, books & guides",0.0,1.57143,0.02989
+2026-01-28,"Systems, networking & hardware",0.0,0.0,0.0
 2026-01-28,Other AI apps,0.0,2.42857,0.0462
 2026-01-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-01-28,"Media, music & creative",0.0,1.42857,0.02717
@@ -734,8 +734,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-29,MCP & tool use,5.0,4.57143,0.08625
 2026-01-29,"CLI, editors & dev workflow",4.0,0.57143,0.01078
 2026-01-29,"Infra, cloud & self-hosting",3.0,0.42857,0.00809
-2026-01-29,"Systems, networking & hardware",2.0,0.28571,0.00539
 2026-01-29,"Courses, books & guides",0.0,1.0,0.01887
+2026-01-29,"Systems, networking & hardware",2.0,0.28571,0.00539
 2026-01-29,Other AI apps,0.0,2.42857,0.04582
 2026-01-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-01-29,"Media, music & creative",0.0,1.42857,0.02695
@@ -760,8 +760,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-30,MCP & tool use,7.0,5.57143,0.10512
 2026-01-30,"CLI, editors & dev workflow",8.0,1.71429,0.03235
 2026-01-30,"Infra, cloud & self-hosting",0.0,0.42857,0.00809
-2026-01-30,"Systems, networking & hardware",3.0,0.71429,0.01348
 2026-01-30,"Courses, books & guides",0.0,0.71429,0.01348
+2026-01-30,"Systems, networking & hardware",3.0,0.71429,0.01348
 2026-01-30,Other AI apps,0.0,2.42857,0.04582
 2026-01-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-01-30,"Media, music & creative",0.0,1.28571,0.02426
@@ -786,8 +786,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-31,MCP & tool use,7.0,5.71429,0.10782
 2026-01-31,"CLI, editors & dev workflow",8.0,2.85714,0.05391
 2026-01-31,"Infra, cloud & self-hosting",0.0,0.42857,0.00809
-2026-01-31,"Systems, networking & hardware",3.0,1.14286,0.02156
 2026-01-31,"Courses, books & guides",0.0,0.0,0.0
+2026-01-31,"Systems, networking & hardware",3.0,1.14286,0.02156
 2026-01-31,Other AI apps,0.0,1.14286,0.02156
 2026-01-31,Mobile & desktop apps,0.0,0.0,0.0
 2026-01-31,"Media, music & creative",0.0,1.28571,0.02426
@@ -812,8 +812,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-01,MCP & tool use,0.0,3.57143,0.06739
 2026-02-01,"CLI, editors & dev workflow",1.0,3.0,0.0566
 2026-02-01,"Infra, cloud & self-hosting",0.0,0.42857,0.00809
-2026-02-01,"Systems, networking & hardware",2.0,1.42857,0.02695
 2026-02-01,"Courses, books & guides",0.0,0.0,0.0
+2026-02-01,"Systems, networking & hardware",2.0,1.42857,0.02695
 2026-02-01,Other AI apps,0.0,0.71429,0.01348
 2026-02-01,Mobile & desktop apps,9.0,1.28571,0.02426
 2026-02-01,"Media, music & creative",0.0,1.0,0.01887
@@ -838,8 +838,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-02,MCP & tool use,0.0,2.71429,0.05108
 2026-02-02,"CLI, editors & dev workflow",1.0,3.14286,0.05914
 2026-02-02,"Infra, cloud & self-hosting",0.0,0.42857,0.00806
-2026-02-02,"Systems, networking & hardware",0.0,1.42857,0.02688
 2026-02-02,"Courses, books & guides",7.0,1.0,0.01882
+2026-02-02,"Systems, networking & hardware",0.0,1.42857,0.02688
 2026-02-02,Other AI apps,0.0,0.0,0.0
 2026-02-02,Mobile & desktop apps,0.0,1.28571,0.02419
 2026-02-02,"Media, music & creative",0.0,0.0,0.0
@@ -864,8 +864,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-03,MCP & tool use,0.0,2.71429,0.05067
 2026-02-03,"CLI, editors & dev workflow",0.0,3.14286,0.05867
 2026-02-03,"Infra, cloud & self-hosting",0.0,0.42857,0.008
-2026-02-03,"Systems, networking & hardware",0.0,1.42857,0.02667
 2026-02-03,"Courses, books & guides",0.0,1.0,0.01867
+2026-02-03,"Systems, networking & hardware",0.0,1.42857,0.02667
 2026-02-03,Other AI apps,0.0,0.0,0.0
 2026-02-03,Mobile & desktop apps,8.0,2.42857,0.04533
 2026-02-03,"Media, music & creative",0.0,0.0,0.0
@@ -890,8 +890,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-04,MCP & tool use,0.0,2.71429,0.04935
 2026-02-04,"CLI, editors & dev workflow",0.0,3.14286,0.05714
 2026-02-04,"Infra, cloud & self-hosting",0.0,0.42857,0.00779
-2026-02-04,"Systems, networking & hardware",0.0,1.42857,0.02597
 2026-02-04,"Courses, books & guides",3.0,1.42857,0.02597
+2026-02-04,"Systems, networking & hardware",0.0,1.42857,0.02597
 2026-02-04,Other AI apps,0.0,0.0,0.0
 2026-02-04,Mobile & desktop apps,0.0,2.42857,0.04416
 2026-02-04,"Media, music & creative",0.0,0.0,0.0
@@ -916,8 +916,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-05,MCP & tool use,0.0,2.0,0.03636
 2026-02-05,"CLI, editors & dev workflow",0.0,2.57143,0.04675
 2026-02-05,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-02-05,"Systems, networking & hardware",0.0,1.14286,0.02078
 2026-02-05,"Courses, books & guides",0.0,1.42857,0.02597
+2026-02-05,"Systems, networking & hardware",0.0,1.14286,0.02078
 2026-02-05,Other AI apps,0.0,0.0,0.0
 2026-02-05,Mobile & desktop apps,0.0,2.42857,0.04416
 2026-02-05,"Media, music & creative",0.0,0.0,0.0
@@ -942,8 +942,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-06,MCP & tool use,0.0,1.0,0.01818
 2026-02-06,"CLI, editors & dev workflow",10.0,2.85714,0.05195
 2026-02-06,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-02-06,"Systems, networking & hardware",0.0,0.71429,0.01299
 2026-02-06,"Courses, books & guides",0.0,1.42857,0.02597
+2026-02-06,"Systems, networking & hardware",0.0,0.71429,0.01299
 2026-02-06,Other AI apps,0.0,0.0,0.0
 2026-02-06,Mobile & desktop apps,0.0,2.42857,0.04416
 2026-02-06,"Media, music & creative",0.0,0.0,0.0
@@ -968,8 +968,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-07,MCP & tool use,0.0,0.0,0.0
 2026-02-07,"CLI, editors & dev workflow",0.0,1.71429,0.03141
 2026-02-07,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-02-07,"Systems, networking & hardware",0.0,0.28571,0.00524
 2026-02-07,"Courses, books & guides",0.0,1.42857,0.02618
+2026-02-07,"Systems, networking & hardware",0.0,0.28571,0.00524
 2026-02-07,Other AI apps,0.0,0.0,0.0
 2026-02-07,Mobile & desktop apps,0.0,2.42857,0.0445
 2026-02-07,"Media, music & creative",4.0,0.57143,0.01047
@@ -994,8 +994,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-08,MCP & tool use,0.0,0.0,0.0
 2026-02-08,"CLI, editors & dev workflow",3.0,2.0,0.03665
 2026-02-08,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-02-08,"Systems, networking & hardware",0.0,0.0,0.0
 2026-02-08,"Courses, books & guides",0.0,1.42857,0.02618
+2026-02-08,"Systems, networking & hardware",0.0,0.0,0.0
 2026-02-08,Other AI apps,0.0,0.0,0.0
 2026-02-08,Mobile & desktop apps,2.0,1.42857,0.02618
 2026-02-08,"Media, music & creative",0.0,0.57143,0.01047
@@ -1020,8 +1020,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-09,MCP & tool use,0.0,0.0,0.0
 2026-02-09,"CLI, editors & dev workflow",0.0,1.85714,0.03403
 2026-02-09,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-02-09,"Systems, networking & hardware",9.0,1.28571,0.02356
 2026-02-09,"Courses, books & guides",0.0,0.42857,0.00785
+2026-02-09,"Systems, networking & hardware",9.0,1.28571,0.02356
 2026-02-09,Other AI apps,0.0,0.0,0.0
 2026-02-09,Mobile & desktop apps,0.0,1.42857,0.02618
 2026-02-09,"Media, music & creative",0.0,0.57143,0.01047
@@ -1046,8 +1046,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-10,MCP & tool use,0.0,0.0,0.0
 2026-02-10,"CLI, editors & dev workflow",0.0,1.85714,0.03403
 2026-02-10,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-02-10,"Systems, networking & hardware",8.0,2.42857,0.0445
 2026-02-10,"Courses, books & guides",5.0,1.14286,0.02094
+2026-02-10,"Systems, networking & hardware",8.0,2.42857,0.0445
 2026-02-10,Other AI apps,0.0,0.0,0.0
 2026-02-10,Mobile & desktop apps,2.0,0.57143,0.01047
 2026-02-10,"Media, music & creative",0.0,0.57143,0.01047
@@ -1072,8 +1072,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-11,MCP & tool use,0.0,0.0,0.0
 2026-02-11,"CLI, editors & dev workflow",0.0,1.85714,0.03403
 2026-02-11,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-02-11,"Systems, networking & hardware",0.0,2.42857,0.0445
 2026-02-11,"Courses, books & guides",0.0,0.71429,0.01309
+2026-02-11,"Systems, networking & hardware",0.0,2.42857,0.0445
 2026-02-11,Other AI apps,0.0,0.0,0.0
 2026-02-11,Mobile & desktop apps,4.0,1.14286,0.02094
 2026-02-11,"Media, music & creative",0.0,0.57143,0.01047
@@ -1098,8 +1098,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-12,MCP & tool use,7.0,1.0,0.01862
 2026-02-12,"CLI, editors & dev workflow",0.0,1.85714,0.03457
 2026-02-12,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-02-12,"Systems, networking & hardware",0.0,2.42857,0.04521
 2026-02-12,"Courses, books & guides",0.0,0.71429,0.0133
+2026-02-12,"Systems, networking & hardware",0.0,2.42857,0.04521
 2026-02-12,Other AI apps,0.0,0.0,0.0
 2026-02-12,Mobile & desktop apps,8.0,2.28571,0.04255
 2026-02-12,"Media, music & creative",0.0,0.57143,0.01064
@@ -1124,8 +1124,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-13,MCP & tool use,7.0,2.0,0.03723
 2026-02-13,"CLI, editors & dev workflow",0.0,0.42857,0.00798
 2026-02-13,"Infra, cloud & self-hosting",9.0,1.28571,0.02394
-2026-02-13,"Systems, networking & hardware",0.0,2.42857,0.04521
 2026-02-13,"Courses, books & guides",0.0,0.71429,0.0133
+2026-02-13,"Systems, networking & hardware",0.0,2.42857,0.04521
 2026-02-13,Other AI apps,0.0,0.0,0.0
 2026-02-13,Mobile & desktop apps,6.0,3.14286,0.05851
 2026-02-13,"Media, music & creative",0.0,0.57143,0.01064
@@ -1150,8 +1150,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-14,MCP & tool use,9.0,3.28571,0.06069
 2026-02-14,"CLI, editors & dev workflow",0.0,0.42857,0.00792
 2026-02-14,"Infra, cloud & self-hosting",8.0,2.42857,0.04485
-2026-02-14,"Systems, networking & hardware",10.0,3.85714,0.07124
 2026-02-14,"Courses, books & guides",0.0,0.71429,0.01319
+2026-02-14,"Systems, networking & hardware",10.0,3.85714,0.07124
 2026-02-14,Other AI apps,0.0,0.0,0.0
 2026-02-14,Mobile & desktop apps,1.0,3.28571,0.06069
 2026-02-14,"Media, music & creative",0.0,0.0,0.0
@@ -1176,8 +1176,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-15,MCP & tool use,6.0,4.14286,0.07652
 2026-02-15,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-02-15,"Infra, cloud & self-hosting",11.0,4.0,0.07388
-2026-02-15,"Systems, networking & hardware",10.0,5.28571,0.09763
 2026-02-15,"Courses, books & guides",0.0,0.71429,0.01319
+2026-02-15,"Systems, networking & hardware",10.0,5.28571,0.09763
 2026-02-15,Other AI apps,0.0,0.0,0.0
 2026-02-15,Mobile & desktop apps,0.0,3.0,0.05541
 2026-02-15,"Media, music & creative",0.0,0.0,0.0
@@ -1202,8 +1202,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-16,MCP & tool use,6.0,5.0,0.09235
 2026-02-16,"CLI, editors & dev workflow",9.0,1.28571,0.02375
 2026-02-16,"Infra, cloud & self-hosting",0.0,4.0,0.07388
-2026-02-16,"Systems, networking & hardware",1.0,4.14286,0.07652
 2026-02-16,"Courses, books & guides",0.0,0.71429,0.01319
+2026-02-16,"Systems, networking & hardware",1.0,4.14286,0.07652
 2026-02-16,Other AI apps,0.0,0.0,0.0
 2026-02-16,Mobile & desktop apps,2.0,3.28571,0.06069
 2026-02-16,"Media, music & creative",0.0,0.0,0.0
@@ -1228,8 +1228,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-17,MCP & tool use,0.0,5.0,0.09235
 2026-02-17,"CLI, editors & dev workflow",7.0,2.28571,0.04222
 2026-02-17,"Infra, cloud & self-hosting",6.0,4.85714,0.08971
-2026-02-17,"Systems, networking & hardware",5.0,3.71429,0.0686
 2026-02-17,"Courses, books & guides",0.0,0.0,0.0
+2026-02-17,"Systems, networking & hardware",5.0,3.71429,0.0686
 2026-02-17,Other AI apps,0.0,0.0,0.0
 2026-02-17,Mobile & desktop apps,0.0,3.0,0.05541
 2026-02-17,"Media, music & creative",0.0,0.0,0.0
@@ -1254,8 +1254,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-18,MCP & tool use,0.0,5.0,0.09235
 2026-02-18,"CLI, editors & dev workflow",9.0,3.57143,0.06596
 2026-02-18,"Infra, cloud & self-hosting",10.0,6.28571,0.11609
-2026-02-18,"Systems, networking & hardware",4.0,4.28571,0.07916
 2026-02-18,"Courses, books & guides",3.0,0.42857,0.00792
+2026-02-18,"Systems, networking & hardware",4.0,4.28571,0.07916
 2026-02-18,Other AI apps,0.0,0.0,0.0
 2026-02-18,Mobile & desktop apps,0.0,2.42857,0.04485
 2026-02-18,"Media, music & creative",0.0,0.0,0.0
@@ -1280,8 +1280,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-19,MCP & tool use,0.0,4.0,0.07273
 2026-02-19,"CLI, editors & dev workflow",3.0,4.0,0.07273
 2026-02-19,"Infra, cloud & self-hosting",0.0,6.28571,0.11429
-2026-02-19,"Systems, networking & hardware",0.0,4.28571,0.07792
 2026-02-19,"Courses, books & guides",0.0,0.42857,0.00779
+2026-02-19,"Systems, networking & hardware",0.0,4.28571,0.07792
 2026-02-19,Other AI apps,0.0,0.0,0.0
 2026-02-19,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-02-19,"Media, music & creative",0.0,0.0,0.0
@@ -1306,8 +1306,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-20,MCP & tool use,0.0,3.0,0.05497
 2026-02-20,"CLI, editors & dev workflow",6.0,4.85714,0.08901
 2026-02-20,"Infra, cloud & self-hosting",0.0,5.0,0.09162
-2026-02-20,"Systems, networking & hardware",0.0,4.28571,0.07853
 2026-02-20,"Courses, books & guides",0.0,0.42857,0.00785
+2026-02-20,"Systems, networking & hardware",0.0,4.28571,0.07853
 2026-02-20,Other AI apps,0.0,0.0,0.0
 2026-02-20,Mobile & desktop apps,0.0,0.42857,0.00785
 2026-02-20,"Media, music & creative",0.0,0.0,0.0
@@ -1332,8 +1332,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-21,MCP & tool use,5.0,2.42857,0.0445
 2026-02-21,"CLI, editors & dev workflow",8.0,6.0,0.10995
 2026-02-21,"Infra, cloud & self-hosting",0.0,3.85714,0.07068
-2026-02-21,"Systems, networking & hardware",0.0,2.85714,0.05236
 2026-02-21,"Courses, books & guides",0.0,0.42857,0.00785
+2026-02-21,"Systems, networking & hardware",0.0,2.85714,0.05236
 2026-02-21,Other AI apps,0.0,0.0,0.0
 2026-02-21,Mobile & desktop apps,9.0,1.57143,0.0288
 2026-02-21,"Media, music & creative",0.0,0.0,0.0
@@ -1358,8 +1358,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-22,MCP & tool use,0.0,1.57143,0.0288
 2026-02-22,"CLI, editors & dev workflow",15.0,8.14286,0.14921
 2026-02-22,"Infra, cloud & self-hosting",0.0,2.28571,0.04188
-2026-02-22,"Systems, networking & hardware",0.0,1.42857,0.02618
 2026-02-22,"Courses, books & guides",0.0,0.42857,0.00785
+2026-02-22,"Systems, networking & hardware",0.0,1.42857,0.02618
 2026-02-22,Other AI apps,0.0,0.0,0.0
 2026-02-22,Mobile & desktop apps,0.0,1.57143,0.0288
 2026-02-22,"Media, music & creative",0.0,0.0,0.0
@@ -1384,8 +1384,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-23,MCP & tool use,0.0,0.71429,0.01312
 2026-02-23,"CLI, editors & dev workflow",3.0,7.28571,0.13386
 2026-02-23,"Infra, cloud & self-hosting",0.0,2.28571,0.04199
-2026-02-23,"Systems, networking & hardware",0.0,1.28571,0.02362
 2026-02-23,"Courses, books & guides",0.0,0.42857,0.00787
+2026-02-23,"Systems, networking & hardware",0.0,1.28571,0.02362
 2026-02-23,Other AI apps,0.0,0.0,0.0
 2026-02-23,Mobile & desktop apps,0.0,1.28571,0.02362
 2026-02-23,"Media, music & creative",0.0,0.0,0.0
@@ -1410,8 +1410,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-24,MCP & tool use,0.0,0.71429,0.01312
 2026-02-24,"CLI, editors & dev workflow",4.0,6.85714,0.12598
 2026-02-24,"Infra, cloud & self-hosting",0.0,1.42857,0.02625
-2026-02-24,"Systems, networking & hardware",0.0,0.57143,0.0105
 2026-02-24,"Courses, books & guides",0.0,0.42857,0.00787
+2026-02-24,"Systems, networking & hardware",0.0,0.57143,0.0105
 2026-02-24,Other AI apps,0.0,0.0,0.0
 2026-02-24,Mobile & desktop apps,0.0,1.28571,0.02362
 2026-02-24,"Media, music & creative",0.0,0.0,0.0
@@ -1436,8 +1436,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-25,MCP & tool use,0.0,0.71429,0.01312
 2026-02-25,"CLI, editors & dev workflow",0.0,5.57143,0.10236
 2026-02-25,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-02-25,"Systems, networking & hardware",7.0,1.0,0.01837
 2026-02-25,"Courses, books & guides",0.0,0.0,0.0
+2026-02-25,"Systems, networking & hardware",7.0,1.0,0.01837
 2026-02-25,Other AI apps,0.0,0.0,0.0
 2026-02-25,Mobile & desktop apps,0.0,1.28571,0.02362
 2026-02-25,"Media, music & creative",2.0,0.28571,0.00525
@@ -1462,8 +1462,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-26,MCP & tool use,0.0,0.71429,0.01312
 2026-02-26,"CLI, editors & dev workflow",8.0,6.28571,0.11549
 2026-02-26,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-02-26,"Systems, networking & hardware",0.0,1.0,0.01837
 2026-02-26,"Courses, books & guides",0.0,0.0,0.0
+2026-02-26,"Systems, networking & hardware",0.0,1.0,0.01837
 2026-02-26,Other AI apps,0.0,0.0,0.0
 2026-02-26,Mobile & desktop apps,0.0,1.28571,0.02362
 2026-02-26,"Media, music & creative",0.0,0.28571,0.00525
@@ -1488,8 +1488,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-27,MCP & tool use,0.0,0.71429,0.01302
 2026-02-27,"CLI, editors & dev workflow",0.0,5.42857,0.09896
 2026-02-27,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-02-27,"Systems, networking & hardware",0.0,1.0,0.01823
 2026-02-27,"Courses, books & guides",0.0,0.0,0.0
+2026-02-27,"Systems, networking & hardware",0.0,1.0,0.01823
 2026-02-27,Other AI apps,0.0,0.0,0.0
 2026-02-27,Mobile & desktop apps,0.0,1.28571,0.02344
 2026-02-27,"Media, music & creative",0.0,0.28571,0.00521
@@ -1514,8 +1514,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-28,MCP & tool use,0.0,0.0,0.0
 2026-02-28,"CLI, editors & dev workflow",3.0,4.71429,0.08594
 2026-02-28,"Infra, cloud & self-hosting",10.0,1.42857,0.02604
-2026-02-28,"Systems, networking & hardware",0.0,1.0,0.01823
 2026-02-28,"Courses, books & guides",0.0,0.0,0.0
+2026-02-28,"Systems, networking & hardware",0.0,1.0,0.01823
 2026-02-28,Other AI apps,0.0,0.0,0.0
 2026-02-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-02-28,"Media, music & creative",0.0,0.28571,0.00521
@@ -1540,8 +1540,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-01,MCP & tool use,0.0,0.0,0.0
 2026-03-01,"CLI, editors & dev workflow",7.0,3.57143,0.0651
 2026-03-01,"Infra, cloud & self-hosting",10.0,2.85714,0.05208
-2026-03-01,"Systems, networking & hardware",0.0,1.0,0.01823
 2026-03-01,"Courses, books & guides",0.0,0.0,0.0
+2026-03-01,"Systems, networking & hardware",0.0,1.0,0.01823
 2026-03-01,Other AI apps,0.0,0.0,0.0
 2026-03-01,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-01,"Media, music & creative",0.0,0.28571,0.00521
@@ -1566,8 +1566,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-02,MCP & tool use,0.0,0.0,0.0
 2026-03-02,"CLI, editors & dev workflow",0.0,3.14286,0.05714
 2026-03-02,"Infra, cloud & self-hosting",9.0,4.14286,0.07532
-2026-03-02,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-03-02,"Courses, books & guides",0.0,0.0,0.0
+2026-03-02,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-03-02,Other AI apps,0.0,0.0,0.0
 2026-03-02,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-02,"Media, music & creative",0.0,0.28571,0.00519
@@ -1592,8 +1592,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-03,MCP & tool use,0.0,0.0,0.0
 2026-03-03,"CLI, editors & dev workflow",0.0,2.57143,0.04688
 2026-03-03,"Infra, cloud & self-hosting",10.0,5.57143,0.10156
-2026-03-03,"Systems, networking & hardware",0.0,1.0,0.01823
 2026-03-03,"Courses, books & guides",0.0,0.0,0.0
+2026-03-03,"Systems, networking & hardware",0.0,1.0,0.01823
 2026-03-03,Other AI apps,0.0,0.0,0.0
 2026-03-03,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-03,"Media, music & creative",0.0,0.28571,0.00521
@@ -1618,8 +1618,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-04,MCP & tool use,0.0,0.0,0.0
 2026-03-04,"CLI, editors & dev workflow",0.0,2.57143,0.04688
 2026-03-04,"Infra, cloud & self-hosting",10.0,7.0,0.1276
-2026-03-04,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-04,"Courses, books & guides",0.0,0.0,0.0
+2026-03-04,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-04,Other AI apps,0.0,0.0,0.0
 2026-03-04,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-04,"Media, music & creative",0.0,0.0,0.0
@@ -1644,8 +1644,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-05,MCP & tool use,0.0,0.0,0.0
 2026-03-05,"CLI, editors & dev workflow",4.0,2.0,0.03646
 2026-03-05,"Infra, cloud & self-hosting",0.0,7.0,0.1276
-2026-03-05,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-05,"Courses, books & guides",0.0,0.0,0.0
+2026-03-05,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-05,Other AI apps,3.0,0.42857,0.00781
 2026-03-05,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-05,"Media, music & creative",0.0,0.0,0.0
@@ -1670,8 +1670,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-06,MCP & tool use,4.0,0.57143,0.01042
 2026-03-06,"CLI, editors & dev workflow",2.0,2.28571,0.04167
 2026-03-06,"Infra, cloud & self-hosting",0.0,7.0,0.1276
-2026-03-06,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-06,"Courses, books & guides",0.0,0.0,0.0
+2026-03-06,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-06,Other AI apps,0.0,0.42857,0.00781
 2026-03-06,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-06,"Media, music & creative",0.0,0.0,0.0
@@ -1696,8 +1696,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-07,MCP & tool use,9.0,1.85714,0.03385
 2026-03-07,"CLI, editors & dev workflow",0.0,1.85714,0.03385
 2026-03-07,"Infra, cloud & self-hosting",0.0,5.57143,0.10156
-2026-03-07,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-07,"Courses, books & guides",0.0,0.0,0.0
+2026-03-07,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-07,Other AI apps,2.0,0.71429,0.01302
 2026-03-07,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-07,"Media, music & creative",0.0,0.0,0.0
@@ -1722,8 +1722,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-08,MCP & tool use,5.0,2.57143,0.04688
 2026-03-08,"CLI, editors & dev workflow",0.0,0.85714,0.01562
 2026-03-08,"Infra, cloud & self-hosting",0.0,4.14286,0.07552
-2026-03-08,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-08,"Courses, books & guides",0.0,0.0,0.0
+2026-03-08,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-08,Other AI apps,4.0,1.28571,0.02344
 2026-03-08,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-08,"Media, music & creative",0.0,0.0,0.0
@@ -1748,8 +1748,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-09,MCP & tool use,0.0,2.57143,0.04688
 2026-03-09,"CLI, editors & dev workflow",1.0,1.0,0.01823
 2026-03-09,"Infra, cloud & self-hosting",0.0,2.85714,0.05208
-2026-03-09,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-09,"Courses, books & guides",0.0,0.0,0.0
+2026-03-09,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-09,Other AI apps,2.0,1.57143,0.02865
 2026-03-09,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-09,"Media, music & creative",0.0,0.0,0.0
@@ -1774,8 +1774,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-10,MCP & tool use,0.0,2.57143,0.04675
 2026-03-10,"CLI, editors & dev workflow",0.0,1.0,0.01818
 2026-03-10,"Infra, cloud & self-hosting",0.0,1.42857,0.02597
-2026-03-10,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-10,"Courses, books & guides",0.0,0.0,0.0
+2026-03-10,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-10,Other AI apps,0.0,1.57143,0.02857
 2026-03-10,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-10,"Media, music & creative",0.0,0.0,0.0
@@ -1800,8 +1800,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-11,MCP & tool use,0.0,2.57143,0.04675
 2026-03-11,"CLI, editors & dev workflow",0.0,1.0,0.01818
 2026-03-11,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-03-11,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-11,"Courses, books & guides",0.0,0.0,0.0
+2026-03-11,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-11,Other AI apps,5.0,2.28571,0.04156
 2026-03-11,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-11,"Media, music & creative",0.0,0.0,0.0
@@ -1826,8 +1826,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-12,MCP & tool use,0.0,2.57143,0.04688
 2026-03-12,"CLI, editors & dev workflow",0.0,0.42857,0.00781
 2026-03-12,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-03-12,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-12,"Courses, books & guides",0.0,0.0,0.0
+2026-03-12,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-12,Other AI apps,5.0,2.57143,0.04688
 2026-03-12,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-12,"Media, music & creative",0.0,0.0,0.0
@@ -1852,8 +1852,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-13,MCP & tool use,0.0,2.0,0.03646
 2026-03-13,"CLI, editors & dev workflow",0.0,0.14286,0.0026
 2026-03-13,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-03-13,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-13,"Courses, books & guides",0.0,0.0,0.0
+2026-03-13,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-13,Other AI apps,0.0,2.57143,0.04687
 2026-03-13,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-13,"Media, music & creative",0.0,0.0,0.0
@@ -1878,8 +1878,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-14,MCP & tool use,0.0,0.71429,0.01302
 2026-03-14,"CLI, editors & dev workflow",3.0,0.57143,0.01042
 2026-03-14,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-03-14,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-14,"Courses, books & guides",6.0,0.85714,0.01562
+2026-03-14,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-14,Other AI apps,0.0,2.28571,0.04167
 2026-03-14,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-14,"Media, music & creative",0.0,0.0,0.0
@@ -1904,8 +1904,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-15,MCP & tool use,0.0,0.0,0.0
 2026-03-15,"CLI, editors & dev workflow",0.0,0.57143,0.01042
 2026-03-15,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-03-15,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-15,"Courses, books & guides",0.0,0.85714,0.01562
+2026-03-15,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-15,Other AI apps,0.0,1.71429,0.03125
 2026-03-15,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-15,"Media, music & creative",0.0,0.0,0.0
@@ -1930,8 +1930,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-16,MCP & tool use,0.0,0.0,0.0
 2026-03-16,"CLI, editors & dev workflow",2.0,0.71429,0.01302
 2026-03-16,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-03-16,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-16,"Courses, books & guides",9.0,2.14286,0.03906
+2026-03-16,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-16,Other AI apps,0.0,1.42857,0.02604
 2026-03-16,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-16,"Media, music & creative",0.0,0.0,0.0
@@ -1956,8 +1956,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-17,MCP & tool use,0.0,0.0,0.0
 2026-03-17,"CLI, editors & dev workflow",6.0,1.57143,0.02865
 2026-03-17,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-03-17,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-17,"Courses, books & guides",8.0,3.28571,0.0599
+2026-03-17,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-17,Other AI apps,0.0,1.42857,0.02604
 2026-03-17,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-17,"Media, music & creative",0.0,0.0,0.0
@@ -1982,8 +1982,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-18,MCP & tool use,0.0,0.0,0.0
 2026-03-18,"CLI, editors & dev workflow",8.0,2.71429,0.0508
 2026-03-18,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-03-18,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-18,"Courses, books & guides",9.0,4.57143,0.08556
+2026-03-18,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-18,Other AI apps,0.0,0.71429,0.01337
 2026-03-18,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-18,"Media, music & creative",0.0,0.0,0.0
@@ -2008,8 +2008,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-19,MCP & tool use,0.0,0.0,0.0
 2026-03-19,"CLI, editors & dev workflow",0.0,2.71429,0.05205
 2026-03-19,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-03-19,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-19,"Courses, books & guides",0.0,4.57143,0.08767
+2026-03-19,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-19,Other AI apps,0.0,0.0,0.0
 2026-03-19,Mobile & desktop apps,6.0,0.85714,0.01644
 2026-03-19,"Media, music & creative",0.0,0.0,0.0
@@ -2034,8 +2034,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-20,MCP & tool use,0.0,0.0,0.0
 2026-03-20,"CLI, editors & dev workflow",6.0,3.57143,0.06849
 2026-03-20,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-03-20,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-20,"Courses, books & guides",0.0,4.57143,0.08767
+2026-03-20,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-20,Other AI apps,0.0,0.0,0.0
 2026-03-20,Mobile & desktop apps,4.0,1.42857,0.0274
 2026-03-20,"Media, music & creative",0.0,0.0,0.0
@@ -2060,8 +2060,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-21,MCP & tool use,0.0,0.0,0.0
 2026-03-21,"CLI, editors & dev workflow",0.0,3.14286,0.06044
 2026-03-21,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-03-21,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-21,"Courses, books & guides",0.0,3.71429,0.07143
+2026-03-21,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-21,Other AI apps,0.0,0.0,0.0
 2026-03-21,Mobile & desktop apps,0.0,1.42857,0.02747
 2026-03-21,"Media, music & creative",0.0,0.0,0.0
@@ -2086,8 +2086,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-22,MCP & tool use,0.0,0.0,0.0
 2026-03-22,"CLI, editors & dev workflow",10.0,4.57143,0.08815
 2026-03-22,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-03-22,"Systems, networking & hardware",13.0,1.85714,0.03581
 2026-03-22,"Courses, books & guides",7.0,4.71429,0.09091
+2026-03-22,"Systems, networking & hardware",13.0,1.85714,0.03581
 2026-03-22,Other AI apps,0.0,0.0,0.0
 2026-03-22,Mobile & desktop apps,0.0,1.42857,0.02755
 2026-03-22,"Media, music & creative",0.0,0.0,0.0
@@ -2112,8 +2112,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-23,MCP & tool use,2.0,0.28571,0.00551
 2026-03-23,"CLI, editors & dev workflow",10.0,5.71429,0.11019
 2026-03-23,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-03-23,"Systems, networking & hardware",3.0,2.28571,0.04408
 2026-03-23,"Courses, books & guides",4.0,4.0,0.07713
+2026-03-23,"Systems, networking & hardware",3.0,2.28571,0.04408
 2026-03-23,Other AI apps,0.0,0.0,0.0
 2026-03-23,Mobile & desktop apps,0.0,1.42857,0.02755
 2026-03-23,"Media, music & creative",0.0,0.0,0.0
@@ -2138,8 +2138,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-24,MCP & tool use,6.0,1.14286,0.02204
 2026-03-24,"CLI, editors & dev workflow",10.0,6.28571,0.12121
 2026-03-24,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-03-24,"Systems, networking & hardware",0.0,2.28571,0.04408
 2026-03-24,"Courses, books & guides",8.0,4.0,0.07713
+2026-03-24,"Systems, networking & hardware",0.0,2.28571,0.04408
 2026-03-24,Other AI apps,0.0,0.0,0.0
 2026-03-24,Mobile & desktop apps,0.0,1.42857,0.02755
 2026-03-24,"Media, music & creative",0.0,0.0,0.0
@@ -2164,8 +2164,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-25,MCP & tool use,10.0,2.57143,0.04826
 2026-03-25,"CLI, editors & dev workflow",7.0,6.14286,0.11528
 2026-03-25,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-03-25,"Systems, networking & hardware",0.0,2.28571,0.0429
 2026-03-25,"Courses, books & guides",5.0,3.42857,0.06434
+2026-03-25,"Systems, networking & hardware",0.0,2.28571,0.0429
 2026-03-25,Other AI apps,0.0,0.0,0.0
 2026-03-25,Mobile & desktop apps,0.0,1.42857,0.02681
 2026-03-25,"Media, music & creative",6.0,0.85714,0.01609
@@ -2190,8 +2190,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-26,MCP & tool use,7.0,3.57143,0.06527
 2026-03-26,"CLI, editors & dev workflow",1.0,6.28571,0.11488
 2026-03-26,"Infra, cloud & self-hosting",3.0,0.42857,0.00783
-2026-03-26,"Systems, networking & hardware",0.0,2.28571,0.04178
 2026-03-26,"Courses, books & guides",4.0,4.0,0.07311
+2026-03-26,"Systems, networking & hardware",0.0,2.28571,0.04178
 2026-03-26,Other AI apps,0.0,0.0,0.0
 2026-03-26,Mobile & desktop apps,0.0,0.57143,0.01044
 2026-03-26,"Media, music & creative",0.0,0.85714,0.01567
@@ -2216,8 +2216,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-27,MCP & tool use,0.0,3.57143,0.06545
 2026-03-27,"CLI, editors & dev workflow",0.0,5.42857,0.09948
 2026-03-27,"Infra, cloud & self-hosting",7.0,1.42857,0.02618
-2026-03-27,"Systems, networking & hardware",0.0,2.28571,0.04188
 2026-03-27,"Courses, books & guides",0.0,4.0,0.0733
+2026-03-27,"Systems, networking & hardware",0.0,2.28571,0.04188
 2026-03-27,Other AI apps,3.0,0.42857,0.00785
 2026-03-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-27,"Media, music & creative",0.0,0.85714,0.01571
@@ -2242,8 +2242,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-28,MCP & tool use,0.0,3.57143,0.06527
 2026-03-28,"CLI, editors & dev workflow",0.0,5.42857,0.09922
 2026-03-28,"Infra, cloud & self-hosting",0.0,1.42857,0.02611
-2026-03-28,"Systems, networking & hardware",0.0,2.28571,0.04178
 2026-03-28,"Courses, books & guides",0.0,4.0,0.07311
+2026-03-28,"Systems, networking & hardware",0.0,2.28571,0.04178
 2026-03-28,Other AI apps,13.0,2.28571,0.04178
 2026-03-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-28,"Media, music & creative",10.0,2.28571,0.04178
@@ -2268,8 +2268,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-29,MCP & tool use,0.0,3.57143,0.06527
 2026-03-29,"CLI, editors & dev workflow",0.0,4.0,0.07311
 2026-03-29,"Infra, cloud & self-hosting",0.0,1.42857,0.02611
-2026-03-29,"Systems, networking & hardware",0.0,0.42857,0.00783
 2026-03-29,"Courses, books & guides",0.0,3.0,0.05483
+2026-03-29,"Systems, networking & hardware",0.0,0.42857,0.00783
 2026-03-29,Other AI apps,6.0,3.14286,0.05744
 2026-03-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-29,"Media, music & creative",10.0,3.71429,0.06789
@@ -2294,8 +2294,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-30,MCP & tool use,0.0,3.28571,0.06005
 2026-03-30,"CLI, editors & dev workflow",1.0,2.71429,0.04961
 2026-03-30,"Infra, cloud & self-hosting",0.0,1.42857,0.02611
-2026-03-30,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-30,"Courses, books & guides",0.0,2.42857,0.04439
+2026-03-30,"Systems, networking & hardware",0.0,0.0,0.0
 2026-03-30,Other AI apps,9.0,4.42857,0.08094
 2026-03-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-30,"Media, music & creative",4.0,4.28571,0.07833
@@ -2320,8 +2320,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-31,MCP & tool use,0.0,2.42857,0.04439
 2026-03-31,"CLI, editors & dev workflow",2.0,1.57143,0.02872
 2026-03-31,"Infra, cloud & self-hosting",0.0,1.42857,0.02611
-2026-03-31,"Systems, networking & hardware",4.0,0.57143,0.01044
 2026-03-31,"Courses, books & guides",5.0,2.0,0.03655
+2026-03-31,"Systems, networking & hardware",4.0,0.57143,0.01044
 2026-03-31,Other AI apps,10.0,5.85714,0.10705
 2026-03-31,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-31,"Media, music & creative",7.0,5.28571,0.09661
@@ -2346,8 +2346,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-01,MCP & tool use,0.0,1.0,0.01828
 2026-04-01,"CLI, editors & dev workflow",0.0,0.57143,0.01044
 2026-04-01,"Infra, cloud & self-hosting",0.0,1.42857,0.02611
-2026-04-01,"Systems, networking & hardware",1.0,0.71429,0.01305
 2026-04-01,"Courses, books & guides",0.0,1.28571,0.0235
+2026-04-01,"Systems, networking & hardware",1.0,0.71429,0.01305
 2026-04-01,Other AI apps,9.0,7.14286,0.13055
 2026-04-01,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-01,"Media, music & creative",0.0,4.42857,0.08094
@@ -2372,8 +2372,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-02,MCP & tool use,0.0,0.0,0.0
 2026-04-02,"CLI, editors & dev workflow",0.0,0.42857,0.00796
 2026-04-02,"Infra, cloud & self-hosting",0.0,1.0,0.01857
-2026-04-02,"Systems, networking & hardware",0.0,0.71429,0.01326
 2026-04-02,"Courses, books & guides",0.0,0.71429,0.01326
+2026-04-02,"Systems, networking & hardware",0.0,0.71429,0.01326
 2026-04-02,Other AI apps,9.0,8.42857,0.1565
 2026-04-02,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-02,"Media, music & creative",0.0,4.42857,0.08223
@@ -2398,8 +2398,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-03,MCP & tool use,0.0,0.0,0.0
 2026-04-03,"CLI, editors & dev workflow",0.0,0.42857,0.0084
 2026-04-03,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-04-03,"Systems, networking & hardware",7.0,1.71429,0.03361
 2026-04-03,"Courses, books & guides",0.0,0.71429,0.01401
+2026-04-03,"Systems, networking & hardware",7.0,1.71429,0.03361
 2026-04-03,Other AI apps,0.0,8.0,0.15686
 2026-04-03,Mobile & desktop apps,10.0,1.42857,0.02801
 2026-04-03,"Media, music & creative",0.0,4.42857,0.08683
@@ -2424,8 +2424,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-04,MCP & tool use,0.0,0.0,0.0
 2026-04-04,"CLI, editors & dev workflow",6.0,1.28571,0.02564
 2026-04-04,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-04-04,"Systems, networking & hardware",4.0,2.28571,0.04558
 2026-04-04,"Courses, books & guides",0.0,0.71429,0.01425
+2026-04-04,"Systems, networking & hardware",4.0,2.28571,0.04558
 2026-04-04,Other AI apps,0.0,6.14286,0.12251
 2026-04-04,Mobile & desktop apps,7.0,2.42857,0.04843
 2026-04-04,"Media, music & creative",0.0,3.0,0.05983
@@ -2450,8 +2450,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-05,MCP & tool use,0.0,0.0,0.0
 2026-04-05,"CLI, editors & dev workflow",0.0,1.28571,0.02579
 2026-04-05,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-04-05,"Systems, networking & hardware",3.0,2.71429,0.05444
 2026-04-05,"Courses, books & guides",0.0,0.71429,0.01433
+2026-04-05,"Systems, networking & hardware",3.0,2.71429,0.05444
 2026-04-05,Other AI apps,0.0,5.28571,0.10602
 2026-04-05,Mobile & desktop apps,7.0,3.42857,0.06877
 2026-04-05,"Media, music & creative",0.0,1.57143,0.03152
@@ -2476,8 +2476,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-06,MCP & tool use,0.0,0.0,0.0
 2026-04-06,"CLI, editors & dev workflow",4.0,1.71429,0.03438
 2026-04-06,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-04-06,"Systems, networking & hardware",0.0,2.71429,0.05444
 2026-04-06,"Courses, books & guides",1.0,0.85714,0.01719
+2026-04-06,"Systems, networking & hardware",0.0,2.71429,0.05444
 2026-04-06,Other AI apps,10.0,5.42857,0.10888
 2026-04-06,Mobile & desktop apps,8.0,4.57143,0.09169
 2026-04-06,"Media, music & creative",0.0,1.0,0.02006
@@ -2502,8 +2502,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-07,MCP & tool use,0.0,0.0,0.0
 2026-04-07,"CLI, editors & dev workflow",10.0,2.85714,0.05731
 2026-04-07,"Infra, cloud & self-hosting",7.0,1.0,0.02006
-2026-04-07,"Systems, networking & hardware",0.0,2.14286,0.04298
 2026-04-07,"Courses, books & guides",0.0,0.14286,0.00287
+2026-04-07,"Systems, networking & hardware",0.0,2.14286,0.04298
 2026-04-07,Other AI apps,9.0,5.28571,0.10602
 2026-04-07,Mobile & desktop apps,0.0,4.57143,0.09169
 2026-04-07,"Media, music & creative",0.0,0.0,0.0
@@ -2528,8 +2528,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-08,MCP & tool use,0.0,0.0,0.0
 2026-04-08,"CLI, editors & dev workflow",7.0,3.85714,0.07759
 2026-04-08,"Infra, cloud & self-hosting",0.0,1.0,0.02011
-2026-04-08,"Systems, networking & hardware",0.0,2.0,0.04023
 2026-04-08,"Courses, books & guides",0.0,0.14286,0.00287
+2026-04-08,"Systems, networking & hardware",0.0,2.0,0.04023
 2026-04-08,Other AI apps,10.0,5.42857,0.1092
 2026-04-08,Mobile & desktop apps,0.0,4.57143,0.09195
 2026-04-08,"Media, music & creative",4.0,0.57143,0.01149
@@ -2554,8 +2554,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-09,MCP & tool use,0.0,0.0,0.0
 2026-04-09,"CLI, editors & dev workflow",2.0,4.14286,0.08192
 2026-04-09,"Infra, cloud & self-hosting",0.0,1.0,0.01977
-2026-04-09,"Systems, networking & hardware",0.0,2.0,0.03955
 2026-04-09,"Courses, books & guides",0.0,0.14286,0.00282
+2026-04-09,"Systems, networking & hardware",0.0,2.0,0.03955
 2026-04-09,Other AI apps,9.0,5.42857,0.10734
 2026-04-09,Mobile & desktop apps,0.0,4.57143,0.0904
 2026-04-09,"Media, music & creative",5.0,1.28571,0.02542
@@ -2580,8 +2580,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-10,MCP & tool use,0.0,0.0,0.0
 2026-04-10,"CLI, editors & dev workflow",0.0,4.14286,0.07733
 2026-04-10,"Infra, cloud & self-hosting",0.0,1.0,0.01867
-2026-04-10,"Systems, networking & hardware",0.0,1.0,0.01867
 2026-04-10,"Courses, books & guides",0.0,0.14286,0.00267
+2026-04-10,"Systems, networking & hardware",0.0,1.0,0.01867
 2026-04-10,Other AI apps,0.0,5.42857,0.10133
 2026-04-10,Mobile & desktop apps,0.0,3.14286,0.05867
 2026-04-10,"Media, music & creative",0.0,1.28571,0.024
@@ -2606,8 +2606,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-11,MCP & tool use,0.0,0.0,0.0
 2026-04-11,"CLI, editors & dev workflow",0.0,3.28571,0.06037
 2026-04-11,"Infra, cloud & self-hosting",0.0,1.0,0.01837
-2026-04-11,"Systems, networking & hardware",0.0,0.42857,0.00787
 2026-04-11,"Courses, books & guides",0.0,0.14286,0.00262
+2026-04-11,"Systems, networking & hardware",0.0,0.42857,0.00787
 2026-04-11,Other AI apps,0.0,5.42857,0.09974
 2026-04-11,Mobile & desktop apps,0.0,2.14286,0.03937
 2026-04-11,"Media, music & creative",0.0,1.28571,0.02362
@@ -2632,8 +2632,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-12,MCP & tool use,0.0,0.0,0.0
 2026-04-12,"CLI, editors & dev workflow",0.0,3.28571,0.0599
 2026-04-12,"Infra, cloud & self-hosting",0.0,1.0,0.01823
-2026-04-12,"Systems, networking & hardware",0.0,0.0,0.0
 2026-04-12,"Courses, books & guides",4.0,0.71429,0.01302
+2026-04-12,"Systems, networking & hardware",0.0,0.0,0.0
 2026-04-12,Other AI apps,0.0,5.42857,0.09896
 2026-04-12,Mobile & desktop apps,0.0,1.14286,0.02083
 2026-04-12,"Media, music & creative",0.0,1.28571,0.02344
@@ -2658,8 +2658,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-13,MCP & tool use,1.0,0.14286,0.0026
 2026-04-13,"CLI, editors & dev workflow",0.0,2.71429,0.04948
 2026-04-13,"Infra, cloud & self-hosting",0.0,1.0,0.01823
-2026-04-13,"Systems, networking & hardware",0.0,0.0,0.0
 2026-04-13,"Courses, books & guides",0.0,0.57143,0.01042
+2026-04-13,"Systems, networking & hardware",0.0,0.0,0.0
 2026-04-13,Other AI apps,0.0,4.0,0.07292
 2026-04-13,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-13,"Media, music & creative",0.0,1.28571,0.02344
@@ -2684,8 +2684,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-14,MCP & tool use,0.0,0.14286,0.0026
 2026-04-14,"CLI, editors & dev workflow",0.0,1.28571,0.02344
 2026-04-14,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-04-14,"Systems, networking & hardware",0.0,0.0,0.0
 2026-04-14,"Courses, books & guides",0.0,0.57143,0.01042
+2026-04-14,"Systems, networking & hardware",0.0,0.0,0.0
 2026-04-14,Other AI apps,2.0,3.0,0.05469
 2026-04-14,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-14,"Media, music & creative",0.0,1.28571,0.02344
@@ -2710,8 +2710,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-15,MCP & tool use,7.0,1.14286,0.02078
 2026-04-15,"CLI, editors & dev workflow",0.0,0.28571,0.00519
 2026-04-15,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-04-15,"Systems, networking & hardware",0.0,0.0,0.0
 2026-04-15,"Courses, books & guides",0.0,0.57143,0.01039
+2026-04-15,"Systems, networking & hardware",0.0,0.0,0.0
 2026-04-15,Other AI apps,11.0,3.14286,0.05714
 2026-04-15,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-15,"Media, music & creative",0.0,0.71429,0.01299
@@ -2736,8 +2736,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-16,MCP & tool use,9.0,2.42857,0.04416
 2026-04-16,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-04-16,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-04-16,"Systems, networking & hardware",0.0,0.0,0.0
 2026-04-16,"Courses, books & guides",2.0,0.85714,0.01558
+2026-04-16,"Systems, networking & hardware",0.0,0.0,0.0
 2026-04-16,Other AI apps,9.0,3.14286,0.05714
 2026-04-16,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-16,"Media, music & creative",0.0,0.0,0.0
@@ -2762,8 +2762,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-17,MCP & tool use,0.0,2.42857,0.04416
 2026-04-17,"CLI, editors & dev workflow",4.0,0.57143,0.01039
 2026-04-17,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-04-17,"Systems, networking & hardware",0.0,0.0,0.0
 2026-04-17,"Courses, books & guides",0.0,0.85714,0.01558
+2026-04-17,"Systems, networking & hardware",0.0,0.0,0.0
 2026-04-17,Other AI apps,12.0,4.85714,0.08831
 2026-04-17,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-17,"Media, music & creative",0.0,0.0,0.0
@@ -2788,8 +2788,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-18,MCP & tool use,0.0,2.42857,0.04416
 2026-04-18,"CLI, editors & dev workflow",0.0,0.57143,0.01039
 2026-04-18,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-04-18,"Systems, networking & hardware",7.0,1.0,0.01818
 2026-04-18,"Courses, books & guides",0.0,0.85714,0.01558
+2026-04-18,"Systems, networking & hardware",7.0,1.0,0.01818
 2026-04-18,Other AI apps,4.0,5.42857,0.0987
 2026-04-18,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-18,"Media, music & creative",0.0,0.0,0.0
@@ -2814,8 +2814,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-19,MCP & tool use,0.0,2.42857,0.04416
 2026-04-19,"CLI, editors & dev workflow",0.0,0.57143,0.01039
 2026-04-19,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-04-19,"Systems, networking & hardware",9.0,2.28571,0.04156
 2026-04-19,"Courses, books & guides",0.0,0.28571,0.00519
+2026-04-19,"Systems, networking & hardware",9.0,2.28571,0.04156
 2026-04-19,Other AI apps,10.0,6.85714,0.12468
 2026-04-19,Mobile & desktop apps,3.0,0.42857,0.00779
 2026-04-19,"Media, music & creative",0.0,0.0,0.0
@@ -2840,8 +2840,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-20,MCP & tool use,0.0,2.28571,0.04156
 2026-04-20,"CLI, editors & dev workflow",0.0,0.57143,0.01039
 2026-04-20,"Infra, cloud & self-hosting",4.0,0.57143,0.01039
-2026-04-20,"Systems, networking & hardware",2.0,2.57143,0.04675
 2026-04-20,"Courses, books & guides",0.0,0.28571,0.00519
+2026-04-20,"Systems, networking & hardware",2.0,2.57143,0.04675
 2026-04-20,Other AI apps,9.0,8.14286,0.14805
 2026-04-20,Mobile & desktop apps,0.0,0.42857,0.00779
 2026-04-20,"Media, music & creative",0.0,0.0,0.0
@@ -2866,8 +2866,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-21,MCP & tool use,0.0,2.28571,0.04156
 2026-04-21,"CLI, editors & dev workflow",0.0,0.57143,0.01039
 2026-04-21,"Infra, cloud & self-hosting",9.0,1.85714,0.03377
-2026-04-21,"Systems, networking & hardware",0.0,2.57143,0.04675
 2026-04-21,"Courses, books & guides",0.0,0.28571,0.00519
+2026-04-21,"Systems, networking & hardware",0.0,2.57143,0.04675
 2026-04-21,Other AI apps,8.0,9.0,0.16364
 2026-04-21,Mobile & desktop apps,0.0,0.42857,0.00779
 2026-04-21,"Media, music & creative",0.0,0.0,0.0
@@ -2892,8 +2892,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-22,MCP & tool use,11.0,2.85714,0.05208
 2026-04-22,"CLI, editors & dev workflow",0.0,0.57143,0.01042
 2026-04-22,"Infra, cloud & self-hosting",7.0,2.85714,0.05208
-2026-04-22,"Systems, networking & hardware",0.0,2.57143,0.04688
 2026-04-22,"Courses, books & guides",0.0,0.28571,0.00521
+2026-04-22,"Systems, networking & hardware",0.0,2.57143,0.04688
 2026-04-22,Other AI apps,9.0,8.71429,0.15885
 2026-04-22,Mobile & desktop apps,0.0,0.42857,0.00781
 2026-04-22,"Media, music & creative",0.0,0.0,0.0
@@ -2918,8 +2918,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-23,MCP & tool use,12.0,3.28571,0.0599
 2026-04-23,"CLI, editors & dev workflow",0.0,0.57143,0.01042
 2026-04-23,"Infra, cloud & self-hosting",4.0,3.42857,0.0625
-2026-04-23,"Systems, networking & hardware",0.0,2.57143,0.04688
 2026-04-23,"Courses, books & guides",0.0,0.0,0.0
+2026-04-23,"Systems, networking & hardware",0.0,2.57143,0.04688
 2026-04-23,Other AI apps,0.0,7.42857,0.13542
 2026-04-23,Mobile & desktop apps,0.0,0.42857,0.00781
 2026-04-23,"Media, music & creative",1.0,0.14286,0.0026
@@ -2944,8 +2944,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-24,MCP & tool use,9.0,4.57143,0.08333
 2026-04-24,"CLI, editors & dev workflow",1.0,0.14286,0.0026
 2026-04-24,"Infra, cloud & self-hosting",6.0,4.28571,0.07812
-2026-04-24,"Systems, networking & hardware",0.0,2.57143,0.04688
 2026-04-24,"Courses, books & guides",0.0,0.0,0.0
+2026-04-24,"Systems, networking & hardware",0.0,2.57143,0.04688
 2026-04-24,Other AI apps,0.0,5.71429,0.10417
 2026-04-24,Mobile & desktop apps,0.0,0.42857,0.00781
 2026-04-24,"Media, music & creative",0.0,0.14286,0.0026
@@ -2970,8 +2970,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-25,MCP & tool use,10.0,6.0,0.10937
 2026-04-25,"CLI, editors & dev workflow",0.0,0.14286,0.0026
 2026-04-25,"Infra, cloud & self-hosting",0.0,4.28571,0.07812
-2026-04-25,"Systems, networking & hardware",3.0,2.0,0.03646
 2026-04-25,"Courses, books & guides",1.0,0.14286,0.0026
+2026-04-25,"Systems, networking & hardware",3.0,2.0,0.03646
 2026-04-25,Other AI apps,0.0,5.14286,0.09375
 2026-04-25,Mobile & desktop apps,0.0,0.42857,0.00781
 2026-04-25,"Media, music & creative",0.0,0.14286,0.0026
@@ -2996,8 +2996,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-26,MCP & tool use,7.0,7.0,0.1276
 2026-04-26,"CLI, editors & dev workflow",4.0,0.71429,0.01302
 2026-04-26,"Infra, cloud & self-hosting",0.0,4.28571,0.07812
-2026-04-26,"Systems, networking & hardware",0.0,0.71429,0.01302
 2026-04-26,"Courses, books & guides",1.0,0.28571,0.00521
+2026-04-26,"Systems, networking & hardware",0.0,0.71429,0.01302
 2026-04-26,Other AI apps,0.0,3.71429,0.06771
 2026-04-26,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-26,"Media, music & creative",0.0,0.14286,0.0026
@@ -3022,8 +3022,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-27,MCP & tool use,10.0,8.42857,0.15365
 2026-04-27,"CLI, editors & dev workflow",9.0,2.0,0.03646
 2026-04-27,"Infra, cloud & self-hosting",0.0,3.71429,0.06771
-2026-04-27,"Systems, networking & hardware",0.0,0.42857,0.00781
 2026-04-27,"Courses, books & guides",0.0,0.28571,0.00521
+2026-04-27,"Systems, networking & hardware",0.0,0.42857,0.00781
 2026-04-27,Other AI apps,0.0,2.42857,0.04427
 2026-04-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-27,"Media, music & creative",0.0,0.14286,0.0026
@@ -3048,8 +3048,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-28,MCP & tool use,0.0,8.42857,0.15365
 2026-04-28,"CLI, editors & dev workflow",9.0,3.28571,0.0599
 2026-04-28,"Infra, cloud & self-hosting",0.0,2.42857,0.04427
-2026-04-28,"Systems, networking & hardware",0.0,0.42857,0.00781
 2026-04-28,"Courses, books & guides",0.0,0.28571,0.00521
+2026-04-28,"Systems, networking & hardware",0.0,0.42857,0.00781
 2026-04-28,Other AI apps,3.0,1.71429,0.03125
 2026-04-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-28,"Media, music & creative",0.0,0.14286,0.0026
@@ -3074,8 +3074,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-29,MCP & tool use,0.0,6.85714,0.12468
 2026-04-29,"CLI, editors & dev workflow",9.0,4.57143,0.08312
 2026-04-29,"Infra, cloud & self-hosting",0.0,1.42857,0.02597
-2026-04-29,"Systems, networking & hardware",2.0,0.71429,0.01299
 2026-04-29,"Courses, books & guides",3.0,0.71429,0.01299
+2026-04-29,"Systems, networking & hardware",2.0,0.71429,0.01299
 2026-04-29,Other AI apps,7.0,1.42857,0.02597
 2026-04-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-29,"Media, music & creative",0.0,0.14286,0.0026
@@ -3100,8 +3100,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-30,MCP & tool use,0.0,5.14286,0.09351
 2026-04-30,"CLI, editors & dev workflow",5.0,5.28571,0.0961
 2026-04-30,"Infra, cloud & self-hosting",0.0,0.85714,0.01558
-2026-04-30,"Systems, networking & hardware",3.0,1.14286,0.02078
 2026-04-30,"Courses, books & guides",0.0,0.71429,0.01299
+2026-04-30,"Systems, networking & hardware",3.0,1.14286,0.02078
 2026-04-30,Other AI apps,4.0,2.0,0.03636
 2026-04-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-30,"Media, music & creative",0.0,0.0,0.0
@@ -3126,8 +3126,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-01,MCP & tool use,0.0,3.85714,0.07013
 2026-05-01,"CLI, editors & dev workflow",0.0,5.14286,0.09351
 2026-05-01,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-05-01,"Systems, networking & hardware",0.0,1.14286,0.02078
 2026-05-01,"Courses, books & guides",5.0,1.42857,0.02597
+2026-05-01,"Systems, networking & hardware",0.0,1.14286,0.02078
 2026-05-01,Other AI apps,0.0,2.0,0.03636
 2026-05-01,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-01,"Media, music & creative",0.0,0.0,0.0
@@ -3152,8 +3152,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-02,MCP & tool use,0.0,2.42857,0.04427
 2026-05-02,"CLI, editors & dev workflow",0.0,5.14286,0.09375
 2026-05-02,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-05-02,"Systems, networking & hardware",0.0,0.71429,0.01302
 2026-05-02,"Courses, books & guides",0.0,1.28571,0.02344
+2026-05-02,"Systems, networking & hardware",0.0,0.71429,0.01302
 2026-05-02,Other AI apps,0.0,2.0,0.03646
 2026-05-02,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-02,"Media, music & creative",2.0,0.28571,0.00521
@@ -3178,8 +3178,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-03,MCP & tool use,0.0,1.42857,0.02625
 2026-05-03,"CLI, editors & dev workflow",0.0,4.57143,0.08399
 2026-05-03,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-05-03,"Systems, networking & hardware",0.0,0.71429,0.01312
 2026-05-03,"Courses, books & guides",3.0,1.57143,0.02887
+2026-05-03,"Systems, networking & hardware",0.0,0.71429,0.01312
 2026-05-03,Other AI apps,0.0,2.0,0.03675
 2026-05-03,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-03,"Media, music & creative",6.0,1.14286,0.021
@@ -3204,8 +3204,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-04,MCP & tool use,4.0,0.57143,0.01053
 2026-05-04,"CLI, editors & dev workflow",2.0,3.57143,0.06579
 2026-05-04,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-05-04,"Systems, networking & hardware",0.0,0.71429,0.01316
 2026-05-04,"Courses, books & guides",0.0,1.57143,0.02895
+2026-05-04,"Systems, networking & hardware",0.0,0.71429,0.01316
 2026-05-04,Other AI apps,0.0,2.0,0.03684
 2026-05-04,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-04,"Media, music & creative",6.0,2.0,0.03684
@@ -3230,8 +3230,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-05,MCP & tool use,4.0,1.14286,0.02105
 2026-05-05,"CLI, editors & dev workflow",0.0,2.28571,0.04211
 2026-05-05,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-05-05,"Systems, networking & hardware",0.0,0.71429,0.01316
 2026-05-05,"Courses, books & guides",0.0,1.57143,0.02895
+2026-05-05,"Systems, networking & hardware",0.0,0.71429,0.01316
 2026-05-05,Other AI apps,0.0,1.57143,0.02895
 2026-05-05,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-05,"Media, music & creative",0.0,2.0,0.03684
@@ -3256,8 +3256,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-06,MCP & tool use,0.0,1.14286,0.02105
 2026-05-06,"CLI, editors & dev workflow",6.0,1.85714,0.03421
 2026-05-06,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-05-06,"Systems, networking & hardware",0.0,0.42857,0.00789
 2026-05-06,"Courses, books & guides",2.0,1.42857,0.02632
+2026-05-06,"Systems, networking & hardware",0.0,0.42857,0.00789
 2026-05-06,Other AI apps,0.0,0.57143,0.01053
 2026-05-06,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-06,"Media, music & creative",0.0,2.0,0.03684
@@ -3282,8 +3282,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-07,MCP & tool use,0.0,1.14286,0.02105
 2026-05-07,"CLI, editors & dev workflow",0.0,1.14286,0.02105
 2026-05-07,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-05-07,"Systems, networking & hardware",5.0,0.71429,0.01316
 2026-05-07,"Courses, books & guides",0.0,1.42857,0.02632
+2026-05-07,"Systems, networking & hardware",5.0,0.71429,0.01316
 2026-05-07,Other AI apps,0.0,0.0,0.0
 2026-05-07,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-07,"Media, music & creative",0.0,2.0,0.03684
@@ -3308,8 +3308,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-08,MCP & tool use,0.0,1.14286,0.02105
 2026-05-08,"CLI, editors & dev workflow",0.0,1.14286,0.02105
 2026-05-08,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-05-08,"Systems, networking & hardware",0.0,0.71429,0.01316
 2026-05-08,"Courses, books & guides",0.0,0.71429,0.01316
+2026-05-08,"Systems, networking & hardware",0.0,0.71429,0.01316
 2026-05-08,Other AI apps,0.0,0.0,0.0
 2026-05-08,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-08,"Media, music & creative",0.0,2.0,0.03684
@@ -3334,8 +3334,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-09,MCP & tool use,0.0,1.14286,0.021
 2026-05-09,"CLI, editors & dev workflow",0.0,1.14286,0.021
 2026-05-09,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-05-09,"Systems, networking & hardware",5.0,1.42857,0.02625
 2026-05-09,"Courses, books & guides",0.0,0.71429,0.01312
+2026-05-09,"Systems, networking & hardware",5.0,1.42857,0.02625
 2026-05-09,Other AI apps,0.0,0.0,0.0
 2026-05-09,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-09,"Media, music & creative",0.0,1.71429,0.0315
@@ -3360,8 +3360,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-10,MCP & tool use,4.0,1.71429,0.03125
 2026-05-10,"CLI, editors & dev workflow",2.0,1.42857,0.02604
 2026-05-10,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-05-10,"Systems, networking & hardware",0.0,1.42857,0.02604
 2026-05-10,"Courses, books & guides",0.0,0.28571,0.00521
+2026-05-10,"Systems, networking & hardware",0.0,1.42857,0.02604
 2026-05-10,Other AI apps,0.0,0.0,0.0
 2026-05-10,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-10,"Media, music & creative",0.0,0.85714,0.01562
@@ -3386,8 +3386,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-11,MCP & tool use,0.0,1.14286,0.02078
 2026-05-11,"CLI, editors & dev workflow",3.0,1.57143,0.02857
 2026-05-11,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-05-11,"Systems, networking & hardware",7.0,2.42857,0.04416
 2026-05-11,"Courses, books & guides",0.0,0.28571,0.00519
+2026-05-11,"Systems, networking & hardware",7.0,2.42857,0.04416
 2026-05-11,Other AI apps,0.0,0.0,0.0
 2026-05-11,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-11,"Media, music & creative",0.0,0.0,0.0
@@ -3412,8 +3412,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-12,MCP & tool use,0.0,0.57143,0.01039
 2026-05-12,"CLI, editors & dev workflow",7.0,2.57143,0.04675
 2026-05-12,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-05-12,"Systems, networking & hardware",9.0,3.71429,0.06753
 2026-05-12,"Courses, books & guides",0.0,0.28571,0.00519
+2026-05-12,"Systems, networking & hardware",9.0,3.71429,0.06753
 2026-05-12,Other AI apps,8.0,1.14286,0.02078
 2026-05-12,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-12,"Media, music & creative",0.0,0.0,0.0
@@ -3438,8 +3438,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-13,MCP & tool use,0.0,0.57143,0.01039
 2026-05-13,"CLI, editors & dev workflow",0.0,1.71429,0.03117
 2026-05-13,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-05-13,"Systems, networking & hardware",8.0,4.85714,0.08831
 2026-05-13,"Courses, books & guides",0.0,0.0,0.0
+2026-05-13,"Systems, networking & hardware",8.0,4.85714,0.08831
 2026-05-13,Other AI apps,1.0,1.28571,0.02338
 2026-05-13,Mobile & desktop apps,5.0,0.71429,0.01299
 2026-05-13,"Media, music & creative",0.0,0.0,0.0
@@ -3464,8 +3464,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-14,MCP & tool use,0.0,0.57143,0.01039
 2026-05-14,"CLI, editors & dev workflow",0.0,1.71429,0.03117
 2026-05-14,"Infra, cloud & self-hosting",3.0,0.42857,0.00779
-2026-05-14,"Systems, networking & hardware",1.0,4.28571,0.07792
 2026-05-14,"Courses, books & guides",0.0,0.0,0.0
+2026-05-14,"Systems, networking & hardware",1.0,4.28571,0.07792
 2026-05-14,Other AI apps,7.0,2.28571,0.04156
 2026-05-14,Mobile & desktop apps,0.0,0.71429,0.01299
 2026-05-14,"Media, music & creative",0.0,0.0,0.0
@@ -3490,8 +3490,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-15,MCP & tool use,0.0,0.57143,0.01039
 2026-05-15,"CLI, editors & dev workflow",0.0,1.71429,0.03117
 2026-05-15,"Infra, cloud & self-hosting",10.0,1.85714,0.03377
-2026-05-15,"Systems, networking & hardware",0.0,4.28571,0.07792
 2026-05-15,"Courses, books & guides",0.0,0.0,0.0
+2026-05-15,"Systems, networking & hardware",0.0,4.28571,0.07792
 2026-05-15,Other AI apps,0.0,2.28571,0.04156
 2026-05-15,Mobile & desktop apps,1.0,0.85714,0.01558
 2026-05-15,"Media, music & creative",0.0,0.0,0.0
@@ -3516,8 +3516,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-16,MCP & tool use,3.0,1.0,0.01818
 2026-05-16,"CLI, editors & dev workflow",0.0,1.71429,0.03117
 2026-05-16,"Infra, cloud & self-hosting",6.0,2.71429,0.04935
-2026-05-16,"Systems, networking & hardware",0.0,3.57143,0.06494
 2026-05-16,"Courses, books & guides",0.0,0.0,0.0
+2026-05-16,"Systems, networking & hardware",0.0,3.57143,0.06494
 2026-05-16,Other AI apps,0.0,2.28571,0.04156
 2026-05-16,Mobile & desktop apps,0.0,0.85714,0.01558
 2026-05-16,"Media, music & creative",0.0,0.0,0.0
@@ -3542,8 +3542,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-17,MCP & tool use,0.0,0.42857,0.00785
 2026-05-17,"CLI, editors & dev workflow",0.0,1.42857,0.02618
 2026-05-17,"Infra, cloud & self-hosting",4.0,3.28571,0.06021
-2026-05-17,"Systems, networking & hardware",0.0,3.57143,0.06545
 2026-05-17,"Courses, books & guides",0.0,0.0,0.0
+2026-05-17,"Systems, networking & hardware",0.0,3.57143,0.06545
 2026-05-17,Other AI apps,0.0,2.28571,0.04188
 2026-05-17,Mobile & desktop apps,0.0,0.85714,0.01571
 2026-05-17,"Media, music & creative",0.0,0.0,0.0
@@ -3568,8 +3568,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-18,MCP & tool use,2.0,0.71429,0.01309
 2026-05-18,"CLI, editors & dev workflow",0.0,1.0,0.01832
 2026-05-18,"Infra, cloud & self-hosting",8.0,4.42857,0.08115
-2026-05-18,"Systems, networking & hardware",0.0,2.57143,0.04712
 2026-05-18,"Courses, books & guides",0.0,0.0,0.0
+2026-05-18,"Systems, networking & hardware",0.0,2.57143,0.04712
 2026-05-18,Other AI apps,0.0,2.28571,0.04188
 2026-05-18,Mobile & desktop apps,0.0,0.85714,0.01571
 2026-05-18,"Media, music & creative",0.0,0.0,0.0
@@ -3594,8 +3594,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-19,MCP & tool use,0.0,0.71429,0.01309
 2026-05-19,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-05-19,"Infra, cloud & self-hosting",4.0,5.0,0.09162
-2026-05-19,"Systems, networking & hardware",3.0,1.71429,0.03141
 2026-05-19,"Courses, books & guides",0.0,0.0,0.0
+2026-05-19,"Systems, networking & hardware",3.0,1.71429,0.03141
 2026-05-19,Other AI apps,0.0,1.14286,0.02094
 2026-05-19,Mobile & desktop apps,0.0,0.85714,0.01571
 2026-05-19,"Media, music & creative",0.0,0.0,0.0
@@ -3620,8 +3620,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-20,MCP & tool use,0.0,0.71429,0.01309
 2026-05-20,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-05-20,"Infra, cloud & self-hosting",0.0,5.0,0.09162
-2026-05-20,"Systems, networking & hardware",4.0,1.14286,0.02094
 2026-05-20,"Courses, books & guides",0.0,0.0,0.0
+2026-05-20,"Systems, networking & hardware",4.0,1.14286,0.02094
 2026-05-20,Other AI apps,0.0,1.0,0.01832
 2026-05-20,Mobile & desktop apps,0.0,0.14286,0.00262
 2026-05-20,"Media, music & creative",0.0,0.0,0.0
@@ -3646,8 +3646,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-21,MCP & tool use,0.0,0.71429,0.01309
 2026-05-21,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-05-21,"Infra, cloud & self-hosting",0.0,4.57143,0.08377
-2026-05-21,"Systems, networking & hardware",0.0,1.0,0.01832
 2026-05-21,"Courses, books & guides",6.0,0.85714,0.01571
+2026-05-21,"Systems, networking & hardware",0.0,1.0,0.01832
 2026-05-21,Other AI apps,0.0,0.0,0.0
 2026-05-21,Mobile & desktop apps,0.0,0.14286,0.00262
 2026-05-21,"Media, music & creative",0.0,0.0,0.0
@@ -3672,8 +3672,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-22,MCP & tool use,3.0,1.14286,0.02094
 2026-05-22,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-05-22,"Infra, cloud & self-hosting",4.0,3.71429,0.06806
-2026-05-22,"Systems, networking & hardware",0.0,1.0,0.01832
 2026-05-22,"Courses, books & guides",2.0,1.14286,0.02094
+2026-05-22,"Systems, networking & hardware",0.0,1.0,0.01832
 2026-05-22,Other AI apps,0.0,0.0,0.0
 2026-05-22,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-22,"Media, music & creative",0.0,0.0,0.0
@@ -3698,8 +3698,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-23,MCP & tool use,6.0,1.57143,0.0288
 2026-05-23,"CLI, editors & dev workflow",1.0,0.14286,0.00262
 2026-05-23,"Infra, cloud & self-hosting",8.0,4.0,0.0733
-2026-05-23,"Systems, networking & hardware",0.0,1.0,0.01832
 2026-05-23,"Courses, books & guides",7.0,2.14286,0.03927
+2026-05-23,"Systems, networking & hardware",0.0,1.0,0.01832
 2026-05-23,Other AI apps,0.0,0.0,0.0
 2026-05-23,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-23,"Media, music & creative",0.0,0.0,0.0
@@ -3724,8 +3724,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-24,MCP & tool use,3.0,2.0,0.03636
 2026-05-24,"CLI, editors & dev workflow",0.0,0.14286,0.0026
 2026-05-24,"Infra, cloud & self-hosting",0.0,3.42857,0.06234
-2026-05-24,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-05-24,"Courses, books & guides",7.0,3.14286,0.05714
+2026-05-24,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-05-24,Other AI apps,1.0,0.14286,0.0026
 2026-05-24,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-24,"Media, music & creative",0.0,0.0,0.0
@@ -3750,8 +3750,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-25,MCP & tool use,0.0,1.71429,0.03117
 2026-05-25,"CLI, editors & dev workflow",0.0,0.14286,0.0026
 2026-05-25,"Infra, cloud & self-hosting",0.0,2.28571,0.04156
-2026-05-25,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-05-25,"Courses, books & guides",9.0,4.42857,0.08052
+2026-05-25,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-05-25,Other AI apps,0.0,0.14286,0.0026
 2026-05-25,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-25,"Media, music & creative",0.0,0.0,0.0
@@ -3776,8 +3776,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-26,MCP & tool use,0.0,1.71429,0.03117
 2026-05-26,"CLI, editors & dev workflow",0.0,0.14286,0.0026
 2026-05-26,"Infra, cloud & self-hosting",0.0,1.71429,0.03117
-2026-05-26,"Systems, networking & hardware",0.0,0.57143,0.01039
 2026-05-26,"Courses, books & guides",8.0,5.57143,0.1013
+2026-05-26,"Systems, networking & hardware",0.0,0.57143,0.01039
 2026-05-26,Other AI apps,0.0,0.14286,0.0026
 2026-05-26,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-26,"Media, music & creative",0.0,0.0,0.0
@@ -3802,8 +3802,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-27,MCP & tool use,0.0,1.71429,0.03117
 2026-05-27,"CLI, editors & dev workflow",0.0,0.14286,0.0026
 2026-05-27,"Infra, cloud & self-hosting",0.0,1.71429,0.03117
-2026-05-27,"Systems, networking & hardware",0.0,0.0,0.0
 2026-05-27,"Courses, books & guides",12.0,7.28571,0.13247
+2026-05-27,"Systems, networking & hardware",0.0,0.0,0.0
 2026-05-27,Other AI apps,0.0,0.14286,0.0026
 2026-05-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-27,"Media, music & creative",0.0,0.0,0.0
@@ -3828,8 +3828,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-28,MCP & tool use,0.0,1.71429,0.03117
 2026-05-28,"CLI, editors & dev workflow",0.0,0.14286,0.0026
 2026-05-28,"Infra, cloud & self-hosting",0.0,1.71429,0.03117
-2026-05-28,"Systems, networking & hardware",0.0,0.0,0.0
 2026-05-28,"Courses, books & guides",0.0,6.42857,0.11688
+2026-05-28,"Systems, networking & hardware",0.0,0.0,0.0
 2026-05-28,Other AI apps,1.0,0.28571,0.00519
 2026-05-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-28,"Media, music & creative",10.0,1.42857,0.02597
@@ -3854,8 +3854,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-29,MCP & tool use,0.0,1.28571,0.02338
 2026-05-29,"CLI, editors & dev workflow",0.0,0.14286,0.0026
 2026-05-29,"Infra, cloud & self-hosting",0.0,1.14286,0.02078
-2026-05-29,"Systems, networking & hardware",0.0,0.0,0.0
 2026-05-29,"Courses, books & guides",5.0,6.85714,0.12468
+2026-05-29,"Systems, networking & hardware",0.0,0.0,0.0
 2026-05-29,Other AI apps,10.0,1.71429,0.03117
 2026-05-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-29,"Media, music & creative",10.0,2.85714,0.05195
@@ -3880,8 +3880,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-30,MCP & tool use,0.0,0.42857,0.00779
 2026-05-30,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-05-30,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-05-30,"Systems, networking & hardware",0.0,0.0,0.0
 2026-05-30,"Courses, books & guides",0.0,5.85714,0.10649
+2026-05-30,"Systems, networking & hardware",0.0,0.0,0.0
 2026-05-30,Other AI apps,8.0,2.85714,0.05195
 2026-05-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-30,"Media, music & creative",10.0,4.28571,0.07792
@@ -3906,8 +3906,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-31,MCP & tool use,0.0,0.0,0.0
 2026-05-31,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-05-31,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-05-31,"Systems, networking & hardware",0.0,0.0,0.0
 2026-05-31,"Courses, books & guides",1.0,5.0,0.09091
+2026-05-31,"Systems, networking & hardware",0.0,0.0,0.0
 2026-05-31,Other AI apps,0.0,2.71429,0.04935
 2026-05-31,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-31,"Media, music & creative",9.0,5.57143,0.1013
@@ -3932,8 +3932,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-01,MCP & tool use,0.0,0.0,0.0
 2026-06-01,"CLI, editors & dev workflow",5.0,0.71429,0.01299
 2026-06-01,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-06-01,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-01,"Courses, books & guides",0.0,3.71429,0.06753
+2026-06-01,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-01,Other AI apps,0.0,2.71429,0.04935
 2026-06-01,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-01,"Media, music & creative",10.0,7.0,0.12727
@@ -3958,8 +3958,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-02,MCP & tool use,0.0,0.0,0.0
 2026-06-02,"CLI, editors & dev workflow",0.0,0.71429,0.01299
 2026-06-02,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-06-02,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-02,"Courses, books & guides",0.0,2.57143,0.04675
+2026-06-02,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-02,Other AI apps,0.0,2.71429,0.04935
 2026-06-02,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-02,"Media, music & creative",7.0,8.0,0.14545
@@ -3984,8 +3984,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-03,MCP & tool use,10.0,1.42857,0.02597
 2026-06-03,"CLI, editors & dev workflow",0.0,0.71429,0.01299
 2026-06-03,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-06-03,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-03,"Courses, books & guides",0.0,0.85714,0.01558
+2026-06-03,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-03,Other AI apps,0.0,2.71429,0.04935
 2026-06-03,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-03,"Media, music & creative",0.0,8.0,0.14545
@@ -4010,8 +4010,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-04,MCP & tool use,10.0,2.85714,0.05195
 2026-06-04,"CLI, editors & dev workflow",0.0,0.71429,0.01299
 2026-06-04,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-06-04,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-04,"Courses, books & guides",0.0,0.85714,0.01558
+2026-06-04,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-04,Other AI apps,0.0,2.57143,0.04675
 2026-06-04,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-04,"Media, music & creative",0.0,6.57143,0.11948
@@ -4036,8 +4036,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-05,MCP & tool use,10.0,4.28571,0.07792
 2026-06-05,"CLI, editors & dev workflow",6.0,1.57143,0.02857
 2026-06-05,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-06-05,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-05,"Courses, books & guides",8.0,1.28571,0.02338
+2026-06-05,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-05,Other AI apps,0.0,1.14286,0.02078
 2026-06-05,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-05,"Media, music & creative",0.0,5.14286,0.09351
@@ -4062,8 +4062,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-06,MCP & tool use,9.0,5.57143,0.1013
 2026-06-06,"CLI, editors & dev workflow",0.0,1.57143,0.02857
 2026-06-06,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-06-06,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-06,"Courses, books & guides",7.0,2.28571,0.04156
+2026-06-06,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-06,Other AI apps,0.0,0.0,0.0
 2026-06-06,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-06,"Media, music & creative",0.0,3.71429,0.06753
@@ -4088,8 +4088,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-07,MCP & tool use,0.0,5.57143,0.1013
 2026-06-07,"CLI, editors & dev workflow",0.0,1.57143,0.02857
 2026-06-07,"Infra, cloud & self-hosting",10.0,1.42857,0.02597
-2026-06-07,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-07,"Courses, books & guides",0.0,2.14286,0.03896
+2026-06-07,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-07,Other AI apps,8.0,1.14286,0.02078
 2026-06-07,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-07,"Media, music & creative",0.0,2.42857,0.04416
@@ -4114,8 +4114,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-08,MCP & tool use,0.0,5.57143,0.1013
 2026-06-08,"CLI, editors & dev workflow",0.0,0.85714,0.01558
 2026-06-08,"Infra, cloud & self-hosting",0.0,1.42857,0.02597
-2026-06-08,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-08,"Courses, books & guides",9.0,3.42857,0.06234
+2026-06-08,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-08,Other AI apps,5.0,1.85714,0.03377
 2026-06-08,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-08,"Media, music & creative",0.0,1.0,0.01818
@@ -4140,8 +4140,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-09,MCP & tool use,0.0,5.57143,0.1013
 2026-06-09,"CLI, editors & dev workflow",0.0,0.85714,0.01558
 2026-06-09,"Infra, cloud & self-hosting",5.0,2.14286,0.03896
-2026-06-09,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-09,"Courses, books & guides",0.0,3.42857,0.06234
+2026-06-09,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-09,Other AI apps,0.0,1.85714,0.03377
 2026-06-09,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-09,"Media, music & creative",0.0,0.0,0.0
@@ -4166,8 +4166,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-10,MCP & tool use,0.0,4.14286,0.07532
 2026-06-10,"CLI, editors & dev workflow",0.0,0.85714,0.01558
 2026-06-10,"Infra, cloud & self-hosting",0.0,2.14286,0.03896
-2026-06-10,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-10,"Courses, books & guides",3.0,3.85714,0.07013
+2026-06-10,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-10,Other AI apps,1.0,2.0,0.03636
 2026-06-10,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-10,"Media, music & creative",0.0,0.0,0.0
@@ -4192,8 +4192,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-11,MCP & tool use,0.0,2.71429,0.04935
 2026-06-11,"CLI, editors & dev workflow",0.0,0.85714,0.01558
 2026-06-11,"Infra, cloud & self-hosting",0.0,2.14286,0.03896
-2026-06-11,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-11,"Courses, books & guides",0.0,3.85714,0.07013
+2026-06-11,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-11,Other AI apps,0.0,2.0,0.03636
 2026-06-11,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-11,"Media, music & creative",2.0,0.28571,0.00519
@@ -4218,8 +4218,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-12,MCP & tool use,0.0,1.28571,0.02338
 2026-06-12,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-06-12,"Infra, cloud & self-hosting",0.0,2.14286,0.03896
-2026-06-12,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-12,"Courses, books & guides",0.0,2.71429,0.04935
+2026-06-12,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-12,Other AI apps,0.0,2.0,0.03636
 2026-06-12,Mobile & desktop apps,10.0,1.42857,0.02597
 2026-06-12,"Media, music & creative",0.0,0.28571,0.00519
@@ -4244,8 +4244,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-13,MCP & tool use,0.0,0.0,0.0
 2026-06-13,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-06-13,"Infra, cloud & self-hosting",9.0,3.42857,0.06234
-2026-06-13,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-13,"Courses, books & guides",0.0,1.71429,0.03117
+2026-06-13,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-13,Other AI apps,0.0,2.0,0.03636
 2026-06-13,Mobile & desktop apps,7.0,2.42857,0.04416
 2026-06-13,"Media, music & creative",0.0,0.28571,0.00519
@@ -4270,8 +4270,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-14,MCP & tool use,0.0,0.0,0.0
 2026-06-14,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-06-14,"Infra, cloud & self-hosting",5.0,2.71429,0.04935
-2026-06-14,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-14,"Courses, books & guides",0.0,1.71429,0.03117
+2026-06-14,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-14,Other AI apps,1.0,1.0,0.01818
 2026-06-14,Mobile & desktop apps,8.0,3.57143,0.06494
 2026-06-14,"Media, music & creative",0.0,0.28571,0.00519
@@ -4296,8 +4296,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-15,MCP & tool use,0.0,0.0,0.0
 2026-06-15,"CLI, editors & dev workflow",10.0,1.42857,0.02597
 2026-06-15,"Infra, cloud & self-hosting",4.0,3.28571,0.05974
-2026-06-15,"Systems, networking & hardware",10.0,1.42857,0.02597
 2026-06-15,"Courses, books & guides",9.0,1.71429,0.03117
+2026-06-15,"Systems, networking & hardware",10.0,1.42857,0.02597
 2026-06-15,Other AI apps,0.0,0.28571,0.00519
 2026-06-15,Mobile & desktop apps,0.0,3.57143,0.06494
 2026-06-15,"Media, music & creative",0.0,0.28571,0.00519
@@ -4322,8 +4322,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-16,MCP & tool use,3.0,0.42857,0.00779
 2026-06-16,"CLI, editors & dev workflow",0.0,1.42857,0.02597
 2026-06-16,"Infra, cloud & self-hosting",16.0,4.85714,0.08831
-2026-06-16,"Systems, networking & hardware",0.0,1.42857,0.02597
 2026-06-16,"Courses, books & guides",7.0,2.71429,0.04935
+2026-06-16,"Systems, networking & hardware",0.0,1.42857,0.02597
 2026-06-16,Other AI apps,0.0,0.28571,0.00519
 2026-06-16,Mobile & desktop apps,5.0,4.28571,0.07792
 2026-06-16,"Media, music & creative",0.0,0.28571,0.00519
@@ -4348,8 +4348,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-17,MCP & tool use,0.0,0.42857,0.00779
 2026-06-17,"CLI, editors & dev workflow",0.0,1.42857,0.02597
 2026-06-17,"Infra, cloud & self-hosting",16.0,7.14286,0.12987
-2026-06-17,"Systems, networking & hardware",13.0,3.28571,0.05974
 2026-06-17,"Courses, books & guides",10.0,3.71429,0.06753
+2026-06-17,"Systems, networking & hardware",13.0,3.28571,0.05974
 2026-06-17,Other AI apps,0.0,0.14286,0.0026
 2026-06-17,Mobile & desktop apps,0.0,4.28571,0.07792
 2026-06-17,"Media, music & creative",0.0,0.28571,0.00519
@@ -4374,8 +4374,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-18,MCP & tool use,10.0,1.85714,0.03377
 2026-06-18,"CLI, editors & dev workflow",0.0,1.42857,0.02597
 2026-06-18,"Infra, cloud & self-hosting",7.0,8.14286,0.14805
-2026-06-18,"Systems, networking & hardware",9.0,4.57143,0.08312
 2026-06-18,"Courses, books & guides",0.0,3.71429,0.06753
+2026-06-18,"Systems, networking & hardware",9.0,4.57143,0.08312
 2026-06-18,Other AI apps,0.0,0.14286,0.0026
 2026-06-18,Mobile & desktop apps,1.0,4.42857,0.08052
 2026-06-18,"Media, music & creative",4.0,0.57143,0.01039
@@ -4400,8 +4400,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-19,MCP & tool use,5.0,2.57143,0.04675
 2026-06-19,"CLI, editors & dev workflow",0.0,1.42857,0.02597
 2026-06-19,"Infra, cloud & self-hosting",0.0,8.14286,0.14805
-2026-06-19,"Systems, networking & hardware",9.0,5.85714,0.10649
 2026-06-19,"Courses, books & guides",8.0,4.85714,0.08831
+2026-06-19,"Systems, networking & hardware",9.0,5.85714,0.10649
 2026-06-19,Other AI apps,0.0,0.14286,0.0026
 2026-06-19,Mobile & desktop apps,0.0,3.0,0.05455
 2026-06-19,"Media, music & creative",0.0,0.57143,0.01039
@@ -4426,8 +4426,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-20,MCP & tool use,14.0,4.57143,0.08312
 2026-06-20,"CLI, editors & dev workflow",8.0,2.57143,0.04675
 2026-06-20,"Infra, cloud & self-hosting",0.0,6.85714,0.12468
-2026-06-20,"Systems, networking & hardware",0.0,5.85714,0.10649
 2026-06-20,"Courses, books & guides",6.0,5.71429,0.1039
+2026-06-20,"Systems, networking & hardware",0.0,5.85714,0.10649
 2026-06-20,Other AI apps,0.0,0.14286,0.0026
 2026-06-20,Mobile & desktop apps,0.0,2.0,0.03636
 2026-06-20,"Media, music & creative",0.0,0.57143,0.01039
@@ -4452,8 +4452,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-21,MCP & tool use,7.0,5.57143,0.1013
 2026-06-21,"CLI, editors & dev workflow",13.0,4.42857,0.08052
 2026-06-21,"Infra, cloud & self-hosting",0.0,6.14286,0.11169
-2026-06-21,"Systems, networking & hardware",0.0,5.85714,0.10649
 2026-06-21,"Courses, books & guides",0.0,5.71429,0.1039
+2026-06-21,"Systems, networking & hardware",0.0,5.85714,0.10649
 2026-06-21,Other AI apps,4.0,0.57143,0.01039
 2026-06-21,Mobile & desktop apps,2.0,1.14286,0.02078
 2026-06-21,"Media, music & creative",0.0,0.57143,0.01039
@@ -4478,8 +4478,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-22,MCP & tool use,10.0,7.0,0.12727
 2026-06-22,"CLI, editors & dev workflow",10.0,4.42857,0.08052
 2026-06-22,"Infra, cloud & self-hosting",0.0,5.57143,0.1013
-2026-06-22,"Systems, networking & hardware",0.0,4.42857,0.08052
 2026-06-22,"Courses, books & guides",0.0,4.42857,0.08052
+2026-06-22,"Systems, networking & hardware",0.0,4.42857,0.08052
 2026-06-22,Other AI apps,0.0,0.57143,0.01039
 2026-06-22,Mobile & desktop apps,0.0,1.14286,0.02078
 2026-06-22,"Media, music & creative",0.0,0.57143,0.01039
@@ -4504,8 +4504,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-23,MCP & tool use,0.0,6.57143,0.11948
 2026-06-23,"CLI, editors & dev workflow",17.0,6.85714,0.12468
 2026-06-23,"Infra, cloud & self-hosting",0.0,3.28571,0.05974
-2026-06-23,"Systems, networking & hardware",0.0,4.42857,0.08052
 2026-06-23,"Courses, books & guides",0.0,3.42857,0.06234
+2026-06-23,"Systems, networking & hardware",0.0,4.42857,0.08052
 2026-06-23,Other AI apps,8.0,1.71429,0.03117
 2026-06-23,Mobile & desktop apps,0.0,0.42857,0.00779
 2026-06-23,"Media, music & creative",0.0,0.57143,0.01039
@@ -4530,8 +4530,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-24,MCP & tool use,0.0,6.57143,0.11948
 2026-06-24,"CLI, editors & dev workflow",4.0,7.42857,0.13506
 2026-06-24,"Infra, cloud & self-hosting",0.0,1.0,0.01818
-2026-06-24,"Systems, networking & hardware",0.0,2.57143,0.04675
 2026-06-24,"Courses, books & guides",0.0,2.0,0.03636
+2026-06-24,"Systems, networking & hardware",0.0,2.57143,0.04675
 2026-06-24,Other AI apps,0.0,1.71429,0.03117
 2026-06-24,Mobile & desktop apps,0.0,0.42857,0.00779
 2026-06-24,"Media, music & creative",0.0,0.57143,0.01039
@@ -4556,8 +4556,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-25,MCP & tool use,0.0,5.14286,0.09351
 2026-06-25,"CLI, editors & dev workflow",0.0,7.42857,0.13506
 2026-06-25,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-06-25,"Systems, networking & hardware",0.0,1.28571,0.02338
 2026-06-25,"Courses, books & guides",0.0,2.0,0.03636
+2026-06-25,"Systems, networking & hardware",0.0,1.28571,0.02338
 2026-06-25,Other AI apps,0.0,1.71429,0.03117
 2026-06-25,Mobile & desktop apps,15.0,2.42857,0.04416
 2026-06-25,"Media, music & creative",0.0,0.0,0.0
@@ -4582,8 +4582,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-26,MCP & tool use,7.0,5.42857,0.0987
 2026-06-26,"CLI, editors & dev workflow",0.0,7.42857,0.13506
 2026-06-26,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-06-26,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-26,"Courses, books & guides",0.0,0.85714,0.01558
+2026-06-26,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-26,Other AI apps,0.0,1.71429,0.03117
 2026-06-26,Mobile & desktop apps,6.0,3.28571,0.05974
 2026-06-26,"Media, music & creative",0.0,0.0,0.0
@@ -4608,8 +4608,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-27,MCP & tool use,2.0,3.71429,0.06753
 2026-06-27,"CLI, editors & dev workflow",7.0,7.28571,0.13247
 2026-06-27,"Infra, cloud & self-hosting",11.0,1.57143,0.02857
-2026-06-27,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-27,"Courses, books & guides",0.0,0.0,0.0
+2026-06-27,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-27,Other AI apps,0.0,1.71429,0.03117
 2026-06-27,Mobile & desktop apps,10.0,4.71429,0.08571
 2026-06-27,"Media, music & creative",0.0,0.0,0.0
@@ -4634,8 +4634,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-28,MCP & tool use,0.0,2.71429,0.04935
 2026-06-28,"CLI, editors & dev workflow",0.0,5.42857,0.0987
 2026-06-28,"Infra, cloud & self-hosting",13.0,3.42857,0.06234
-2026-06-28,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-28,"Courses, books & guides",3.0,0.42857,0.00779
+2026-06-28,"Systems, networking & hardware",0.0,0.0,0.0
 2026-06-28,Other AI apps,0.0,1.14286,0.02078
 2026-06-28,Mobile & desktop apps,14.0,6.42857,0.11688
 2026-06-28,"Media, music & creative",0.0,0.0,0.0
@@ -4660,8 +4660,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-29,MCP & tool use,5.0,2.0,0.03636
 2026-06-29,"CLI, editors & dev workflow",0.0,4.0,0.07273
 2026-06-29,"Infra, cloud & self-hosting",9.0,4.71429,0.08571
-2026-06-29,"Systems, networking & hardware",4.0,0.57143,0.01039
 2026-06-29,"Courses, books & guides",0.0,0.42857,0.00779
+2026-06-29,"Systems, networking & hardware",4.0,0.57143,0.01039
 2026-06-29,Other AI apps,0.0,1.14286,0.02078
 2026-06-29,Mobile & desktop apps,13.0,8.28571,0.15065
 2026-06-29,"Media, music & creative",0.0,0.0,0.0
@@ -4686,8 +4686,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-30,MCP & tool use,1.0,2.14286,0.03896
 2026-06-30,"CLI, editors & dev workflow",0.0,1.57143,0.02857
 2026-06-30,"Infra, cloud & self-hosting",4.0,5.28571,0.0961
-2026-06-30,"Systems, networking & hardware",8.0,1.71429,0.03117
 2026-06-30,"Courses, books & guides",0.0,0.42857,0.00779
+2026-06-30,"Systems, networking & hardware",8.0,1.71429,0.03117
 2026-06-30,Other AI apps,0.0,0.0,0.0
 2026-06-30,Mobile & desktop apps,17.0,10.71429,0.19481
 2026-06-30,"Media, music & creative",0.0,0.0,0.0
@@ -4712,8 +4712,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-01,MCP & tool use,11.0,3.71429,0.06753
 2026-07-01,"CLI, editors & dev workflow",0.0,1.0,0.01818
 2026-07-01,"Infra, cloud & self-hosting",2.0,5.57143,0.1013
-2026-07-01,"Systems, networking & hardware",0.0,1.71429,0.03117
 2026-07-01,"Courses, books & guides",0.0,0.42857,0.00779
+2026-07-01,"Systems, networking & hardware",0.0,1.71429,0.03117
 2026-07-01,Other AI apps,0.0,0.0,0.0
 2026-07-01,Mobile & desktop apps,7.0,11.71429,0.21299
 2026-07-01,"Media, music & creative",10.0,1.42857,0.02597
@@ -4738,8 +4738,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-02,MCP & tool use,5.0,4.42857,0.08052
 2026-07-02,"CLI, editors & dev workflow",0.0,1.0,0.01818
 2026-07-02,"Infra, cloud & self-hosting",0.0,5.57143,0.1013
-2026-07-02,"Systems, networking & hardware",0.0,1.71429,0.03117
 2026-07-02,"Courses, books & guides",0.0,0.42857,0.00779
+2026-07-02,"Systems, networking & hardware",0.0,1.71429,0.03117
 2026-07-02,Other AI apps,0.0,0.0,0.0
 2026-07-02,Mobile & desktop apps,2.0,9.85714,0.17922
 2026-07-02,"Media, music & creative",7.0,2.42857,0.04416
@@ -4764,8 +4764,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-03,MCP & tool use,7.0,4.42857,0.08052
 2026-07-03,"CLI, editors & dev workflow",0.0,1.0,0.01818
 2026-07-03,"Infra, cloud & self-hosting",0.0,5.57143,0.1013
-2026-07-03,"Systems, networking & hardware",0.0,1.71429,0.03117
 2026-07-03,"Courses, books & guides",0.0,0.42857,0.00779
+2026-07-03,"Systems, networking & hardware",0.0,1.71429,0.03117
 2026-07-03,Other AI apps,0.0,0.0,0.0
 2026-07-03,Mobile & desktop apps,0.0,9.0,0.16364
 2026-07-03,"Media, music & creative",7.0,3.42857,0.06234
@@ -4790,8 +4790,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-04,MCP & tool use,5.0,4.85714,0.08831
 2026-07-04,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-07-04,"Infra, cloud & self-hosting",2.0,4.28571,0.07792
-2026-07-04,"Systems, networking & hardware",0.0,1.71429,0.03117
 2026-07-04,"Courses, books & guides",0.0,0.42857,0.00779
+2026-07-04,"Systems, networking & hardware",0.0,1.71429,0.03117
 2026-07-04,Other AI apps,0.0,0.0,0.0
 2026-07-04,Mobile & desktop apps,0.0,7.57143,0.13766
 2026-07-04,"Media, music & creative",0.0,3.42857,0.06234
@@ -4816,8 +4816,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-05,MCP & tool use,6.0,5.71429,0.1039
 2026-07-05,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-07-05,"Infra, cloud & self-hosting",2.0,2.71429,0.04935
-2026-07-05,"Systems, networking & hardware",0.0,1.71429,0.03117
 2026-07-05,"Courses, books & guides",0.0,0.0,0.0
+2026-07-05,"Systems, networking & hardware",0.0,1.71429,0.03117
 2026-07-05,Other AI apps,0.0,0.0,0.0
 2026-07-05,Mobile & desktop apps,0.0,5.57143,0.1013
 2026-07-05,"Media, music & creative",0.0,3.42857,0.06234
@@ -4842,8 +4842,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-06,MCP & tool use,0.0,5.0,0.09091
 2026-07-06,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-07-06,"Infra, cloud & self-hosting",5.0,2.14286,0.03896
-2026-07-06,"Systems, networking & hardware",0.0,1.14286,0.02078
 2026-07-06,"Courses, books & guides",0.0,0.0,0.0
+2026-07-06,"Systems, networking & hardware",0.0,1.14286,0.02078
 2026-07-06,Other AI apps,0.0,0.0,0.0
 2026-07-06,Mobile & desktop apps,0.0,3.71429,0.06753
 2026-07-06,"Media, music & creative",0.0,3.42857,0.06234
@@ -4868,8 +4868,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-07,MCP & tool use,0.0,4.85714,0.08831
 2026-07-07,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-07-07,"Infra, cloud & self-hosting",7.0,2.57143,0.04675
-2026-07-07,"Systems, networking & hardware",0.0,0.0,0.0
 2026-07-07,"Courses, books & guides",0.0,0.0,0.0
+2026-07-07,"Systems, networking & hardware",0.0,0.0,0.0
 2026-07-07,Other AI apps,0.0,0.0,0.0
 2026-07-07,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-07-07,"Media, music & creative",0.0,3.42857,0.06234
@@ -4894,8 +4894,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-08,MCP & tool use,0.0,3.28571,0.05974
 2026-07-08,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-07-08,"Infra, cloud & self-hosting",7.0,3.28571,0.05974
-2026-07-08,"Systems, networking & hardware",0.0,0.0,0.0
 2026-07-08,"Courses, books & guides",0.0,0.0,0.0
+2026-07-08,"Systems, networking & hardware",0.0,0.0,0.0
 2026-07-08,Other AI apps,0.0,0.0,0.0
 2026-07-08,Mobile & desktop apps,0.0,0.28571,0.00519
 2026-07-08,"Media, music & creative",0.0,2.0,0.03636
@@ -4920,8 +4920,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-09,MCP & tool use,0.0,2.57143,0.04675
 2026-07-09,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-07-09,"Infra, cloud & self-hosting",12.0,5.0,0.09091
-2026-07-09,"Systems, networking & hardware",0.0,0.0,0.0
 2026-07-09,"Courses, books & guides",0.0,0.0,0.0
+2026-07-09,"Systems, networking & hardware",0.0,0.0,0.0
 2026-07-09,Other AI apps,0.0,0.0,0.0
 2026-07-09,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-09,"Media, music & creative",0.0,1.0,0.01818
@@ -4946,8 +4946,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-10,MCP & tool use,5.0,2.28571,0.04156
 2026-07-10,"CLI, editors & dev workflow",9.0,1.28571,0.02338
 2026-07-10,"Infra, cloud & self-hosting",0.0,5.0,0.09091
-2026-07-10,"Systems, networking & hardware",0.0,0.0,0.0
 2026-07-10,"Courses, books & guides",1.0,0.14286,0.0026
+2026-07-10,"Systems, networking & hardware",0.0,0.0,0.0
 2026-07-10,Other AI apps,0.0,0.0,0.0
 2026-07-10,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-10,"Media, music & creative",0.0,0.0,0.0
@@ -4972,8 +4972,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-11,MCP & tool use,10.0,3.0,0.05455
 2026-07-11,"CLI, editors & dev workflow",2.0,1.57143,0.02857
 2026-07-11,"Infra, cloud & self-hosting",0.0,4.71429,0.08571
-2026-07-11,"Systems, networking & hardware",15.0,2.14286,0.03896
 2026-07-11,"Courses, books & guides",0.0,0.14286,0.0026
+2026-07-11,"Systems, networking & hardware",15.0,2.14286,0.03896
 2026-07-11,Other AI apps,0.0,0.0,0.0
 2026-07-11,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-11,"Media, music & creative",0.0,0.0,0.0
@@ -4998,8 +4998,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-12,MCP & tool use,3.0,2.57143,0.04675
 2026-07-12,"CLI, editors & dev workflow",10.0,3.0,0.05455
 2026-07-12,"Infra, cloud & self-hosting",6.0,5.28571,0.0961
-2026-07-12,"Systems, networking & hardware",16.0,4.42857,0.08052
 2026-07-12,"Courses, books & guides",0.0,0.14286,0.0026
+2026-07-12,"Systems, networking & hardware",16.0,4.42857,0.08052
 2026-07-12,Other AI apps,0.0,0.0,0.0
 2026-07-12,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-12,"Media, music & creative",0.0,0.0,0.0
@@ -5024,8 +5024,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-13,MCP & tool use,9.0,3.85714,0.07013
 2026-07-13,"CLI, editors & dev workflow",0.0,3.0,0.05455
 2026-07-13,"Infra, cloud & self-hosting",0.0,4.57143,0.08312
-2026-07-13,"Systems, networking & hardware",0.0,4.42857,0.08052
 2026-07-13,"Courses, books & guides",3.0,0.57143,0.01039
+2026-07-13,"Systems, networking & hardware",0.0,4.42857,0.08052
 2026-07-13,Other AI apps,0.0,0.0,0.0
 2026-07-13,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-13,"Media, music & creative",0.0,0.0,0.0
@@ -5050,8 +5050,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-14,MCP & tool use,0.0,3.85714,0.07013
 2026-07-14,"CLI, editors & dev workflow",12.0,4.71429,0.08571
 2026-07-14,"Infra, cloud & self-hosting",0.0,3.57143,0.06494
-2026-07-14,"Systems, networking & hardware",0.0,4.42857,0.08052
 2026-07-14,"Courses, books & guides",0.0,0.57143,0.01039
+2026-07-14,"Systems, networking & hardware",0.0,4.42857,0.08052
 2026-07-14,Other AI apps,0.0,0.0,0.0
 2026-07-14,Mobile & desktop apps,5.0,0.71429,0.01299
 2026-07-14,"Media, music & creative",3.0,0.42857,0.00779
@@ -5076,8 +5076,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-15,MCP & tool use,0.0,3.85714,0.07013
 2026-07-15,"CLI, editors & dev workflow",7.0,5.71429,0.1039
 2026-07-15,"Infra, cloud & self-hosting",0.0,2.57143,0.04675
-2026-07-15,"Systems, networking & hardware",0.0,4.42857,0.08052
 2026-07-15,"Courses, books & guides",0.0,0.57143,0.01039
+2026-07-15,"Systems, networking & hardware",0.0,4.42857,0.08052
 2026-07-15,Other AI apps,6.0,0.85714,0.01558
 2026-07-15,Mobile & desktop apps,3.0,1.14286,0.02078
 2026-07-15,"Media, music & creative",2.0,0.71429,0.01299
@@ -5102,8 +5102,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-16,MCP & tool use,0.0,3.85714,0.07013
 2026-07-16,"CLI, editors & dev workflow",10.0,7.14286,0.12987
 2026-07-16,"Infra, cloud & self-hosting",0.0,0.85714,0.01558
-2026-07-16,"Systems, networking & hardware",0.0,4.42857,0.08052
 2026-07-16,"Courses, books & guides",2.0,0.85714,0.01558
+2026-07-16,"Systems, networking & hardware",0.0,4.42857,0.08052
 2026-07-16,Other AI apps,0.0,0.85714,0.01558
 2026-07-16,Mobile & desktop apps,0.0,1.14286,0.02078
 2026-07-16,"Media, music & creative",0.0,0.71429,0.01299
@@ -5128,8 +5128,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-17,MCP & tool use,7.0,4.14286,0.07532
 2026-07-17,"CLI, editors & dev workflow",8.0,7.0,0.12727
 2026-07-17,"Infra, cloud & self-hosting",0.0,0.85714,0.01558
-2026-07-17,"Systems, networking & hardware",0.0,4.42857,0.08052
 2026-07-17,"Courses, books & guides",0.0,0.71429,0.01299
+2026-07-17,"Systems, networking & hardware",0.0,4.42857,0.08052
 2026-07-17,Other AI apps,0.0,0.85714,0.01558
 2026-07-17,Mobile & desktop apps,0.0,1.14286,0.02078
 2026-07-17,"Media, music & creative",4.0,1.28571,0.02338
@@ -5154,8 +5154,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-18,MCP & tool use,11.0,4.28571,0.07792
 2026-07-18,"CLI, editors & dev workflow",0.0,6.71429,0.12208
 2026-07-18,"Infra, cloud & self-hosting",0.0,0.85714,0.01558
-2026-07-18,"Systems, networking & hardware",3.0,2.71429,0.04935
 2026-07-18,"Courses, books & guides",18.0,3.28571,0.05974
+2026-07-18,"Systems, networking & hardware",3.0,2.71429,0.04935
 2026-07-18,Other AI apps,0.0,0.85714,0.01558
 2026-07-18,Mobile & desktop apps,0.0,1.14286,0.02078
 2026-07-18,"Media, music & creative",0.0,1.28571,0.02338
@@ -5180,8 +5180,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-19,MCP & tool use,15.0,6.0,0.10909
 2026-07-19,"CLI, editors & dev workflow",0.0,5.28571,0.0961
 2026-07-19,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-07-19,"Systems, networking & hardware",0.0,0.42857,0.00779
 2026-07-19,"Courses, books & guides",7.0,4.28571,0.07792
+2026-07-19,"Systems, networking & hardware",0.0,0.42857,0.00779
 2026-07-19,Other AI apps,0.0,0.85714,0.01558
 2026-07-19,Mobile & desktop apps,0.0,1.14286,0.02078
 2026-07-19,"Media, music & creative",0.0,1.28571,0.02338
@@ -5206,8 +5206,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-20,MCP & tool use,16.0,7.0,0.12727
 2026-07-20,"CLI, editors & dev workflow",0.0,5.28571,0.0961
 2026-07-20,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-07-20,"Systems, networking & hardware",0.0,0.42857,0.00779
 2026-07-20,"Courses, books & guides",7.0,4.85714,0.08831
+2026-07-20,"Systems, networking & hardware",0.0,0.42857,0.00779
 2026-07-20,Other AI apps,6.0,1.71429,0.03117
 2026-07-20,Mobile & desktop apps,1.0,1.28571,0.02338
 2026-07-20,"Media, music & creative",0.0,1.28571,0.02338
@@ -5232,8 +5232,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-21,MCP & tool use,18.0,9.57143,0.17403
 2026-07-21,"CLI, editors & dev workflow",0.0,3.57143,0.06494
 2026-07-21,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-07-21,"Systems, networking & hardware",0.0,0.42857,0.00779
 2026-07-21,"Courses, books & guides",7.0,5.85714,0.10649
+2026-07-21,"Systems, networking & hardware",0.0,0.42857,0.00779
 2026-07-21,Other AI apps,4.0,2.28571,0.04156
 2026-07-21,Mobile & desktop apps,0.0,0.57143,0.01039
 2026-07-21,"Media, music & creative",0.0,0.85714,0.01558
@@ -5258,8 +5258,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-22,MCP & tool use,9.0,10.85714,0.1974
 2026-07-22,"CLI, editors & dev workflow",0.0,2.57143,0.04675
 2026-07-22,"Infra, cloud & self-hosting",4.0,0.57143,0.01039
-2026-07-22,"Systems, networking & hardware",0.0,0.42857,0.00779
 2026-07-22,"Courses, books & guides",0.0,5.85714,0.10649
+2026-07-22,"Systems, networking & hardware",0.0,0.42857,0.00779
 2026-07-22,Other AI apps,6.0,2.28571,0.04156
 2026-07-22,Mobile & desktop apps,0.0,0.14286,0.0026
 2026-07-22,"Media, music & creative",0.0,0.57143,0.01039
@@ -5284,8 +5284,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-23,MCP & tool use,3.0,11.28571,0.20519
 2026-07-23,"CLI, editors & dev workflow",0.0,1.14286,0.02078
 2026-07-23,"Infra, cloud & self-hosting",9.0,1.85714,0.03377
-2026-07-23,"Systems, networking & hardware",7.0,1.42857,0.02597
 2026-07-23,"Courses, books & guides",0.0,5.57143,0.1013
+2026-07-23,"Systems, networking & hardware",7.0,1.42857,0.02597
 2026-07-23,Other AI apps,4.0,2.85714,0.05195
 2026-07-23,Mobile & desktop apps,0.0,0.14286,0.0026
 2026-07-23,"Media, music & creative",0.0,0.57143,0.01039
@@ -5310,8 +5310,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-24,MCP & tool use,10.0,11.71429,0.21299
 2026-07-24,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-07-24,"Infra, cloud & self-hosting",0.0,1.85714,0.03377
-2026-07-24,"Systems, networking & hardware",0.0,1.42857,0.02597
 2026-07-24,"Courses, books & guides",0.0,5.57143,0.1013
+2026-07-24,"Systems, networking & hardware",0.0,1.42857,0.02597
 2026-07-24,Other AI apps,2.0,3.14286,0.05714
 2026-07-24,Mobile & desktop apps,0.0,0.14286,0.0026
 2026-07-24,"Media, music & creative",0.0,0.0,0.0
@@ -5336,8 +5336,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-25,MCP & tool use,3.0,10.57143,0.19221
 2026-07-25,"CLI, editors & dev workflow",2.0,0.28571,0.00519
 2026-07-25,"Infra, cloud & self-hosting",1.0,2.0,0.03636
-2026-07-25,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-07-25,"Courses, books & guides",0.0,3.0,0.05455
+2026-07-25,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-07-25,Other AI apps,0.0,3.14286,0.05714
 2026-07-25,Mobile & desktop apps,0.0,0.14286,0.0026
 2026-07-25,"Media, music & creative",0.0,0.0,0.0
@@ -5362,8 +5362,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-26,MCP & tool use,8.0,9.57143,0.17403
 2026-07-26,"CLI, editors & dev workflow",0.0,0.28571,0.00519
 2026-07-26,"Infra, cloud & self-hosting",0.0,2.0,0.03636
-2026-07-26,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-07-26,"Courses, books & guides",0.0,2.0,0.03636
+2026-07-26,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-07-26,Other AI apps,0.0,3.14286,0.05714
 2026-07-26,Mobile & desktop apps,0.0,0.14286,0.0026
 2026-07-26,"Media, music & creative",0.0,0.0,0.0
@@ -5388,8 +5388,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-27,MCP & tool use,12.0,9.0,0.16364
 2026-07-27,"CLI, editors & dev workflow",5.0,1.0,0.01818
 2026-07-27,"Infra, cloud & self-hosting",0.0,2.0,0.03636
-2026-07-27,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-07-27,"Courses, books & guides",0.0,1.0,0.01818
+2026-07-27,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-07-27,Other AI apps,0.0,2.28571,0.04156
 2026-07-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-27,"Media, music & creative",0.0,0.0,0.0
@@ -5414,8 +5414,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-28,MCP & tool use,0.0,6.42857,0.11688
 2026-07-28,"CLI, editors & dev workflow",7.0,2.0,0.03636
 2026-07-28,"Infra, cloud & self-hosting",7.0,3.0,0.05455
-2026-07-28,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-07-28,"Courses, books & guides",0.0,0.0,0.0
+2026-07-28,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-07-28,Other AI apps,0.0,1.71429,0.03117
 2026-07-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-28,"Media, music & creative",0.0,0.0,0.0
@@ -5440,8 +5440,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-29,MCP & tool use,10.0,6.57143,0.11948
 2026-07-29,"CLI, editors & dev workflow",9.0,3.28571,0.05974
 2026-07-29,"Infra, cloud & self-hosting",2.0,2.71429,0.04935
-2026-07-29,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-07-29,"Courses, books & guides",1.0,0.14286,0.0026
+2026-07-29,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-07-29,Other AI apps,7.0,1.85714,0.03377
 2026-07-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-29,"Media, music & creative",0.0,0.0,0.0
@@ -5466,8 +5466,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-30,MCP & tool use,0.0,6.14286,0.11169
 2026-07-30,"CLI, editors & dev workflow",0.0,3.28571,0.05974
 2026-07-30,"Infra, cloud & self-hosting",10.0,2.85714,0.05195
-2026-07-30,"Systems, networking & hardware",0.0,0.0,0.0
 2026-07-30,"Courses, books & guides",0.0,0.14286,0.0026
+2026-07-30,"Systems, networking & hardware",0.0,0.0,0.0
 2026-07-30,Other AI apps,3.0,1.71429,0.03117
 2026-07-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-30,"Media, music & creative",0.0,0.0,0.0
@@ -5492,8 +5492,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-31,MCP & tool use,5.0,5.42857,0.0987
 2026-07-31,"CLI, editors & dev workflow",0.0,3.28571,0.05974
 2026-07-31,"Infra, cloud & self-hosting",0.0,2.85714,0.05195
-2026-07-31,"Systems, networking & hardware",0.0,0.0,0.0
 2026-07-31,"Courses, books & guides",17.0,2.57143,0.04675
+2026-07-31,"Systems, networking & hardware",0.0,0.0,0.0
 2026-07-31,Other AI apps,0.0,1.42857,0.02597
 2026-07-31,Mobile & desktop apps,5.0,0.71429,0.01299
 2026-07-31,"Media, music & creative",0.0,0.0,0.0
@@ -5518,8 +5518,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-01,MCP & tool use,0.0,5.0,0.09091
 2026-08-01,"CLI, editors & dev workflow",3.0,3.42857,0.06234
 2026-08-01,"Infra, cloud & self-hosting",2.0,3.0,0.05455
-2026-08-01,"Systems, networking & hardware",0.0,0.0,0.0
 2026-08-01,"Courses, books & guides",13.0,4.42857,0.08052
+2026-08-01,"Systems, networking & hardware",0.0,0.0,0.0
 2026-08-01,Other AI apps,0.0,1.42857,0.02597
 2026-08-01,Mobile & desktop apps,0.0,0.71429,0.01299
 2026-08-01,"Media, music & creative",0.0,0.0,0.0
@@ -5544,8 +5544,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-02,MCP & tool use,0.0,3.85714,0.07013
 2026-08-02,"CLI, editors & dev workflow",4.0,4.0,0.07273
 2026-08-02,"Infra, cloud & self-hosting",8.0,4.14286,0.07532
-2026-08-02,"Systems, networking & hardware",0.0,0.0,0.0
 2026-08-02,"Courses, books & guides",25.0,8.0,0.14545
+2026-08-02,"Systems, networking & hardware",0.0,0.0,0.0
 2026-08-02,Other AI apps,0.0,1.42857,0.02597
 2026-08-02,Mobile & desktop apps,0.0,0.71429,0.01299
 2026-08-02,"Media, music & creative",0.0,0.0,0.0
@@ -5570,8 +5570,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-03,MCP & tool use,0.0,2.14286,0.03896
 2026-08-03,"CLI, editors & dev workflow",0.0,3.28571,0.05974
 2026-08-03,"Infra, cloud & self-hosting",9.0,5.42857,0.0987
-2026-08-03,"Systems, networking & hardware",0.0,0.0,0.0
 2026-08-03,"Courses, books & guides",19.0,10.71429,0.19481
+2026-08-03,"Systems, networking & hardware",0.0,0.0,0.0
 2026-08-03,Other AI apps,0.0,1.42857,0.02597
 2026-08-03,Mobile & desktop apps,0.0,0.71429,0.01299
 2026-08-03,"Media, music & creative",0.0,0.0,0.0
@@ -5596,8 +5596,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-04,MCP & tool use,0.0,2.14286,0.03896
 2026-08-04,"CLI, editors & dev workflow",0.0,2.28571,0.04156
 2026-08-04,"Infra, cloud & self-hosting",0.0,4.42857,0.08052
-2026-08-04,"Systems, networking & hardware",8.0,1.14286,0.02078
 2026-08-04,"Courses, books & guides",12.0,12.42857,0.22597
+2026-08-04,"Systems, networking & hardware",8.0,1.14286,0.02078
 2026-08-04,Other AI apps,0.0,1.42857,0.02597
 2026-08-04,Mobile & desktop apps,0.0,0.71429,0.01299
 2026-08-04,"Media, music & creative",0.0,0.0,0.0
@@ -5622,8 +5622,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-05,MCP & tool use,0.0,0.71429,0.01299
 2026-08-05,"CLI, editors & dev workflow",0.0,1.0,0.01818
 2026-08-05,"Infra, cloud & self-hosting",0.0,4.14286,0.07532
-2026-08-05,"Systems, networking & hardware",13.0,3.0,0.05455
 2026-08-05,"Courses, books & guides",5.0,13.0,0.23636
+2026-08-05,"Systems, networking & hardware",13.0,3.0,0.05455
 2026-08-05,Other AI apps,0.0,0.42857,0.00779
 2026-08-05,Mobile & desktop apps,0.0,0.71429,0.01299
 2026-08-05,"Media, music & creative",0.0,0.0,0.0
@@ -5648,8 +5648,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-06,MCP & tool use,0.0,0.71429,0.01299
 2026-08-06,"CLI, editors & dev workflow",0.0,1.0,0.01818
 2026-08-06,"Infra, cloud & self-hosting",0.0,2.71429,0.04935
-2026-08-06,"Systems, networking & hardware",6.0,3.85714,0.07013
 2026-08-06,"Courses, books & guides",7.0,14.0,0.25455
+2026-08-06,"Systems, networking & hardware",6.0,3.85714,0.07013
 2026-08-06,Other AI apps,0.0,0.0,0.0
 2026-08-06,Mobile & desktop apps,0.0,0.71429,0.01299
 2026-08-06,"Media, music & creative",0.0,0.0,0.0
@@ -5674,8 +5674,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-07,MCP & tool use,1.0,0.14286,0.0026
 2026-08-07,"CLI, editors & dev workflow",0.0,1.0,0.01818
 2026-08-07,"Infra, cloud & self-hosting",0.0,2.71429,0.04935
-2026-08-07,"Systems, networking & hardware",0.0,3.85714,0.07013
 2026-08-07,"Courses, books & guides",3.0,12.0,0.21818
+2026-08-07,"Systems, networking & hardware",0.0,3.85714,0.07013
 2026-08-07,Other AI apps,0.0,0.0,0.0
 2026-08-07,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-07,"Media, music & creative",0.0,0.0,0.0
@@ -5700,8 +5700,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-08,MCP & tool use,0.0,0.14286,0.0026
 2026-08-08,"CLI, editors & dev workflow",0.0,0.57143,0.01039
 2026-08-08,"Infra, cloud & self-hosting",0.0,2.42857,0.04416
-2026-08-08,"Systems, networking & hardware",0.0,3.85714,0.07013
 2026-08-08,"Courses, books & guides",0.0,10.14286,0.18442
+2026-08-08,"Systems, networking & hardware",0.0,3.85714,0.07013
 2026-08-08,Other AI apps,4.0,0.57143,0.01039
 2026-08-08,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-08,"Media, music & creative",0.0,0.0,0.0
@@ -5726,8 +5726,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-09,MCP & tool use,0.0,0.14286,0.0026
 2026-08-09,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-08-09,"Infra, cloud & self-hosting",1.0,1.42857,0.02597
-2026-08-09,"Systems, networking & hardware",2.0,4.14286,0.07532
 2026-08-09,"Courses, books & guides",8.0,7.71429,0.14026
+2026-08-09,"Systems, networking & hardware",2.0,4.14286,0.07532
 2026-08-09,Other AI apps,0.0,0.57143,0.01039
 2026-08-09,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-09,"Media, music & creative",0.0,0.0,0.0
@@ -5752,8 +5752,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-10,MCP & tool use,0.0,0.14286,0.0026
 2026-08-10,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-08-10,"Infra, cloud & self-hosting",7.0,1.14286,0.02078
-2026-08-10,"Systems, networking & hardware",0.0,4.14286,0.07532
 2026-08-10,"Courses, books & guides",0.0,5.0,0.09091
+2026-08-10,"Systems, networking & hardware",0.0,4.14286,0.07532
 2026-08-10,Other AI apps,0.0,0.57143,0.01039
 2026-08-10,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-10,"Media, music & creative",0.0,0.0,0.0
@@ -5778,8 +5778,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-11,MCP & tool use,0.0,0.14286,0.0026
 2026-08-11,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-08-11,"Infra, cloud & self-hosting",3.0,1.57143,0.02857
-2026-08-11,"Systems, networking & hardware",6.0,3.85714,0.07013
 2026-08-11,"Courses, books & guides",0.0,3.28571,0.05974
+2026-08-11,"Systems, networking & hardware",6.0,3.85714,0.07013
 2026-08-11,Other AI apps,10.0,2.0,0.03636
 2026-08-11,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-11,"Media, music & creative",0.0,0.0,0.0
@@ -5804,8 +5804,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-12,MCP & tool use,0.0,0.14286,0.0026
 2026-08-12,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-08-12,"Infra, cloud & self-hosting",0.0,1.57143,0.02857
-2026-08-12,"Systems, networking & hardware",0.0,2.0,0.03636
 2026-08-12,"Courses, books & guides",0.0,2.57143,0.04675
+2026-08-12,"Systems, networking & hardware",0.0,2.0,0.03636
 2026-08-12,Other AI apps,9.0,3.28571,0.05974
 2026-08-12,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-12,"Media, music & creative",0.0,0.0,0.0
@@ -5830,8 +5830,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-13,MCP & tool use,0.0,0.14286,0.0026
 2026-08-13,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-08-13,"Infra, cloud & self-hosting",0.0,1.57143,0.02857
-2026-08-13,"Systems, networking & hardware",0.0,1.14286,0.02078
 2026-08-13,"Courses, books & guides",3.0,2.0,0.03636
+2026-08-13,"Systems, networking & hardware",0.0,1.14286,0.02078
 2026-08-13,Other AI apps,8.0,4.42857,0.08052
 2026-08-13,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-13,"Media, music & creative",0.0,0.0,0.0
@@ -5856,8 +5856,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-14,MCP & tool use,0.0,0.0,0.0
 2026-08-14,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-08-14,"Infra, cloud & self-hosting",0.0,1.57143,0.02857
-2026-08-14,"Systems, networking & hardware",0.0,1.14286,0.02078
 2026-08-14,"Courses, books & guides",0.0,1.57143,0.02857
+2026-08-14,"Systems, networking & hardware",0.0,1.14286,0.02078
 2026-08-14,Other AI apps,9.0,5.71429,0.1039
 2026-08-14,Mobile & desktop apps,6.0,0.85714,0.01558
 2026-08-14,"Media, music & creative",0.0,0.0,0.0
@@ -5882,8 +5882,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-15,MCP & tool use,9.0,1.28571,0.02338
 2026-08-15,"CLI, editors & dev workflow",3.0,0.42857,0.00779
 2026-08-15,"Infra, cloud & self-hosting",0.0,1.57143,0.02857
-2026-08-15,"Systems, networking & hardware",0.0,1.14286,0.02078
 2026-08-15,"Courses, books & guides",0.0,1.57143,0.02857
+2026-08-15,"Systems, networking & hardware",0.0,1.14286,0.02078
 2026-08-15,Other AI apps,0.0,5.14286,0.09351
 2026-08-15,Mobile & desktop apps,0.0,0.85714,0.01558
 2026-08-15,"Media, music & creative",0.0,0.0,0.0
@@ -5908,8 +5908,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-16,MCP & tool use,0.0,1.28571,0.02338
 2026-08-16,"CLI, editors & dev workflow",3.0,0.85714,0.01558
 2026-08-16,"Infra, cloud & self-hosting",0.0,1.42857,0.02597
-2026-08-16,"Systems, networking & hardware",10.0,2.28571,0.04156
 2026-08-16,"Courses, books & guides",5.0,1.14286,0.02078
+2026-08-16,"Systems, networking & hardware",10.0,2.28571,0.04156
 2026-08-16,Other AI apps,0.0,5.14286,0.09351
 2026-08-16,Mobile & desktop apps,1.0,1.0,0.01818
 2026-08-16,"Media, music & creative",0.0,0.0,0.0
@@ -5934,8 +5934,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-17,MCP & tool use,0.0,1.28571,0.02375
 2026-08-17,"CLI, editors & dev workflow",7.0,1.85714,0.0343
 2026-08-17,"Infra, cloud & self-hosting",0.0,0.42857,0.00792
-2026-08-17,"Systems, networking & hardware",10.0,3.71429,0.0686
 2026-08-17,"Courses, books & guides",6.0,2.0,0.03694
+2026-08-17,"Systems, networking & hardware",10.0,3.71429,0.0686
 2026-08-17,Other AI apps,0.0,5.14286,0.09499
 2026-08-17,Mobile & desktop apps,0.0,1.0,0.01847
 2026-08-17,"Media, music & creative",0.0,0.0,0.0
@@ -5960,8 +5960,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-18,MCP & tool use,0.0,1.28571,0.02375
 2026-08-18,"CLI, editors & dev workflow",0.0,1.85714,0.0343
 2026-08-18,"Infra, cloud & self-hosting",2.0,0.28571,0.00528
-2026-08-18,"Systems, networking & hardware",6.0,3.71429,0.0686
 2026-08-18,"Courses, books & guides",0.0,2.0,0.03694
+2026-08-18,"Systems, networking & hardware",6.0,3.71429,0.0686
 2026-08-18,Other AI apps,0.0,3.71429,0.0686
 2026-08-18,Mobile & desktop apps,0.0,1.0,0.01847
 2026-08-18,"Media, music & creative",10.0,1.42857,0.02639
@@ -5986,8 +5986,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-19,MCP & tool use,0.0,1.28571,0.02375
 2026-08-19,"CLI, editors & dev workflow",0.0,1.85714,0.0343
 2026-08-19,"Infra, cloud & self-hosting",0.0,0.28571,0.00528
-2026-08-19,"Systems, networking & hardware",2.0,4.0,0.07388
 2026-08-19,"Courses, books & guides",5.0,2.71429,0.05013
+2026-08-19,"Systems, networking & hardware",2.0,4.0,0.07388
 2026-08-19,Other AI apps,0.0,2.42857,0.04485
 2026-08-19,Mobile & desktop apps,0.0,1.0,0.01847
 2026-08-19,"Media, music & creative",13.0,3.28571,0.06069
@@ -6012,8 +6012,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-20,MCP & tool use,0.0,1.28571,0.02375
 2026-08-20,"CLI, editors & dev workflow",0.0,1.85714,0.0343
 2026-08-20,"Infra, cloud & self-hosting",1.0,0.42857,0.00792
-2026-08-20,"Systems, networking & hardware",0.0,4.0,0.07388
 2026-08-20,"Courses, books & guides",0.0,2.28571,0.04222
+2026-08-20,"Systems, networking & hardware",0.0,4.0,0.07388
 2026-08-20,Other AI apps,0.0,1.28571,0.02375
 2026-08-20,Mobile & desktop apps,0.0,1.0,0.01847
 2026-08-20,"Media, music & creative",10.0,4.71429,0.08707
@@ -6038,8 +6038,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-21,MCP & tool use,0.0,1.28571,0.02375
 2026-08-21,"CLI, editors & dev workflow",0.0,1.85714,0.0343
 2026-08-21,"Infra, cloud & self-hosting",0.0,0.42857,0.00792
-2026-08-21,"Systems, networking & hardware",8.0,5.14286,0.09499
 2026-08-21,"Courses, books & guides",0.0,2.28571,0.04222
+2026-08-21,"Systems, networking & hardware",8.0,5.14286,0.09499
 2026-08-21,Other AI apps,0.0,0.0,0.0
 2026-08-21,Mobile & desktop apps,0.0,0.14286,0.00264
 2026-08-21,"Media, music & creative",3.0,5.14286,0.09499
@@ -6064,8 +6064,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-22,MCP & tool use,6.0,0.85714,0.01583
 2026-08-22,"CLI, editors & dev workflow",0.0,1.42857,0.02639
 2026-08-22,"Infra, cloud & self-hosting",0.0,0.42857,0.00792
-2026-08-22,"Systems, networking & hardware",7.0,6.14286,0.11346
 2026-08-22,"Courses, books & guides",0.0,2.28571,0.04222
+2026-08-22,"Systems, networking & hardware",7.0,6.14286,0.11346
 2026-08-22,Other AI apps,0.0,0.0,0.0
 2026-08-22,Mobile & desktop apps,0.0,0.14286,0.00264
 2026-08-22,"Media, music & creative",8.0,6.28571,0.11609
@@ -6090,8 +6090,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-23,MCP & tool use,0.0,0.85714,0.01583
 2026-08-23,"CLI, editors & dev workflow",0.0,1.0,0.01847
 2026-08-23,"Infra, cloud & self-hosting",0.0,0.42857,0.00792
-2026-08-23,"Systems, networking & hardware",2.0,5.0,0.09235
 2026-08-23,"Courses, books & guides",0.0,1.57143,0.02902
+2026-08-23,"Systems, networking & hardware",2.0,5.0,0.09235
 2026-08-23,Other AI apps,0.0,0.0,0.0
 2026-08-23,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-23,"Media, music & creative",0.0,6.28571,0.11609
@@ -6116,8 +6116,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-24,MCP & tool use,0.0,0.85714,0.01558
 2026-08-24,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-08-24,"Infra, cloud & self-hosting",0.0,0.42857,0.00779
-2026-08-24,"Systems, networking & hardware",6.0,4.42857,0.08052
 2026-08-24,"Courses, books & guides",0.0,0.71429,0.01299
+2026-08-24,"Systems, networking & hardware",6.0,4.42857,0.08052
 2026-08-24,Other AI apps,0.0,0.0,0.0
 2026-08-24,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-24,"Media, music & creative",0.0,6.28571,0.11429
@@ -6142,8 +6142,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-25,MCP & tool use,1.0,1.0,0.01818
 2026-08-25,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-08-25,"Infra, cloud & self-hosting",0.0,0.14286,0.0026
-2026-08-25,"Systems, networking & hardware",3.0,4.0,0.07273
 2026-08-25,"Courses, books & guides",0.0,0.71429,0.01299
+2026-08-25,"Systems, networking & hardware",3.0,4.0,0.07273
 2026-08-25,Other AI apps,0.0,0.0,0.0
 2026-08-25,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-25,"Media, music & creative",0.0,4.85714,0.08831
@@ -6168,8 +6168,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-26,MCP & tool use,0.0,1.0,0.01818
 2026-08-26,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-08-26,"Infra, cloud & self-hosting",0.0,0.14286,0.0026
-2026-08-26,"Systems, networking & hardware",0.0,3.71429,0.06753
 2026-08-26,"Courses, books & guides",4.0,0.57143,0.01039
+2026-08-26,"Systems, networking & hardware",0.0,3.71429,0.06753
 2026-08-26,Other AI apps,0.0,0.0,0.0
 2026-08-26,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-26,"Media, music & creative",0.0,3.0,0.05455
@@ -6194,8 +6194,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-27,MCP & tool use,0.0,1.0,0.01818
 2026-08-27,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-08-27,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-08-27,"Systems, networking & hardware",0.0,3.71429,0.06753
 2026-08-27,"Courses, books & guides",3.0,1.0,0.01818
+2026-08-27,"Systems, networking & hardware",0.0,3.71429,0.06753
 2026-08-27,Other AI apps,0.0,0.0,0.0
 2026-08-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-27,"Media, music & creative",0.0,1.57143,0.02857
@@ -6220,8 +6220,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-28,MCP & tool use,0.0,1.0,0.01818
 2026-08-28,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-08-28,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-08-28,"Systems, networking & hardware",0.0,2.57143,0.04675
 2026-08-28,"Courses, books & guides",1.0,1.14286,0.02078
+2026-08-28,"Systems, networking & hardware",0.0,2.57143,0.04675
 2026-08-28,Other AI apps,0.0,0.0,0.0
 2026-08-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-28,"Media, music & creative",10.0,2.57143,0.04675
@@ -6246,8 +6246,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-29,MCP & tool use,0.0,0.14286,0.0026
 2026-08-29,"CLI, editors & dev workflow",6.0,0.85714,0.01558
 2026-08-29,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-08-29,"Systems, networking & hardware",0.0,1.57143,0.02857
 2026-08-29,"Courses, books & guides",0.0,1.14286,0.02078
+2026-08-29,"Systems, networking & hardware",0.0,1.57143,0.02857
 2026-08-29,Other AI apps,0.0,0.0,0.0
 2026-08-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-29,"Media, music & creative",7.0,2.42857,0.04416
@@ -6272,8 +6272,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-30,MCP & tool use,0.0,0.14286,0.0026
 2026-08-30,"CLI, editors & dev workflow",0.0,0.85714,0.01558
 2026-08-30,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-08-30,"Systems, networking & hardware",0.0,1.28571,0.02338
 2026-08-30,"Courses, books & guides",0.0,1.14286,0.02078
+2026-08-30,"Systems, networking & hardware",0.0,1.28571,0.02338
 2026-08-30,Other AI apps,0.0,0.0,0.0
 2026-08-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-30,"Media, music & creative",9.0,3.71429,0.06753
@@ -6298,8 +6298,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-31,MCP & tool use,2.0,0.42857,0.00779
 2026-08-31,"CLI, editors & dev workflow",1.0,1.0,0.01818
 2026-08-31,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-08-31,"Systems, networking & hardware",0.0,0.42857,0.00779
 2026-08-31,"Courses, books & guides",0.0,1.14286,0.02078
+2026-08-31,"Systems, networking & hardware",0.0,0.42857,0.00779
 2026-08-31,Other AI apps,0.0,0.0,0.0
 2026-08-31,Mobile & desktop apps,3.0,0.42857,0.00779
 2026-08-31,"Media, music & creative",0.0,3.71429,0.06753
@@ -6324,8 +6324,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-01,MCP & tool use,0.0,0.28571,0.00519
 2026-09-01,"CLI, editors & dev workflow",3.0,1.42857,0.02597
 2026-09-01,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-01,"Systems, networking & hardware",0.0,0.0,0.0
 2026-09-01,"Courses, books & guides",0.0,1.14286,0.02078
+2026-09-01,"Systems, networking & hardware",0.0,0.0,0.0
 2026-09-01,Other AI apps,4.0,0.57143,0.01039
 2026-09-01,Mobile & desktop apps,6.0,1.28571,0.02338
 2026-09-01,"Media, music & creative",0.0,3.71429,0.06753
@@ -6350,8 +6350,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-02,MCP & tool use,3.0,0.71429,0.01299
 2026-09-02,"CLI, editors & dev workflow",0.0,1.42857,0.02597
 2026-09-02,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-02,"Systems, networking & hardware",4.0,0.57143,0.01039
 2026-09-02,"Courses, books & guides",0.0,0.57143,0.01039
+2026-09-02,"Systems, networking & hardware",4.0,0.57143,0.01039
 2026-09-02,Other AI apps,0.0,0.57143,0.01039
 2026-09-02,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-09-02,"Media, music & creative",0.0,3.71429,0.06753
@@ -6376,8 +6376,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-03,MCP & tool use,5.0,1.42857,0.02597
 2026-09-03,"CLI, editors & dev workflow",0.0,1.42857,0.02597
 2026-09-03,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-03,"Systems, networking & hardware",10.0,2.0,0.03636
 2026-09-03,"Courses, books & guides",1.0,0.28571,0.00519
+2026-09-03,"Systems, networking & hardware",10.0,2.0,0.03636
 2026-09-03,Other AI apps,0.0,0.57143,0.01039
 2026-09-03,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-09-03,"Media, music & creative",0.0,3.71429,0.06753
@@ -6402,8 +6402,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-04,MCP & tool use,0.0,1.42857,0.02597
 2026-09-04,"CLI, editors & dev workflow",0.0,1.42857,0.02597
 2026-09-04,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-04,"Systems, networking & hardware",10.0,3.42857,0.06234
 2026-09-04,"Courses, books & guides",0.0,0.14286,0.0026
+2026-09-04,"Systems, networking & hardware",10.0,3.42857,0.06234
 2026-09-04,Other AI apps,0.0,0.57143,0.01039
 2026-09-04,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-09-04,"Media, music & creative",0.0,2.28571,0.04156
@@ -6428,8 +6428,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-05,MCP & tool use,0.0,1.42857,0.02597
 2026-09-05,"CLI, editors & dev workflow",0.0,0.57143,0.01039
 2026-09-05,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-05,"Systems, networking & hardware",8.0,4.57143,0.08312
 2026-09-05,"Courses, books & guides",0.0,0.14286,0.0026
+2026-09-05,"Systems, networking & hardware",8.0,4.57143,0.08312
 2026-09-05,Other AI apps,0.0,0.57143,0.01039
 2026-09-05,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-09-05,"Media, music & creative",0.0,1.28571,0.02338
@@ -6454,8 +6454,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-06,MCP & tool use,0.0,1.42857,0.02597
 2026-09-06,"CLI, editors & dev workflow",0.0,0.57143,0.01039
 2026-09-06,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-06,"Systems, networking & hardware",6.0,5.42857,0.0987
 2026-09-06,"Courses, books & guides",0.0,0.14286,0.0026
+2026-09-06,"Systems, networking & hardware",6.0,5.42857,0.0987
 2026-09-06,Other AI apps,0.0,0.57143,0.01039
 2026-09-06,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-09-06,"Media, music & creative",0.0,0.0,0.0
@@ -6480,8 +6480,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-07,MCP & tool use,0.0,1.14286,0.02078
 2026-09-07,"CLI, editors & dev workflow",0.0,0.42857,0.00779
 2026-09-07,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-07,"Systems, networking & hardware",0.0,5.42857,0.0987
 2026-09-07,"Courses, books & guides",0.0,0.14286,0.0026
+2026-09-07,"Systems, networking & hardware",0.0,5.42857,0.0987
 2026-09-07,Other AI apps,0.0,0.57143,0.01039
 2026-09-07,Mobile & desktop apps,0.0,0.85714,0.01558
 2026-09-07,"Media, music & creative",0.0,0.0,0.0
@@ -6506,8 +6506,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-08,MCP & tool use,0.0,1.14286,0.02078
 2026-09-08,"CLI, editors & dev workflow",10.0,1.42857,0.02597
 2026-09-08,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-08,"Systems, networking & hardware",2.0,5.71429,0.1039
 2026-09-08,"Courses, books & guides",0.0,0.14286,0.0026
+2026-09-08,"Systems, networking & hardware",2.0,5.71429,0.1039
 2026-09-08,Other AI apps,0.0,0.0,0.0
 2026-09-08,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-08,"Media, music & creative",0.0,0.0,0.0
@@ -6532,8 +6532,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-09,MCP & tool use,0.0,0.71429,0.01299
 2026-09-09,"CLI, editors & dev workflow",6.0,2.28571,0.04156
 2026-09-09,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-09,"Systems, networking & hardware",0.0,5.14286,0.09351
 2026-09-09,"Courses, books & guides",0.0,0.14286,0.0026
+2026-09-09,"Systems, networking & hardware",0.0,5.14286,0.09351
 2026-09-09,Other AI apps,0.0,0.0,0.0
 2026-09-09,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-09,"Media, music & creative",0.0,0.0,0.0
@@ -6558,8 +6558,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-10,MCP & tool use,7.0,1.0,0.01818
 2026-09-10,"CLI, editors & dev workflow",9.0,3.57143,0.06494
 2026-09-10,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-10,"Systems, networking & hardware",0.0,3.71429,0.06753
 2026-09-10,"Courses, books & guides",3.0,0.42857,0.00779
+2026-09-10,"Systems, networking & hardware",0.0,3.71429,0.06753
 2026-09-10,Other AI apps,6.0,0.85714,0.01558
 2026-09-10,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-10,"Media, music & creative",0.0,0.0,0.0
@@ -6584,8 +6584,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-11,MCP & tool use,0.0,1.0,0.01818
 2026-09-11,"CLI, editors & dev workflow",6.0,4.42857,0.08052
 2026-09-11,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-11,"Systems, networking & hardware",5.0,3.0,0.05455
 2026-09-11,"Courses, books & guides",4.0,1.0,0.01818
+2026-09-11,"Systems, networking & hardware",5.0,3.0,0.05455
 2026-09-11,Other AI apps,0.0,0.85714,0.01558
 2026-09-11,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-11,"Media, music & creative",10.0,1.42857,0.02597
@@ -6610,8 +6610,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-12,MCP & tool use,7.0,2.0,0.03636
 2026-09-12,"CLI, editors & dev workflow",0.0,4.42857,0.08052
 2026-09-12,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-12,"Systems, networking & hardware",0.0,1.85714,0.03377
 2026-09-12,"Courses, books & guides",0.0,1.0,0.01818
+2026-09-12,"Systems, networking & hardware",0.0,1.85714,0.03377
 2026-09-12,Other AI apps,0.0,0.85714,0.01558
 2026-09-12,Mobile & desktop apps,8.0,1.14286,0.02078
 2026-09-12,"Media, music & creative",14.0,3.42857,0.06234
@@ -6636,8 +6636,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-13,MCP & tool use,9.0,3.28571,0.05974
 2026-09-13,"CLI, editors & dev workflow",0.0,4.42857,0.08052
 2026-09-13,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-13,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-09-13,"Courses, books & guides",0.0,1.0,0.01818
+2026-09-13,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-09-13,Other AI apps,0.0,0.85714,0.01558
 2026-09-13,Mobile & desktop apps,9.0,2.42857,0.04416
 2026-09-13,"Media, music & creative",16.0,5.71429,0.1039
@@ -6662,8 +6662,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-14,MCP & tool use,6.0,4.14286,0.07532
 2026-09-14,"CLI, editors & dev workflow",9.0,5.71429,0.1039
 2026-09-14,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-14,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-09-14,"Courses, books & guides",0.0,1.0,0.01818
+2026-09-14,"Systems, networking & hardware",0.0,1.0,0.01818
 2026-09-14,Other AI apps,0.0,0.85714,0.01558
 2026-09-14,Mobile & desktop apps,1.0,2.57143,0.04675
 2026-09-14,"Media, music & creative",8.0,6.85714,0.12468
@@ -6688,8 +6688,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-15,MCP & tool use,0.0,4.14286,0.07532
 2026-09-15,"CLI, editors & dev workflow",0.0,4.28571,0.07792
 2026-09-15,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-15,"Systems, networking & hardware",1.0,0.85714,0.01558
 2026-09-15,"Courses, books & guides",0.0,1.0,0.01818
+2026-09-15,"Systems, networking & hardware",1.0,0.85714,0.01558
 2026-09-15,Other AI apps,0.0,0.85714,0.01558
 2026-09-15,Mobile & desktop apps,2.0,2.85714,0.05195
 2026-09-15,"Media, music & creative",0.0,6.85714,0.12468
@@ -6714,8 +6714,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-16,MCP & tool use,5.0,4.85714,0.08831
 2026-09-16,"CLI, editors & dev workflow",8.0,4.57143,0.08312
 2026-09-16,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-16,"Systems, networking & hardware",0.0,0.85714,0.01558
 2026-09-16,"Courses, books & guides",0.0,1.0,0.01818
+2026-09-16,"Systems, networking & hardware",0.0,0.85714,0.01558
 2026-09-16,Other AI apps,0.0,0.85714,0.01558
 2026-09-16,Mobile & desktop apps,0.0,2.85714,0.05195
 2026-09-16,"Media, music & creative",0.0,6.85714,0.12468
@@ -6740,8 +6740,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-17,MCP & tool use,0.0,3.85714,0.07013
 2026-09-17,"CLI, editors & dev workflow",10.0,4.71429,0.08571
 2026-09-17,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-17,"Systems, networking & hardware",0.0,0.85714,0.01558
 2026-09-17,"Courses, books & guides",0.0,0.57143,0.01039
+2026-09-17,"Systems, networking & hardware",0.0,0.85714,0.01558
 2026-09-17,Other AI apps,6.0,0.85714,0.01558
 2026-09-17,Mobile & desktop apps,0.0,2.85714,0.05195
 2026-09-17,"Media, music & creative",0.0,6.85714,0.12468
@@ -6766,8 +6766,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-18,MCP & tool use,0.0,3.85714,0.07013
 2026-09-18,"CLI, editors & dev workflow",1.0,4.0,0.07273
 2026-09-18,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-18,"Systems, networking & hardware",0.0,0.14286,0.0026
 2026-09-18,"Courses, books & guides",0.0,0.0,0.0
+2026-09-18,"Systems, networking & hardware",0.0,0.14286,0.0026
 2026-09-18,Other AI apps,0.0,0.85714,0.01558
 2026-09-18,Mobile & desktop apps,0.0,2.85714,0.05195
 2026-09-18,"Media, music & creative",0.0,5.42857,0.0987
@@ -6792,8 +6792,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-19,MCP & tool use,0.0,2.85714,0.05195
 2026-09-19,"CLI, editors & dev workflow",0.0,4.0,0.07273
 2026-09-19,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-19,"Systems, networking & hardware",0.0,0.14286,0.0026
 2026-09-19,"Courses, books & guides",0.0,0.0,0.0
+2026-09-19,"Systems, networking & hardware",0.0,0.14286,0.0026
 2026-09-19,Other AI apps,0.0,0.85714,0.01558
 2026-09-19,Mobile & desktop apps,0.0,1.71429,0.03117
 2026-09-19,"Media, music & creative",0.0,3.42857,0.06234
@@ -6818,8 +6818,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-20,MCP & tool use,9.0,2.85714,0.05195
 2026-09-20,"CLI, editors & dev workflow",0.0,4.0,0.07273
 2026-09-20,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-20,"Systems, networking & hardware",2.0,0.42857,0.00779
 2026-09-20,"Courses, books & guides",0.0,0.0,0.0
+2026-09-20,"Systems, networking & hardware",2.0,0.42857,0.00779
 2026-09-20,Other AI apps,3.0,1.28571,0.02338
 2026-09-20,Mobile & desktop apps,0.0,0.42857,0.00779
 2026-09-20,"Media, music & creative",0.0,1.14286,0.02078
@@ -6844,8 +6844,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-21,MCP & tool use,7.0,3.0,0.05455
 2026-09-21,"CLI, editors & dev workflow",0.0,2.71429,0.04935
 2026-09-21,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-21,"Systems, networking & hardware",0.0,0.42857,0.00779
 2026-09-21,"Courses, books & guides",0.0,0.0,0.0
+2026-09-21,"Systems, networking & hardware",0.0,0.42857,0.00779
 2026-09-21,Other AI apps,0.0,1.28571,0.02338
 2026-09-21,Mobile & desktop apps,0.0,0.28571,0.00519
 2026-09-21,"Media, music & creative",0.0,0.0,0.0
@@ -6870,8 +6870,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-22,MCP & tool use,9.0,4.28571,0.07792
 2026-09-22,"CLI, editors & dev workflow",0.0,2.71429,0.04935
 2026-09-22,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-22,"Systems, networking & hardware",4.0,0.85714,0.01558
 2026-09-22,"Courses, books & guides",0.0,0.0,0.0
+2026-09-22,"Systems, networking & hardware",4.0,0.85714,0.01558
 2026-09-22,Other AI apps,0.0,1.28571,0.02338
 2026-09-22,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-22,"Media, music & creative",2.0,0.28571,0.00519
@@ -6896,8 +6896,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-23,MCP & tool use,3.0,4.0,0.0733
 2026-09-23,"CLI, editors & dev workflow",0.0,1.57143,0.0288
 2026-09-23,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-23,"Systems, networking & hardware",0.0,0.85714,0.01571
 2026-09-23,"Courses, books & guides",0.0,0.0,0.0
+2026-09-23,"Systems, networking & hardware",0.0,0.85714,0.01571
 2026-09-23,Other AI apps,0.0,1.28571,0.02356
 2026-09-23,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-23,"Media, music & creative",0.0,0.28571,0.00524
@@ -6922,8 +6922,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-24,MCP & tool use,0.0,4.0,0.0733
 2026-09-24,"CLI, editors & dev workflow",0.0,0.14286,0.00262
 2026-09-24,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-24,"Systems, networking & hardware",0.0,0.85714,0.01571
 2026-09-24,"Courses, books & guides",0.0,0.0,0.0
+2026-09-24,"Systems, networking & hardware",0.0,0.85714,0.01571
 2026-09-24,Other AI apps,0.0,0.42857,0.00785
 2026-09-24,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-24,"Media, music & creative",0.0,0.28571,0.00524
@@ -6948,8 +6948,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-25,MCP & tool use,0.0,4.0,0.0733
 2026-09-25,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-09-25,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-09-25,"Systems, networking & hardware",0.0,0.85714,0.01571
 2026-09-25,"Courses, books & guides",10.0,1.42857,0.02618
+2026-09-25,"Systems, networking & hardware",0.0,0.85714,0.01571
 2026-09-25,Other AI apps,0.0,0.42857,0.00785
 2026-09-25,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-25,"Media, music & creative",5.0,1.0,0.01832
@@ -6974,8 +6974,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-26,MCP & tool use,0.0,4.0,0.0733
 2026-09-26,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-09-26,"Infra, cloud & self-hosting",1.0,0.14286,0.00262
-2026-09-26,"Systems, networking & hardware",0.0,0.85714,0.01571
 2026-09-26,"Courses, books & guides",0.0,1.42857,0.02618
+2026-09-26,"Systems, networking & hardware",0.0,0.85714,0.01571
 2026-09-26,Other AI apps,0.0,0.42857,0.00785
 2026-09-26,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-26,"Media, music & creative",0.0,1.0,0.01832
@@ -7000,8 +7000,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-27,MCP & tool use,0.0,2.71429,0.04974
 2026-09-27,"CLI, editors & dev workflow",2.0,0.28571,0.00524
 2026-09-27,"Infra, cloud & self-hosting",0.0,0.14286,0.00262
-2026-09-27,"Systems, networking & hardware",0.0,0.57143,0.01047
 2026-09-27,"Courses, books & guides",5.0,2.14286,0.03927
+2026-09-27,"Systems, networking & hardware",0.0,0.57143,0.01047
 2026-09-27,Other AI apps,0.0,0.0,0.0
 2026-09-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-27,"Media, music & creative",0.0,1.0,0.01832
@@ -7026,8 +7026,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-28,MCP & tool use,0.0,1.71429,0.0315
 2026-09-28,"CLI, editors & dev workflow",0.0,0.28571,0.00525
 2026-09-28,"Infra, cloud & self-hosting",0.0,0.14286,0.00262
-2026-09-28,"Systems, networking & hardware",0.0,0.57143,0.0105
 2026-09-28,"Courses, books & guides",7.0,3.14286,0.05774
+2026-09-28,"Systems, networking & hardware",0.0,0.57143,0.0105
 2026-09-28,Other AI apps,0.0,0.0,0.0
 2026-09-28,Mobile & desktop apps,8.0,1.14286,0.021
 2026-09-28,"Media, music & creative",0.0,1.0,0.01837
@@ -7052,8 +7052,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-29,MCP & tool use,0.0,0.42857,0.00794
 2026-09-29,"CLI, editors & dev workflow",0.0,0.28571,0.00529
 2026-09-29,"Infra, cloud & self-hosting",0.0,0.14286,0.00265
-2026-09-29,"Systems, networking & hardware",7.0,1.0,0.01852
 2026-09-29,"Courses, books & guides",6.0,4.0,0.07407
+2026-09-29,"Systems, networking & hardware",7.0,1.0,0.01852
 2026-09-29,Other AI apps,5.0,0.71429,0.01323
 2026-09-29,Mobile & desktop apps,0.0,1.14286,0.02116
 2026-09-29,"Media, music & creative",0.0,0.71429,0.01323
@@ -7078,8 +7078,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-30,MCP & tool use,6.0,0.85714,0.01575
 2026-09-30,"CLI, editors & dev workflow",0.0,0.28571,0.00525
 2026-09-30,"Infra, cloud & self-hosting",4.0,0.71429,0.01312
-2026-09-30,"Systems, networking & hardware",0.0,1.0,0.01837
 2026-09-30,"Courses, books & guides",3.0,4.42857,0.08136
+2026-09-30,"Systems, networking & hardware",0.0,1.0,0.01837
 2026-09-30,Other AI apps,0.0,0.71429,0.01312
 2026-09-30,Mobile & desktop apps,0.0,1.14286,0.021
 2026-09-30,"Media, music & creative",0.0,0.71429,0.01312
@@ -7104,8 +7104,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-01,MCP & tool use,0.0,0.85714,0.01575
 2026-10-01,"CLI, editors & dev workflow",1.0,0.42857,0.00787
 2026-10-01,"Infra, cloud & self-hosting",0.0,0.71429,0.01312
-2026-10-01,"Systems, networking & hardware",0.0,1.0,0.01837
 2026-10-01,"Courses, books & guides",0.0,4.42857,0.08136
+2026-10-01,"Systems, networking & hardware",0.0,1.0,0.01837
 2026-10-01,Other AI apps,0.0,0.71429,0.01312
 2026-10-01,Mobile & desktop apps,0.0,1.14286,0.021
 2026-10-01,"Media, music & creative",5.0,1.42857,0.02625
@@ -7130,8 +7130,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-02,MCP & tool use,0.0,0.85714,0.01575
 2026-10-02,"CLI, editors & dev workflow",2.0,0.71429,0.01312
 2026-10-02,"Infra, cloud & self-hosting",0.0,0.71429,0.01312
-2026-10-02,"Systems, networking & hardware",0.0,1.0,0.01837
 2026-10-02,"Courses, books & guides",0.0,3.0,0.05512
+2026-10-02,"Systems, networking & hardware",0.0,1.0,0.01837
 2026-10-02,Other AI apps,0.0,0.71429,0.01312
 2026-10-02,Mobile & desktop apps,7.0,2.14286,0.03937
 2026-10-02,"Media, music & creative",0.0,0.71429,0.01312
@@ -7156,8 +7156,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-03,MCP & tool use,0.0,0.85714,0.01575
 2026-10-03,"CLI, editors & dev workflow",2.0,1.0,0.01837
 2026-10-03,"Infra, cloud & self-hosting",0.0,0.57143,0.0105
-2026-10-03,"Systems, networking & hardware",0.0,1.0,0.01837
 2026-10-03,"Courses, books & guides",0.0,3.0,0.05512
+2026-10-03,"Systems, networking & hardware",0.0,1.0,0.01837
 2026-10-03,Other AI apps,0.0,0.71429,0.01312
 2026-10-03,Mobile & desktop apps,0.0,2.14286,0.03937
 2026-10-03,"Media, music & creative",0.0,0.71429,0.01312
@@ -7182,8 +7182,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-04,MCP & tool use,0.0,0.85714,0.01575
 2026-10-04,"CLI, editors & dev workflow",0.0,0.71429,0.01312
 2026-10-04,"Infra, cloud & self-hosting",0.0,0.57143,0.0105
-2026-10-04,"Systems, networking & hardware",0.0,1.0,0.01837
 2026-10-04,"Courses, books & guides",0.0,2.28571,0.04199
+2026-10-04,"Systems, networking & hardware",0.0,1.0,0.01837
 2026-10-04,Other AI apps,0.0,0.71429,0.01312
 2026-10-04,Mobile & desktop apps,0.0,2.14286,0.03937
 2026-10-04,"Media, music & creative",0.0,0.71429,0.01312
@@ -7208,8 +7208,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-05,MCP & tool use,0.0,0.85714,0.01571
 2026-10-05,"CLI, editors & dev workflow",0.0,0.71429,0.01309
 2026-10-05,"Infra, cloud & self-hosting",4.0,1.14286,0.02094
-2026-10-05,"Systems, networking & hardware",1.0,1.14286,0.02094
 2026-10-05,"Courses, books & guides",0.0,1.28571,0.02356
+2026-10-05,"Systems, networking & hardware",1.0,1.14286,0.02094
 2026-10-05,Other AI apps,6.0,1.57143,0.0288
 2026-10-05,Mobile & desktop apps,10.0,2.42857,0.0445
 2026-10-05,"Media, music & creative",0.0,0.71429,0.01309
@@ -7234,8 +7234,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-06,MCP & tool use,0.0,0.85714,0.01558
 2026-10-06,"CLI, editors & dev workflow",0.0,0.71429,0.01299
 2026-10-06,"Infra, cloud & self-hosting",0.0,1.14286,0.02078
-2026-10-06,"Systems, networking & hardware",3.0,0.57143,0.01039
 2026-10-06,"Courses, books & guides",0.0,0.42857,0.00779
+2026-10-06,"Systems, networking & hardware",3.0,0.57143,0.01039
 2026-10-06,Other AI apps,8.0,2.0,0.03636
 2026-10-06,Mobile & desktop apps,18.0,5.0,0.09091
 2026-10-06,"Media, music & creative",0.0,0.71429,0.01299
@@ -7260,8 +7260,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-07,MCP & tool use,0.0,0.0,0.0
 2026-10-07,"CLI, editors & dev workflow",0.0,0.71429,0.01299
 2026-10-07,"Infra, cloud & self-hosting",0.0,0.57143,0.01039
-2026-10-07,"Systems, networking & hardware",0.0,0.57143,0.01039
 2026-10-07,"Courses, books & guides",0.0,0.0,0.0
+2026-10-07,"Systems, networking & hardware",0.0,0.57143,0.01039
 2026-10-07,Other AI apps,8.0,3.14286,0.05714
 2026-10-07,Mobile & desktop apps,17.0,7.42857,0.13506
 2026-10-07,"Media, music & creative",0.0,0.71429,0.01299
@@ -7286,8 +7286,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-08,MCP & tool use,1.0,0.14286,0.0026
 2026-10-08,"CLI, editors & dev workflow",4.0,1.14286,0.02078
 2026-10-08,"Infra, cloud & self-hosting",0.0,0.57143,0.01039
-2026-10-08,"Systems, networking & hardware",0.0,0.57143,0.01039
 2026-10-08,"Courses, books & guides",0.0,0.0,0.0
+2026-10-08,"Systems, networking & hardware",0.0,0.57143,0.01039
 2026-10-08,Other AI apps,0.0,3.14286,0.05714
 2026-10-08,Mobile & desktop apps,8.0,8.57143,0.15584
 2026-10-08,"Media, music & creative",0.0,0.0,0.0
@@ -7312,8 +7312,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-09,MCP & tool use,0.0,0.14286,0.0026
 2026-10-09,"CLI, editors & dev workflow",5.0,1.57143,0.02865
 2026-10-09,"Infra, cloud & self-hosting",0.0,0.57143,0.01042
-2026-10-09,"Systems, networking & hardware",0.0,0.57143,0.01042
 2026-10-09,"Courses, books & guides",2.0,0.28571,0.00521
+2026-10-09,"Systems, networking & hardware",0.0,0.57143,0.01042
 2026-10-09,Other AI apps,0.0,3.14286,0.05729
 2026-10-09,Mobile & desktop apps,10.0,9.0,0.16406
 2026-10-09,"Media, music & creative",3.0,0.42857,0.00781
@@ -7338,8 +7338,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-10,MCP & tool use,0.0,0.14286,0.0026
 2026-10-10,"CLI, editors & dev workflow",0.0,1.28571,0.02344
 2026-10-10,"Infra, cloud & self-hosting",0.0,0.57143,0.01042
-2026-10-10,"Systems, networking & hardware",0.0,0.57143,0.01042
 2026-10-10,"Courses, books & guides",0.0,0.28571,0.00521
+2026-10-10,"Systems, networking & hardware",0.0,0.57143,0.01042
 2026-10-10,Other AI apps,0.0,3.14286,0.05729
 2026-10-10,Mobile & desktop apps,9.0,10.28571,0.1875
 2026-10-10,"Media, music & creative",2.0,0.71429,0.01302
@@ -7364,8 +7364,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-11,MCP & tool use,0.0,0.14286,0.0026
 2026-10-11,"CLI, editors & dev workflow",0.0,1.28571,0.02344
 2026-10-11,"Infra, cloud & self-hosting",0.0,0.57143,0.01042
-2026-10-11,"Systems, networking & hardware",0.0,0.57143,0.01042
 2026-10-11,"Courses, books & guides",2.0,0.57143,0.01042
+2026-10-11,"Systems, networking & hardware",0.0,0.57143,0.01042
 2026-10-11,Other AI apps,0.0,3.14286,0.05729
 2026-10-11,Mobile & desktop apps,13.0,12.14286,0.22135
 2026-10-11,"Media, music & creative",8.0,1.85714,0.03385
@@ -7390,8 +7390,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-12,MCP & tool use,0.0,0.14286,0.00262
 2026-10-12,"CLI, editors & dev workflow",0.0,1.28571,0.02362
 2026-10-12,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-10-12,"Systems, networking & hardware",0.0,0.42857,0.00787
 2026-10-12,"Courses, books & guides",0.0,0.57143,0.0105
+2026-10-12,"Systems, networking & hardware",0.0,0.42857,0.00787
 2026-10-12,Other AI apps,0.0,2.28571,0.04199
 2026-10-12,Mobile & desktop apps,9.0,12.0,0.22047
 2026-10-12,"Media, music & creative",14.0,3.85714,0.07087
@@ -7416,8 +7416,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-13,MCP & tool use,0.0,0.14286,0.00263
 2026-10-13,"CLI, editors & dev workflow",0.0,1.28571,0.02368
 2026-10-13,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-10-13,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-13,"Courses, books & guides",0.0,0.57143,0.01053
+2026-10-13,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-13,Other AI apps,0.0,1.14286,0.02105
 2026-10-13,Mobile & desktop apps,0.0,9.42857,0.17368
 2026-10-13,"Media, music & creative",16.0,6.14286,0.11316
@@ -7442,8 +7442,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-14,MCP & tool use,0.0,0.14286,0.00264
 2026-10-14,"CLI, editors & dev workflow",0.0,1.28571,0.02375
 2026-10-14,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-10-14,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-14,"Courses, books & guides",0.0,0.57143,0.01055
+2026-10-14,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-14,Other AI apps,0.0,0.0,0.0
 2026-10-14,Mobile & desktop apps,2.0,7.28571,0.13456
 2026-10-14,"Media, music & creative",12.0,7.85714,0.14512
@@ -7468,8 +7468,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-15,MCP & tool use,0.0,0.0,0.0
 2026-10-15,"CLI, editors & dev workflow",0.0,0.71429,0.01319
 2026-10-15,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-10-15,"Systems, networking & hardware",2.0,0.28571,0.00528
 2026-10-15,"Courses, books & guides",0.0,0.57143,0.01055
+2026-10-15,"Systems, networking & hardware",2.0,0.28571,0.00528
 2026-10-15,Other AI apps,0.0,0.0,0.0
 2026-10-15,Mobile & desktop apps,1.0,6.28571,0.11609
 2026-10-15,"Media, music & creative",0.0,7.85714,0.14512
@@ -7494,8 +7494,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-16,MCP & tool use,0.0,0.0,0.0
 2026-10-16,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-10-16,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-10-16,"Systems, networking & hardware",0.0,0.28571,0.00526
 2026-10-16,"Courses, books & guides",0.0,0.28571,0.00526
+2026-10-16,"Systems, networking & hardware",0.0,0.28571,0.00526
 2026-10-16,Other AI apps,0.0,0.0,0.0
 2026-10-16,Mobile & desktop apps,0.0,4.85714,0.08947
 2026-10-16,"Media, music & creative",0.0,7.42857,0.13684
@@ -7520,8 +7520,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-17,MCP & tool use,0.0,0.0,0.0
 2026-10-17,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-10-17,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-10-17,"Systems, networking & hardware",0.0,0.28571,0.00526
 2026-10-17,"Courses, books & guides",0.0,0.28571,0.00526
+2026-10-17,"Systems, networking & hardware",0.0,0.28571,0.00526
 2026-10-17,Other AI apps,0.0,0.0,0.0
 2026-10-17,Mobile & desktop apps,4.0,4.14286,0.07632
 2026-10-17,"Media, music & creative",0.0,7.14286,0.13158
@@ -7546,8 +7546,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-18,MCP & tool use,0.0,0.0,0.0
 2026-10-18,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-10-18,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-10-18,"Systems, networking & hardware",0.0,0.28571,0.00526
 2026-10-18,"Courses, books & guides",0.0,0.0,0.0
+2026-10-18,"Systems, networking & hardware",0.0,0.28571,0.00526
 2026-10-18,Other AI apps,0.0,0.0,0.0
 2026-10-18,Mobile & desktop apps,4.0,2.85714,0.05263
 2026-10-18,"Media, music & creative",0.0,6.0,0.11053
@@ -7572,8 +7572,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-19,MCP & tool use,0.0,0.0,0.0
 2026-10-19,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-10-19,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-10-19,"Systems, networking & hardware",0.0,0.28571,0.00522
 2026-10-19,"Courses, books & guides",0.0,0.0,0.0
+2026-10-19,"Systems, networking & hardware",0.0,0.28571,0.00522
 2026-10-19,Other AI apps,0.0,0.0,0.0
 2026-10-19,Mobile & desktop apps,1.0,1.71429,0.03133
 2026-10-19,"Media, music & creative",0.0,4.0,0.07311
@@ -7598,8 +7598,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-20,MCP & tool use,4.0,0.57143,0.01042
 2026-10-20,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-10-20,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-10-20,"Systems, networking & hardware",0.0,0.28571,0.00521
 2026-10-20,"Courses, books & guides",0.0,0.0,0.0
+2026-10-20,"Systems, networking & hardware",0.0,0.28571,0.00521
 2026-10-20,Other AI apps,0.0,0.0,0.0
 2026-10-20,Mobile & desktop apps,0.0,1.71429,0.03125
 2026-10-20,"Media, music & creative",2.0,2.0,0.03646
@@ -7624,8 +7624,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-21,MCP & tool use,1.0,0.71429,0.01299
 2026-10-21,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-10-21,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-10-21,"Systems, networking & hardware",0.0,0.28571,0.00519
 2026-10-21,"Courses, books & guides",0.0,0.0,0.0
+2026-10-21,"Systems, networking & hardware",0.0,0.28571,0.00519
 2026-10-21,Other AI apps,0.0,0.0,0.0
 2026-10-21,Mobile & desktop apps,0.0,1.42857,0.02597
 2026-10-21,"Media, music & creative",0.0,0.28571,0.00519
@@ -7650,8 +7650,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-22,MCP & tool use,7.0,1.71429,0.03117
 2026-10-22,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-10-22,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-10-22,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-22,"Courses, books & guides",0.0,0.0,0.0
+2026-10-22,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-22,Other AI apps,3.0,0.42857,0.00779
 2026-10-22,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-10-22,"Media, music & creative",0.0,0.28571,0.00519
@@ -7676,8 +7676,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-23,MCP & tool use,0.0,1.71429,0.03125
 2026-10-23,"CLI, editors & dev workflow",2.0,0.28571,0.00521
 2026-10-23,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-10-23,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-23,"Courses, books & guides",0.0,0.0,0.0
+2026-10-23,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-23,Other AI apps,0.0,0.42857,0.00781
 2026-10-23,Mobile & desktop apps,0.0,1.28571,0.02344
 2026-10-23,"Media, music & creative",0.0,0.28571,0.00521
@@ -7702,8 +7702,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-24,MCP & tool use,0.0,1.71429,0.0315
 2026-10-24,"CLI, editors & dev workflow",0.0,0.28571,0.00525
 2026-10-24,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-10-24,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-24,"Courses, books & guides",0.0,0.0,0.0
+2026-10-24,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-24,Other AI apps,0.0,0.42857,0.00787
 2026-10-24,Mobile & desktop apps,0.0,0.71429,0.01312
 2026-10-24,"Media, music & creative",0.0,0.28571,0.00525
@@ -7728,8 +7728,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-25,MCP & tool use,0.0,1.71429,0.0315
 2026-10-25,"CLI, editors & dev workflow",0.0,0.28571,0.00525
 2026-10-25,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-10-25,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-25,"Courses, books & guides",2.0,0.28571,0.00525
+2026-10-25,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-25,Other AI apps,0.0,0.42857,0.00787
 2026-10-25,Mobile & desktop apps,0.0,0.14286,0.00262
 2026-10-25,"Media, music & creative",0.0,0.28571,0.00525
@@ -7754,8 +7754,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-26,MCP & tool use,0.0,1.71429,0.0315
 2026-10-26,"CLI, editors & dev workflow",0.0,0.28571,0.00525
 2026-10-26,"Infra, cloud & self-hosting",2.0,0.28571,0.00525
-2026-10-26,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-26,"Courses, books & guides",0.0,0.28571,0.00525
+2026-10-26,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-26,Other AI apps,0.0,0.42857,0.00787
 2026-10-26,Mobile & desktop apps,0.0,0.0,0.0
 2026-10-26,"Media, music & creative",0.0,0.28571,0.00525
@@ -7780,8 +7780,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-27,MCP & tool use,0.0,1.14286,0.021
 2026-10-27,"CLI, editors & dev workflow",0.0,0.28571,0.00525
 2026-10-27,"Infra, cloud & self-hosting",0.0,0.28571,0.00525
-2026-10-27,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-27,"Courses, books & guides",0.0,0.28571,0.00525
+2026-10-27,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-27,Other AI apps,0.0,0.42857,0.00787
 2026-10-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-10-27,"Media, music & creative",0.0,0.0,0.0
@@ -7806,8 +7806,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-28,MCP & tool use,0.0,1.0,0.01837
 2026-10-28,"CLI, editors & dev workflow",0.0,0.28571,0.00525
 2026-10-28,"Infra, cloud & self-hosting",0.0,0.28571,0.00525
-2026-10-28,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-28,"Courses, books & guides",0.0,0.28571,0.00525
+2026-10-28,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-28,Other AI apps,10.0,1.85714,0.03412
 2026-10-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-10-28,"Media, music & creative",0.0,0.0,0.0
@@ -7832,8 +7832,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-29,MCP & tool use,0.0,0.0,0.0
 2026-10-29,"CLI, editors & dev workflow",0.0,0.28571,0.00525
 2026-10-29,"Infra, cloud & self-hosting",0.0,0.28571,0.00525
-2026-10-29,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-29,"Courses, books & guides",0.0,0.28571,0.00525
+2026-10-29,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-29,Other AI apps,9.0,2.71429,0.04987
 2026-10-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-10-29,"Media, music & creative",0.0,0.0,0.0
@@ -7858,8 +7858,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-30,MCP & tool use,0.0,0.0,0.0
 2026-10-30,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-10-30,"Infra, cloud & self-hosting",0.0,0.28571,0.00524
-2026-10-30,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-30,"Courses, books & guides",0.0,0.28571,0.00524
+2026-10-30,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-30,Other AI apps,4.0,3.28571,0.06021
 2026-10-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-10-30,"Media, music & creative",0.0,0.0,0.0
@@ -7884,8 +7884,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-31,MCP & tool use,0.0,0.0,0.0
 2026-10-31,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-10-31,"Infra, cloud & self-hosting",0.0,0.28571,0.00519
-2026-10-31,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-31,"Courses, books & guides",0.0,0.28571,0.00519
+2026-10-31,"Systems, networking & hardware",0.0,0.0,0.0
 2026-10-31,Other AI apps,0.0,3.28571,0.05974
 2026-10-31,Mobile & desktop apps,0.0,0.0,0.0
 2026-10-31,"Media, music & creative",0.0,0.0,0.0
@@ -7910,8 +7910,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-01,MCP & tool use,0.0,0.0,0.0
 2026-11-01,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-01,"Infra, cloud & self-hosting",0.0,0.28571,0.00519
-2026-11-01,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-01,"Courses, books & guides",0.0,0.0,0.0
+2026-11-01,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-01,Other AI apps,0.0,3.28571,0.05974
 2026-11-01,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-01,"Media, music & creative",0.0,0.0,0.0
@@ -7936,8 +7936,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-02,MCP & tool use,1.0,0.14286,0.0026
 2026-11-02,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-02,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-11-02,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-02,"Courses, books & guides",5.0,0.71429,0.01299
+2026-11-02,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-02,Other AI apps,0.0,3.28571,0.05974
 2026-11-02,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-02,"Media, music & creative",0.0,0.0,0.0
@@ -7962,8 +7962,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-03,MCP & tool use,9.0,1.42857,0.02597
 2026-11-03,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-03,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-11-03,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-03,"Courses, books & guides",0.0,0.71429,0.01299
+2026-11-03,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-03,Other AI apps,2.0,3.57143,0.06494
 2026-11-03,Mobile & desktop apps,1.0,0.14286,0.0026
 2026-11-03,"Media, music & creative",4.0,0.57143,0.01039
@@ -7988,8 +7988,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-04,MCP & tool use,9.0,2.71429,0.04935
 2026-11-04,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-04,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-11-04,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-04,"Courses, books & guides",0.0,0.71429,0.01299
+2026-11-04,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-04,Other AI apps,2.0,2.42857,0.04416
 2026-11-04,Mobile & desktop apps,1.0,0.28571,0.00519
 2026-11-04,"Media, music & creative",4.0,1.14286,0.02078
@@ -8014,8 +8014,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-05,MCP & tool use,5.0,3.42857,0.06234
 2026-11-05,"CLI, editors & dev workflow",4.0,0.57143,0.01039
 2026-11-05,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-11-05,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-05,"Courses, books & guides",0.0,0.71429,0.01299
+2026-11-05,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-05,Other AI apps,0.0,1.14286,0.02078
 2026-11-05,Mobile & desktop apps,0.0,0.28571,0.00519
 2026-11-05,"Media, music & creative",2.0,1.42857,0.02597
@@ -8040,8 +8040,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-06,MCP & tool use,6.0,4.28571,0.07792
 2026-11-06,"CLI, editors & dev workflow",0.0,0.57143,0.01039
 2026-11-06,"Infra, cloud & self-hosting",0.0,0.0,0.0
-2026-11-06,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-06,"Courses, books & guides",0.0,0.71429,0.01299
+2026-11-06,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-06,Other AI apps,7.0,1.57143,0.02857
 2026-11-06,Mobile & desktop apps,0.0,0.28571,0.00519
 2026-11-06,"Media, music & creative",0.0,1.42857,0.02597
@@ -8066,8 +8066,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-07,MCP & tool use,0.0,4.28571,0.07792
 2026-11-07,"CLI, editors & dev workflow",17.0,3.0,0.05455
 2026-11-07,"Infra, cloud & self-hosting",2.0,0.28571,0.00519
-2026-11-07,"Systems, networking & hardware",6.0,0.85714,0.01558
 2026-11-07,"Courses, books & guides",0.0,0.71429,0.01299
+2026-11-07,"Systems, networking & hardware",6.0,0.85714,0.01558
 2026-11-07,Other AI apps,0.0,1.57143,0.02857
 2026-11-07,Mobile & desktop apps,0.0,0.28571,0.00519
 2026-11-07,"Media, music & creative",0.0,1.42857,0.02597
@@ -8092,8 +8092,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-08,MCP & tool use,10.0,5.71429,0.1039
 2026-11-08,"CLI, editors & dev workflow",0.0,3.0,0.05455
 2026-11-08,"Infra, cloud & self-hosting",4.0,0.85714,0.01558
-2026-11-08,"Systems, networking & hardware",3.0,1.28571,0.02338
 2026-11-08,"Courses, books & guides",0.0,0.71429,0.01299
+2026-11-08,"Systems, networking & hardware",3.0,1.28571,0.02338
 2026-11-08,Other AI apps,0.0,1.57143,0.02857
 2026-11-08,Mobile & desktop apps,0.0,0.28571,0.00519
 2026-11-08,"Media, music & creative",0.0,1.42857,0.02597
@@ -8118,8 +8118,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-09,MCP & tool use,6.0,6.42857,0.11719
 2026-11-09,"CLI, editors & dev workflow",0.0,3.0,0.05469
 2026-11-09,"Infra, cloud & self-hosting",9.0,2.14286,0.03906
-2026-11-09,"Systems, networking & hardware",10.0,2.71429,0.04948
 2026-11-09,"Courses, books & guides",0.0,0.0,0.0
+2026-11-09,"Systems, networking & hardware",10.0,2.71429,0.04948
 2026-11-09,Other AI apps,0.0,1.57143,0.02865
 2026-11-09,Mobile & desktop apps,2.0,0.57143,0.01042
 2026-11-09,"Media, music & creative",0.0,1.42857,0.02604
@@ -8144,8 +8144,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-10,MCP & tool use,5.0,5.85714,0.10677
 2026-11-10,"CLI, editors & dev workflow",0.0,3.0,0.05469
 2026-11-10,"Infra, cloud & self-hosting",3.0,2.57143,0.04688
-2026-11-10,"Systems, networking & hardware",8.0,3.85714,0.07031
 2026-11-10,"Courses, books & guides",0.0,0.0,0.0
+2026-11-10,"Systems, networking & hardware",8.0,3.85714,0.07031
 2026-11-10,Other AI apps,0.0,1.28571,0.02344
 2026-11-10,Mobile & desktop apps,0.0,0.42857,0.00781
 2026-11-10,"Media, music & creative",0.0,0.85714,0.01563
@@ -8170,8 +8170,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-11,MCP & tool use,7.0,5.57143,0.10156
 2026-11-11,"CLI, editors & dev workflow",0.0,3.0,0.05469
 2026-11-11,"Infra, cloud & self-hosting",0.0,2.57143,0.04688
-2026-11-11,"Systems, networking & hardware",3.0,4.28571,0.07813
 2026-11-11,"Courses, books & guides",0.0,0.0,0.0
+2026-11-11,"Systems, networking & hardware",3.0,4.28571,0.07813
 2026-11-11,Other AI apps,0.0,1.0,0.01823
 2026-11-11,Mobile & desktop apps,0.0,0.28571,0.00521
 2026-11-11,"Media, music & creative",0.0,0.28571,0.00521
@@ -8196,8 +8196,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-12,MCP & tool use,8.0,6.0,0.10938
 2026-11-12,"CLI, editors & dev workflow",0.0,2.42857,0.04427
 2026-11-12,"Infra, cloud & self-hosting",0.0,2.57143,0.04688
-2026-11-12,"Systems, networking & hardware",0.0,4.28571,0.07812
 2026-11-12,"Courses, books & guides",0.0,0.0,0.0
+2026-11-12,"Systems, networking & hardware",0.0,4.28571,0.07812
 2026-11-12,Other AI apps,0.0,1.0,0.01823
 2026-11-12,Mobile & desktop apps,0.0,0.28571,0.00521
 2026-11-12,"Media, music & creative",0.0,0.0,0.0
@@ -8222,8 +8222,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-13,MCP & tool use,0.0,5.14286,0.09375
 2026-11-13,"CLI, editors & dev workflow",0.0,2.42857,0.04427
 2026-11-13,"Infra, cloud & self-hosting",0.0,2.57143,0.04688
-2026-11-13,"Systems, networking & hardware",0.0,4.28571,0.07812
 2026-11-13,"Courses, books & guides",0.0,0.0,0.0
+2026-11-13,"Systems, networking & hardware",0.0,4.28571,0.07812
 2026-11-13,Other AI apps,0.0,0.0,0.0
 2026-11-13,Mobile & desktop apps,0.0,0.28571,0.00521
 2026-11-13,"Media, music & creative",0.0,0.0,0.0
@@ -8248,8 +8248,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-14,MCP & tool use,0.0,5.14286,0.09375
 2026-11-14,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-14,"Infra, cloud & self-hosting",4.0,2.85714,0.05208
-2026-11-14,"Systems, networking & hardware",0.0,3.42857,0.0625
 2026-11-14,"Courses, books & guides",0.0,0.0,0.0
+2026-11-14,"Systems, networking & hardware",0.0,3.42857,0.0625
 2026-11-14,Other AI apps,0.0,0.0,0.0
 2026-11-14,Mobile & desktop apps,0.0,0.28571,0.00521
 2026-11-14,"Media, music & creative",0.0,0.0,0.0
@@ -8274,8 +8274,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-15,MCP & tool use,7.0,4.71429,0.08594
 2026-11-15,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-15,"Infra, cloud & self-hosting",0.0,2.28571,0.04167
-2026-11-15,"Systems, networking & hardware",0.0,3.0,0.05469
 2026-11-15,"Courses, books & guides",0.0,0.0,0.0
+2026-11-15,"Systems, networking & hardware",0.0,3.0,0.05469
 2026-11-15,Other AI apps,0.0,0.0,0.0
 2026-11-15,Mobile & desktop apps,0.0,0.28571,0.00521
 2026-11-15,"Media, music & creative",0.0,0.0,0.0
@@ -8300,8 +8300,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-16,MCP & tool use,6.0,4.71429,0.08571
 2026-11-16,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-16,"Infra, cloud & self-hosting",0.0,1.0,0.01818
-2026-11-16,"Systems, networking & hardware",0.0,1.57143,0.02857
 2026-11-16,"Courses, books & guides",0.0,0.0,0.0
+2026-11-16,"Systems, networking & hardware",0.0,1.57143,0.02857
 2026-11-16,Other AI apps,0.0,0.0,0.0
 2026-11-16,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-16,"Media, music & creative",0.0,0.0,0.0
@@ -8326,8 +8326,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-17,MCP & tool use,0.0,4.0,0.07273
 2026-11-17,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-17,"Infra, cloud & self-hosting",5.0,1.28571,0.02338
-2026-11-17,"Systems, networking & hardware",0.0,0.42857,0.00779
 2026-11-17,"Courses, books & guides",0.0,0.0,0.0
+2026-11-17,"Systems, networking & hardware",0.0,0.42857,0.00779
 2026-11-17,Other AI apps,0.0,0.0,0.0
 2026-11-17,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-17,"Media, music & creative",0.0,0.0,0.0
@@ -8352,8 +8352,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-18,MCP & tool use,0.0,3.0,0.05455
 2026-11-18,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-18,"Infra, cloud & self-hosting",5.0,2.0,0.03636
-2026-11-18,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-18,"Courses, books & guides",0.0,0.0,0.0
+2026-11-18,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-18,Other AI apps,0.0,0.0,0.0
 2026-11-18,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-18,"Media, music & creative",0.0,0.0,0.0
@@ -8378,8 +8378,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-19,MCP & tool use,0.0,1.85714,0.03377
 2026-11-19,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-19,"Infra, cloud & self-hosting",7.0,3.0,0.05455
-2026-11-19,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-19,"Courses, books & guides",0.0,0.0,0.0
+2026-11-19,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-19,Other AI apps,0.0,0.0,0.0
 2026-11-19,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-19,"Media, music & creative",0.0,0.0,0.0
@@ -8404,8 +8404,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-20,MCP & tool use,0.0,1.85714,0.03377
 2026-11-20,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-20,"Infra, cloud & self-hosting",4.0,3.57143,0.06494
-2026-11-20,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-20,"Courses, books & guides",0.0,0.0,0.0
+2026-11-20,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-20,Other AI apps,0.0,0.0,0.0
 2026-11-20,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-20,"Media, music & creative",0.0,0.0,0.0
@@ -8430,8 +8430,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-21,MCP & tool use,0.0,1.85714,0.03377
 2026-11-21,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-21,"Infra, cloud & self-hosting",4.0,3.57143,0.06494
-2026-11-21,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-21,"Courses, books & guides",0.0,0.0,0.0
+2026-11-21,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-21,Other AI apps,0.0,0.0,0.0
 2026-11-21,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-21,"Media, music & creative",0.0,0.0,0.0
@@ -8456,8 +8456,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-22,MCP & tool use,0.0,0.85714,0.01558
 2026-11-22,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-22,"Infra, cloud & self-hosting",4.0,4.14286,0.07532
-2026-11-22,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-22,"Courses, books & guides",0.0,0.0,0.0
+2026-11-22,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-22,Other AI apps,0.0,0.0,0.0
 2026-11-22,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-22,"Media, music & creative",0.0,0.0,0.0
@@ -8482,8 +8482,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-23,MCP & tool use,0.0,0.0,0.0
 2026-11-23,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-23,"Infra, cloud & self-hosting",4.0,4.71429,0.08571
-2026-11-23,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-23,"Courses, books & guides",0.0,0.0,0.0
+2026-11-23,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-23,Other AI apps,0.0,0.0,0.0
 2026-11-23,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-23,"Media, music & creative",0.0,0.0,0.0
@@ -8508,8 +8508,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-24,MCP & tool use,0.0,0.0,0.0
 2026-11-24,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-24,"Infra, cloud & self-hosting",4.0,4.57143,0.08312
-2026-11-24,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-24,"Courses, books & guides",0.0,0.0,0.0
+2026-11-24,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-24,Other AI apps,0.0,0.0,0.0
 2026-11-24,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-24,"Media, music & creative",0.0,0.0,0.0
@@ -8534,8 +8534,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-25,MCP & tool use,0.0,0.0,0.0
 2026-11-25,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-25,"Infra, cloud & self-hosting",4.0,4.42857,0.08052
-2026-11-25,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-25,"Courses, books & guides",0.0,0.0,0.0
+2026-11-25,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-25,Other AI apps,0.0,0.0,0.0
 2026-11-25,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-25,"Media, music & creative",0.0,0.0,0.0
@@ -8560,8 +8560,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-26,MCP & tool use,0.0,0.0,0.0
 2026-11-26,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-26,"Infra, cloud & self-hosting",4.0,4.0,0.07273
-2026-11-26,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-26,"Courses, books & guides",0.0,0.0,0.0
+2026-11-26,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-26,Other AI apps,0.0,0.0,0.0
 2026-11-26,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-26,"Media, music & creative",0.0,0.0,0.0
@@ -8586,8 +8586,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-27,MCP & tool use,0.0,0.0,0.0
 2026-11-27,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-27,"Infra, cloud & self-hosting",4.0,4.0,0.07273
-2026-11-27,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-27,"Courses, books & guides",0.0,0.0,0.0
+2026-11-27,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-27,Other AI apps,0.0,0.0,0.0
 2026-11-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-27,"Media, music & creative",0.0,0.0,0.0
@@ -8612,8 +8612,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-28,MCP & tool use,0.0,0.0,0.0
 2026-11-28,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-28,"Infra, cloud & self-hosting",4.0,4.0,0.07273
-2026-11-28,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-28,"Courses, books & guides",0.0,0.0,0.0
+2026-11-28,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-28,Other AI apps,0.0,0.0,0.0
 2026-11-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-28,"Media, music & creative",0.0,0.0,0.0
@@ -8638,8 +8638,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-29,MCP & tool use,0.0,0.0,0.0
 2026-11-29,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-29,"Infra, cloud & self-hosting",4.0,4.0,0.07273
-2026-11-29,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-29,"Courses, books & guides",0.0,0.0,0.0
+2026-11-29,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-29,Other AI apps,0.0,0.0,0.0
 2026-11-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-29,"Media, music & creative",0.0,0.0,0.0
@@ -8664,8 +8664,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-30,MCP & tool use,0.0,0.0,0.0
 2026-11-30,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-11-30,"Infra, cloud & self-hosting",4.0,4.0,0.07273
-2026-11-30,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-30,"Courses, books & guides",0.0,0.0,0.0
+2026-11-30,"Systems, networking & hardware",0.0,0.0,0.0
 2026-11-30,Other AI apps,0.0,0.0,0.0
 2026-11-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-30,"Media, music & creative",0.0,0.0,0.0
@@ -8690,8 +8690,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-01,MCP & tool use,0.0,0.0,0.0
 2026-12-01,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-12-01,"Infra, cloud & self-hosting",4.0,4.0,0.07273
-2026-12-01,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-01,"Courses, books & guides",0.0,0.0,0.0
+2026-12-01,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-01,Other AI apps,0.0,0.0,0.0
 2026-12-01,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-01,"Media, music & creative",0.0,0.0,0.0
@@ -8716,8 +8716,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-02,MCP & tool use,0.0,0.0,0.0
 2026-12-02,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-12-02,"Infra, cloud & self-hosting",4.0,4.0,0.07273
-2026-12-02,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-02,"Courses, books & guides",0.0,0.0,0.0
+2026-12-02,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-02,Other AI apps,0.0,0.0,0.0
 2026-12-02,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-02,"Media, music & creative",0.0,0.0,0.0
@@ -8742,8 +8742,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-03,MCP & tool use,0.0,0.0,0.0
 2026-12-03,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-12-03,"Infra, cloud & self-hosting",4.0,4.0,0.07273
-2026-12-03,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-03,"Courses, books & guides",0.0,0.0,0.0
+2026-12-03,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-03,Other AI apps,0.0,0.0,0.0
 2026-12-03,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-03,"Media, music & creative",0.0,0.0,0.0
@@ -8768,8 +8768,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-04,MCP & tool use,0.0,0.0,0.0
 2026-12-04,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-12-04,"Infra, cloud & self-hosting",4.0,4.0,0.07273
-2026-12-04,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-04,"Courses, books & guides",0.0,0.0,0.0
+2026-12-04,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-04,Other AI apps,0.0,0.0,0.0
 2026-12-04,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-04,"Media, music & creative",0.0,0.0,0.0
@@ -8794,8 +8794,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-05,MCP & tool use,1.0,0.14286,0.0026
 2026-12-05,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-12-05,"Infra, cloud & self-hosting",0.0,3.42857,0.06234
-2026-12-05,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-05,"Courses, books & guides",6.0,0.85714,0.01558
+2026-12-05,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-05,Other AI apps,0.0,0.0,0.0
 2026-12-05,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-05,"Media, music & creative",0.0,0.0,0.0
@@ -8820,8 +8820,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-06,MCP & tool use,0.0,0.14286,0.0026
 2026-12-06,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-12-06,"Infra, cloud & self-hosting",0.0,2.85714,0.05195
-2026-12-06,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-06,"Courses, books & guides",0.0,0.85714,0.01558
+2026-12-06,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-06,Other AI apps,0.0,0.0,0.0
 2026-12-06,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-06,"Media, music & creative",0.0,0.0,0.0
@@ -8846,8 +8846,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-07,MCP & tool use,4.0,0.71429,0.01299
 2026-12-07,"CLI, editors & dev workflow",0.0,0.0,0.0
 2026-12-07,"Infra, cloud & self-hosting",0.0,2.28571,0.04156
-2026-12-07,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-07,"Courses, books & guides",0.0,0.85714,0.01558
+2026-12-07,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-07,Other AI apps,0.0,0.0,0.0
 2026-12-07,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-07,"Media, music & creative",0.0,0.0,0.0
@@ -8872,8 +8872,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-08,MCP & tool use,0.0,0.71429,0.01299
 2026-12-08,"CLI, editors & dev workflow",1.0,0.14286,0.0026
 2026-12-08,"Infra, cloud & self-hosting",0.0,1.71429,0.03117
-2026-12-08,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-08,"Courses, books & guides",0.0,0.85714,0.01558
+2026-12-08,"Systems, networking & hardware",0.0,0.0,0.0
 2026-12-08,Other AI apps,0.0,0.0,0.0
 2026-12-08,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-08,"Media, music & creative",0.0,0.0,0.0
@@ -8891,3 +8891,29 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-08,Backend & web platforms,0.0,0.0,0.0
 2026-12-08,Science & research,0.0,0.0,0.0
 2026-12-08,Games & emulation,0.0,0.0,0.0
+2026-12-09,Agent skills & prompts,8.0,11.14286,0.2026
+2026-12-09,Agents & orchestration,0.0,7.71429,0.14026
+2026-12-09,AI coding tools,7.0,4.14286,0.07532
+2026-12-09,LLMs & inference,0.0,11.57143,0.21039
+2026-12-09,MCP & tool use,10.0,2.14286,0.03896
+2026-12-09,"CLI, editors & dev workflow",0.0,0.14286,0.0026
+2026-12-09,"Infra, cloud & self-hosting",5.0,1.85714,0.03377
+2026-12-09,"Courses, books & guides",4.0,1.42857,0.02597
+2026-12-09,"Systems, networking & hardware",0.0,0.0,0.0
+2026-12-09,Other AI apps,0.0,0.0,0.0
+2026-12-09,Mobile & desktop apps,0.0,0.0,0.0
+2026-12-09,"Media, music & creative",0.0,0.0,0.0
+2026-12-09,RAG & knowledge,0.0,0.0,0.0
+2026-12-09,Frontend & UI,3.0,3.0,0.05455
+2026-12-09,Generative media,0.0,1.85714,0.03377
+2026-12-09,Offensive security,0.0,0.0,0.0
+2026-12-09,Unclassified,0.0,2.14286,0.03896
+2026-12-09,Finance & trading,0.0,4.57143,0.08312
+2026-12-09,ML research & training,0.0,0.0,0.0
+2026-12-09,Data & databases,2.0,0.28571,0.00519
+2026-12-09,Productivity & communication,0.0,0.0,0.0
+2026-12-09,Privacy & defensive security,0.0,0.0,0.0
+2026-12-09,Package & build tools,16.0,3.0,0.05455
+2026-12-09,Backend & web platforms,0.0,0.0,0.0
+2026-12-09,Science & research,0.0,0.0,0.0
+2026-12-09,Games & emulation,0.0,0.0,0.0
