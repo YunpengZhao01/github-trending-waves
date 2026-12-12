@@ -11,9 +11,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-01,Other AI apps,0.0,0.0,0.0
 2026-01-01,Mobile & desktop apps,3.0,3.0,0.05455
 2026-01-01,"Media, music & creative",10.0,10.0,0.18182
+2026-01-01,Frontend & UI,0.0,0.0,0.0
 2026-01-01,RAG & knowledge,0.0,0.0,0.0
 2026-01-01,Generative media,2.0,2.0,0.03636
-2026-01-01,Frontend & UI,0.0,0.0,0.0
 2026-01-01,Offensive security,0.0,0.0,0.0
 2026-01-01,Unclassified,0.0,0.0,0.0
 2026-01-01,Finance & trading,0.0,0.0,0.0
@@ -37,9 +37,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-02,Other AI apps,0.0,0.0,0.0
 2026-01-02,Mobile & desktop apps,12.0,7.5,0.13636
 2026-01-02,"Media, music & creative",6.0,8.0,0.14545
+2026-01-02,Frontend & UI,0.0,0.0,0.0
 2026-01-02,RAG & knowledge,1.0,0.5,0.00909
 2026-01-02,Generative media,0.0,1.0,0.01818
-2026-01-02,Frontend & UI,0.0,0.0,0.0
 2026-01-02,Offensive security,0.0,0.0,0.0
 2026-01-02,Unclassified,0.0,0.0,0.0
 2026-01-02,Finance & trading,0.0,0.0,0.0
@@ -63,9 +63,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-03,Other AI apps,0.0,0.0,0.0
 2026-01-03,Mobile & desktop apps,10.0,8.33333,0.15244
 2026-01-03,"Media, music & creative",0.0,5.33333,0.09756
+2026-01-03,Frontend & UI,0.0,0.0,0.0
 2026-01-03,RAG & knowledge,0.0,0.33333,0.0061
 2026-01-03,Generative media,3.0,1.66667,0.03049
-2026-01-03,Frontend & UI,0.0,0.0,0.0
 2026-01-03,Offensive security,0.0,0.0,0.0
 2026-01-03,Unclassified,0.0,0.0,0.0
 2026-01-03,Finance & trading,0.0,0.0,0.0
@@ -89,9 +89,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-04,Other AI apps,0.0,0.0,0.0
 2026-01-04,Mobile & desktop apps,6.0,7.75,0.14352
 2026-01-04,"Media, music & creative",3.0,4.75,0.08796
+2026-01-04,Frontend & UI,0.0,0.0,0.0
 2026-01-04,RAG & knowledge,8.0,2.25,0.04167
 2026-01-04,Generative media,0.0,1.25,0.02315
-2026-01-04,Frontend & UI,0.0,0.0,0.0
 2026-01-04,Offensive security,0.0,0.0,0.0
 2026-01-04,Unclassified,0.0,0.0,0.0
 2026-01-04,Finance & trading,5.0,1.25,0.02315
@@ -115,9 +115,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-05,Other AI apps,5.0,1.0,0.01845
 2026-01-05,Mobile & desktop apps,9.0,8.0,0.1476
 2026-01-05,"Media, music & creative",0.0,3.8,0.07011
+2026-01-05,Frontend & UI,0.0,0.0,0.0
 2026-01-05,RAG & knowledge,0.0,1.8,0.03321
 2026-01-05,Generative media,0.0,1.0,0.01845
-2026-01-05,Frontend & UI,0.0,0.0,0.0
 2026-01-05,Offensive security,0.0,0.0,0.0
 2026-01-05,Unclassified,1.0,0.2,0.00369
 2026-01-05,Finance & trading,0.0,1.0,0.01845
@@ -141,9 +141,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-06,Other AI apps,10.0,2.5,0.04601
 2026-01-06,Mobile & desktop apps,0.0,6.66667,0.1227
 2026-01-06,"Media, music & creative",0.0,3.16667,0.05828
+2026-01-06,Frontend & UI,0.0,0.0,0.0
 2026-01-06,RAG & knowledge,0.0,1.5,0.02761
 2026-01-06,Generative media,0.0,0.83333,0.01534
-2026-01-06,Frontend & UI,0.0,0.0,0.0
 2026-01-06,Offensive security,0.0,0.0,0.0
 2026-01-06,Unclassified,5.0,1.0,0.0184
 2026-01-06,Finance & trading,0.0,0.83333,0.01534
@@ -167,9 +167,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-07,Other AI apps,0.0,2.14286,0.03937
 2026-01-07,Mobile & desktop apps,8.0,6.85714,0.12598
 2026-01-07,"Media, music & creative",0.0,2.71429,0.04987
+2026-01-07,Frontend & UI,0.0,0.0,0.0
 2026-01-07,RAG & knowledge,2.0,1.57143,0.02887
 2026-01-07,Generative media,0.0,0.71429,0.01312
-2026-01-07,Frontend & UI,0.0,0.0,0.0
 2026-01-07,Offensive security,9.0,1.28571,0.02362
 2026-01-07,Unclassified,0.0,0.85714,0.01575
 2026-01-07,Finance & trading,0.0,0.71429,0.01312
@@ -193,9 +193,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-08,Other AI apps,0.0,2.14286,0.03937
 2026-01-08,Mobile & desktop apps,7.0,7.42857,0.13648
 2026-01-08,"Media, music & creative",0.0,1.28571,0.02362
+2026-01-08,Frontend & UI,0.0,0.0,0.0
 2026-01-08,RAG & knowledge,0.0,1.57143,0.02887
 2026-01-08,Generative media,2.0,0.71429,0.01312
-2026-01-08,Frontend & UI,0.0,0.0,0.0
 2026-01-08,Offensive security,8.0,2.42857,0.04462
 2026-01-08,Unclassified,0.0,0.85714,0.01575
 2026-01-08,Finance & trading,0.0,0.71429,0.01312
@@ -219,9 +219,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-09,Other AI apps,0.0,2.14286,0.03937
 2026-01-09,Mobile & desktop apps,0.0,5.71429,0.10499
 2026-01-09,"Media, music & creative",0.0,0.42857,0.00787
+2026-01-09,Frontend & UI,0.0,0.0,0.0
 2026-01-09,RAG & knowledge,0.0,1.42857,0.02625
 2026-01-09,Generative media,0.0,0.71429,0.01312
-2026-01-09,Frontend & UI,0.0,0.0,0.0
 2026-01-09,Offensive security,2.0,2.71429,0.04987
 2026-01-09,Unclassified,0.0,0.85714,0.01575
 2026-01-09,Finance & trading,0.0,0.71429,0.01312
@@ -245,9 +245,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-10,Other AI apps,0.0,2.14286,0.03927
 2026-01-10,Mobile & desktop apps,0.0,4.28571,0.07853
 2026-01-10,"Media, music & creative",0.0,0.42857,0.00785
+2026-01-10,Frontend & UI,11.0,1.57143,0.0288
 2026-01-10,RAG & knowledge,0.0,1.42857,0.02618
 2026-01-10,Generative media,0.0,0.28571,0.00524
-2026-01-10,Frontend & UI,11.0,1.57143,0.0288
 2026-01-10,Offensive security,0.0,2.71429,0.04974
 2026-01-10,Unclassified,0.0,0.85714,0.01571
 2026-01-10,Finance & trading,0.0,0.71429,0.01309
@@ -271,9 +271,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-11,Other AI apps,0.0,2.14286,0.03896
 2026-01-11,Mobile & desktop apps,0.0,3.42857,0.06234
 2026-01-11,"Media, music & creative",0.0,0.0,0.0
+2026-01-11,Frontend & UI,0.0,1.57143,0.02857
 2026-01-11,RAG & knowledge,0.0,0.28571,0.00519
 2026-01-11,Generative media,0.0,0.28571,0.00519
-2026-01-11,Frontend & UI,0.0,1.57143,0.02857
 2026-01-11,Offensive security,0.0,2.71429,0.04935
 2026-01-11,Unclassified,0.0,0.85714,0.01558
 2026-01-11,Finance & trading,0.0,0.0,0.0
@@ -297,9 +297,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-12,Other AI apps,3.0,1.85714,0.03377
 2026-01-12,Mobile & desktop apps,0.0,2.14286,0.03896
 2026-01-12,"Media, music & creative",0.0,0.0,0.0
+2026-01-12,Frontend & UI,6.0,2.42857,0.04416
 2026-01-12,RAG & knowledge,0.0,0.28571,0.00519
 2026-01-12,Generative media,0.0,0.28571,0.00519
-2026-01-12,Frontend & UI,6.0,2.42857,0.04416
 2026-01-12,Offensive security,0.0,2.71429,0.04935
 2026-01-12,Unclassified,0.0,0.71429,0.01299
 2026-01-12,Finance & trading,0.0,0.0,0.0
@@ -323,9 +323,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-13,Other AI apps,0.0,0.42857,0.00779
 2026-01-13,Mobile & desktop apps,0.0,2.14286,0.03896
 2026-01-13,"Media, music & creative",6.0,0.85714,0.01558
+2026-01-13,Frontend & UI,0.0,2.42857,0.04416
 2026-01-13,RAG & knowledge,0.0,0.28571,0.00519
 2026-01-13,Generative media,0.0,0.28571,0.00519
-2026-01-13,Frontend & UI,0.0,2.42857,0.04416
 2026-01-13,Offensive security,0.0,2.71429,0.04935
 2026-01-13,Unclassified,0.0,0.0,0.0
 2026-01-13,Finance & trading,0.0,0.0,0.0
@@ -349,9 +349,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-14,Other AI apps,0.0,0.42857,0.00781
 2026-01-14,Mobile & desktop apps,0.0,1.0,0.01823
 2026-01-14,"Media, music & creative",0.0,0.85714,0.01562
+2026-01-14,Frontend & UI,0.0,2.42857,0.04427
 2026-01-14,RAG & knowledge,0.0,0.0,0.0
 2026-01-14,Generative media,5.0,1.0,0.01823
-2026-01-14,Frontend & UI,0.0,2.42857,0.04427
 2026-01-14,Offensive security,0.0,1.42857,0.02604
 2026-01-14,Unclassified,0.0,0.0,0.0
 2026-01-14,Finance & trading,0.0,0.0,0.0
@@ -375,9 +375,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-15,Other AI apps,0.0,0.42857,0.00794
 2026-01-15,Mobile & desktop apps,5.0,0.71429,0.01323
 2026-01-15,"Media, music & creative",0.0,0.85714,0.01587
+2026-01-15,Frontend & UI,0.0,2.42857,0.04497
 2026-01-15,RAG & knowledge,0.0,0.0,0.0
 2026-01-15,Generative media,0.0,0.71429,0.01323
-2026-01-15,Frontend & UI,0.0,2.42857,0.04497
 2026-01-15,Offensive security,0.0,0.28571,0.00529
 2026-01-15,Unclassified,0.0,0.0,0.0
 2026-01-15,Finance & trading,0.0,0.0,0.0
@@ -401,9 +401,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-16,Other AI apps,0.0,0.42857,0.00794
 2026-01-16,Mobile & desktop apps,0.0,0.71429,0.01323
 2026-01-16,"Media, music & creative",3.0,1.28571,0.02381
+2026-01-16,Frontend & UI,2.0,2.71429,0.05026
 2026-01-16,RAG & knowledge,0.0,0.0,0.0
 2026-01-16,Generative media,0.0,0.71429,0.01323
-2026-01-16,Frontend & UI,2.0,2.71429,0.05026
 2026-01-16,Offensive security,0.0,0.0,0.0
 2026-01-16,Unclassified,0.0,0.0,0.0
 2026-01-16,Finance & trading,0.0,0.0,0.0
@@ -427,9 +427,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-17,Other AI apps,0.0,0.42857,0.00796
 2026-01-17,Mobile & desktop apps,0.0,0.71429,0.01326
 2026-01-17,"Media, music & creative",0.0,1.28571,0.02387
+2026-01-17,Frontend & UI,6.0,2.0,0.03714
 2026-01-17,RAG & knowledge,0.0,0.0,0.0
 2026-01-17,Generative media,7.0,1.71429,0.03183
-2026-01-17,Frontend & UI,6.0,2.0,0.03714
 2026-01-17,Offensive security,0.0,0.0,0.0
 2026-01-17,Unclassified,0.0,0.0,0.0
 2026-01-17,Finance & trading,0.0,0.0,0.0
@@ -453,9 +453,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-18,Other AI apps,0.0,0.42857,0.00829
 2026-01-18,Mobile & desktop apps,0.0,0.71429,0.01381
 2026-01-18,"Media, music & creative",0.0,1.28571,0.02486
+2026-01-18,Frontend & UI,8.0,3.14286,0.06077
 2026-01-18,RAG & knowledge,0.0,0.0,0.0
 2026-01-18,Generative media,0.0,1.71429,0.03315
-2026-01-18,Frontend & UI,8.0,3.14286,0.06077
 2026-01-18,Offensive security,0.0,0.0,0.0
 2026-01-18,Unclassified,0.0,0.0,0.0
 2026-01-18,Finance & trading,0.0,0.0,0.0
@@ -479,9 +479,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-19,Other AI apps,0.0,0.0,0.0
 2026-01-19,Mobile & desktop apps,0.0,0.71429,0.01385
 2026-01-19,"Media, music & creative",4.0,1.85714,0.03601
+2026-01-19,Frontend & UI,0.0,2.28571,0.04432
 2026-01-19,RAG & knowledge,5.0,0.71429,0.01385
 2026-01-19,Generative media,6.0,2.57143,0.04986
-2026-01-19,Frontend & UI,0.0,2.28571,0.04432
 2026-01-19,Offensive security,0.0,0.0,0.0
 2026-01-19,Unclassified,3.0,0.42857,0.00831
 2026-01-19,Finance & trading,8.0,1.14286,0.02216
@@ -505,9 +505,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-20,Other AI apps,0.0,0.0,0.0
 2026-01-20,Mobile & desktop apps,3.0,1.14286,0.02235
 2026-01-20,"Media, music & creative",0.0,1.0,0.01955
+2026-01-20,Frontend & UI,0.0,2.28571,0.04469
 2026-01-20,RAG & knowledge,4.0,1.28571,0.02514
 2026-01-20,Generative media,10.0,4.0,0.07821
-2026-01-20,Frontend & UI,0.0,2.28571,0.04469
 2026-01-20,Offensive security,0.0,0.0,0.0
 2026-01-20,Unclassified,0.0,0.42857,0.00838
 2026-01-20,Finance & trading,6.0,2.0,0.03911
@@ -531,9 +531,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-21,Other AI apps,0.0,0.0,0.0
 2026-01-21,Mobile & desktop apps,4.0,1.71429,0.03399
 2026-01-21,"Media, music & creative",7.0,2.0,0.03966
+2026-01-21,Frontend & UI,0.0,2.28571,0.04533
 2026-01-21,RAG & knowledge,0.0,1.28571,0.0255
 2026-01-21,Generative media,0.0,3.28571,0.06516
-2026-01-21,Frontend & UI,0.0,2.28571,0.04533
 2026-01-21,Offensive security,0.0,0.0,0.0
 2026-01-21,Unclassified,5.0,1.14286,0.02266
 2026-01-21,Finance & trading,0.0,2.0,0.03966
@@ -557,9 +557,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-22,Other AI apps,0.0,0.0,0.0
 2026-01-22,Mobile & desktop apps,0.0,1.0,0.01966
 2026-01-22,"Media, music & creative",0.0,2.0,0.03933
+2026-01-22,Frontend & UI,10.0,3.71429,0.07303
 2026-01-22,RAG & knowledge,5.0,2.0,0.03933
 2026-01-22,Generative media,0.0,3.28571,0.06461
-2026-01-22,Frontend & UI,10.0,3.71429,0.07303
 2026-01-22,Offensive security,0.0,0.0,0.0
 2026-01-22,Unclassified,3.0,1.57143,0.0309
 2026-01-22,Finance & trading,0.0,2.0,0.03933
@@ -583,9 +583,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-23,Other AI apps,0.0,0.0,0.0
 2026-01-23,Mobile & desktop apps,0.0,1.0,0.01966
 2026-01-23,"Media, music & creative",1.0,1.71429,0.03371
+2026-01-23,Frontend & UI,10.0,4.85714,0.09551
 2026-01-23,RAG & knowledge,0.0,2.0,0.03933
 2026-01-23,Generative media,0.0,3.28571,0.06461
-2026-01-23,Frontend & UI,10.0,4.85714,0.09551
 2026-01-23,Offensive security,0.0,0.0,0.0
 2026-01-23,Unclassified,0.0,1.57143,0.0309
 2026-01-23,Finance & trading,0.0,2.0,0.03933
@@ -609,9 +609,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-24,Other AI apps,9.0,1.28571,0.02521
 2026-01-24,Mobile & desktop apps,0.0,1.0,0.01961
 2026-01-24,"Media, music & creative",0.0,1.71429,0.03361
+2026-01-24,Frontend & UI,10.0,5.42857,0.10644
 2026-01-24,RAG & knowledge,0.0,2.0,0.03922
 2026-01-24,Generative media,0.0,2.28571,0.04482
-2026-01-24,Frontend & UI,10.0,5.42857,0.10644
 2026-01-24,Offensive security,0.0,0.0,0.0
 2026-01-24,Unclassified,0.0,1.57143,0.03081
 2026-01-24,Finance & trading,0.0,2.0,0.03922
@@ -635,9 +635,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-25,Other AI apps,3.0,1.71429,0.03226
 2026-01-25,Mobile & desktop apps,0.0,1.0,0.01882
 2026-01-25,"Media, music & creative",2.0,2.0,0.03763
+2026-01-25,Frontend & UI,10.0,5.71429,0.10753
 2026-01-25,RAG & knowledge,9.0,3.28571,0.06183
 2026-01-25,Generative media,5.0,3.0,0.05645
-2026-01-25,Frontend & UI,10.0,5.71429,0.10753
 2026-01-25,Offensive security,0.0,0.0,0.0
 2026-01-25,Unclassified,0.0,1.57143,0.02957
 2026-01-25,Finance & trading,0.0,2.0,0.03763
@@ -661,9 +661,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-26,Other AI apps,5.0,2.42857,0.0457
 2026-01-26,Mobile & desktop apps,0.0,1.0,0.01882
 2026-01-26,"Media, music & creative",7.0,2.42857,0.0457
+2026-01-26,Frontend & UI,8.0,6.85714,0.12903
 2026-01-26,RAG & knowledge,9.0,3.85714,0.07258
 2026-01-26,Generative media,10.0,3.57143,0.0672
-2026-01-26,Frontend & UI,8.0,6.85714,0.12903
 2026-01-26,Offensive security,0.0,0.0,0.0
 2026-01-26,Unclassified,2.0,1.42857,0.02688
 2026-01-26,Finance & trading,0.0,0.85714,0.01613
@@ -687,9 +687,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-27,Other AI apps,0.0,2.42857,0.0457
 2026-01-27,Mobile & desktop apps,0.0,0.57143,0.01075
 2026-01-27,"Media, music & creative",0.0,2.42857,0.0457
+2026-01-27,Frontend & UI,6.0,7.71429,0.14516
 2026-01-27,RAG & knowledge,9.0,4.57143,0.08602
 2026-01-27,Generative media,10.0,3.57143,0.0672
-2026-01-27,Frontend & UI,6.0,7.71429,0.14516
 2026-01-27,Offensive security,0.0,0.0,0.0
 2026-01-27,Unclassified,0.0,1.42857,0.02688
 2026-01-27,Finance & trading,0.0,0.0,0.0
@@ -713,9 +713,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-28,Other AI apps,0.0,2.42857,0.0462
 2026-01-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-01-28,"Media, music & creative",0.0,1.42857,0.02717
+2026-01-28,Frontend & UI,0.0,7.71429,0.14674
 2026-01-28,RAG & knowledge,0.0,4.57143,0.08696
 2026-01-28,Generative media,8.0,4.71429,0.08967
-2026-01-28,Frontend & UI,0.0,7.71429,0.14674
 2026-01-28,Offensive security,0.0,0.0,0.0
 2026-01-28,Unclassified,0.0,0.71429,0.01359
 2026-01-28,Finance & trading,0.0,0.0,0.0
@@ -739,9 +739,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-29,Other AI apps,0.0,2.42857,0.04582
 2026-01-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-01-29,"Media, music & creative",0.0,1.42857,0.02695
+2026-01-29,Frontend & UI,0.0,6.28571,0.1186
 2026-01-29,RAG & knowledge,0.0,3.85714,0.07278
 2026-01-29,Generative media,0.0,4.71429,0.08895
-2026-01-29,Frontend & UI,0.0,6.28571,0.1186
 2026-01-29,Offensive security,0.0,0.0,0.0
 2026-01-29,Unclassified,0.0,0.28571,0.00539
 2026-01-29,Finance & trading,0.0,0.0,0.0
@@ -765,9 +765,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-30,Other AI apps,0.0,2.42857,0.04582
 2026-01-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-01-30,"Media, music & creative",0.0,1.28571,0.02426
+2026-01-30,Frontend & UI,0.0,4.85714,0.09164
 2026-01-30,RAG & knowledge,0.0,3.85714,0.07278
 2026-01-30,Generative media,0.0,4.71429,0.08895
-2026-01-30,Frontend & UI,0.0,4.85714,0.09164
 2026-01-30,Offensive security,0.0,0.0,0.0
 2026-01-30,Unclassified,0.0,0.28571,0.00539
 2026-01-30,Finance & trading,0.0,0.0,0.0
@@ -791,9 +791,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-31,Other AI apps,0.0,1.14286,0.02156
 2026-01-31,Mobile & desktop apps,0.0,0.0,0.0
 2026-01-31,"Media, music & creative",0.0,1.28571,0.02426
+2026-01-31,Frontend & UI,0.0,3.42857,0.06469
 2026-01-31,RAG & knowledge,0.0,3.85714,0.07278
 2026-01-31,Generative media,0.0,4.71429,0.08895
-2026-01-31,Frontend & UI,0.0,3.42857,0.06469
 2026-01-31,Offensive security,0.0,0.0,0.0
 2026-01-31,Unclassified,0.0,0.28571,0.00539
 2026-01-31,Finance & trading,0.0,0.0,0.0
@@ -817,9 +817,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-01,Other AI apps,0.0,0.71429,0.01348
 2026-02-01,Mobile & desktop apps,9.0,1.28571,0.02426
 2026-02-01,"Media, music & creative",0.0,1.0,0.01887
+2026-02-01,Frontend & UI,0.0,2.0,0.03774
 2026-02-01,RAG & knowledge,7.0,3.57143,0.06739
 2026-02-01,Generative media,0.0,4.0,0.07547
-2026-02-01,Frontend & UI,0.0,2.0,0.03774
 2026-02-01,Offensive security,0.0,0.0,0.0
 2026-02-01,Unclassified,0.0,0.28571,0.00539
 2026-02-01,Finance & trading,0.0,0.0,0.0
@@ -843,9 +843,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-02,Other AI apps,0.0,0.0,0.0
 2026-02-02,Mobile & desktop apps,0.0,1.28571,0.02419
 2026-02-02,"Media, music & creative",0.0,0.0,0.0
+2026-02-02,Frontend & UI,0.0,0.85714,0.01613
 2026-02-02,RAG & knowledge,0.0,2.28571,0.04301
 2026-02-02,Generative media,0.0,2.57143,0.04839
-2026-02-02,Frontend & UI,0.0,0.85714,0.01613
 2026-02-02,Offensive security,0.0,0.0,0.0
 2026-02-02,Unclassified,0.0,0.0,0.0
 2026-02-02,Finance & trading,0.0,0.0,0.0
@@ -869,9 +869,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-03,Other AI apps,0.0,0.0,0.0
 2026-02-03,Mobile & desktop apps,8.0,2.42857,0.04533
 2026-02-03,"Media, music & creative",0.0,0.0,0.0
+2026-02-03,Frontend & UI,4.0,0.57143,0.01067
 2026-02-03,RAG & knowledge,2.0,1.28571,0.024
 2026-02-03,Generative media,0.0,1.14286,0.02133
-2026-02-03,Frontend & UI,4.0,0.57143,0.01067
 2026-02-03,Offensive security,0.0,0.0,0.0
 2026-02-03,Unclassified,0.0,0.0,0.0
 2026-02-03,Finance & trading,0.0,0.0,0.0
@@ -895,9 +895,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-04,Other AI apps,0.0,0.0,0.0
 2026-02-04,Mobile & desktop apps,0.0,2.42857,0.04416
 2026-02-04,"Media, music & creative",0.0,0.0,0.0
+2026-02-04,Frontend & UI,0.0,0.57143,0.01039
 2026-02-04,RAG & knowledge,0.0,1.28571,0.02338
 2026-02-04,Generative media,0.0,0.0,0.0
-2026-02-04,Frontend & UI,0.0,0.57143,0.01039
 2026-02-04,Offensive security,0.0,0.0,0.0
 2026-02-04,Unclassified,0.0,0.0,0.0
 2026-02-04,Finance & trading,0.0,0.0,0.0
@@ -921,9 +921,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-05,Other AI apps,0.0,0.0,0.0
 2026-02-05,Mobile & desktop apps,0.0,2.42857,0.04416
 2026-02-05,"Media, music & creative",0.0,0.0,0.0
+2026-02-05,Frontend & UI,0.0,0.57143,0.01039
 2026-02-05,RAG & knowledge,0.0,1.28571,0.02338
 2026-02-05,Generative media,0.0,0.0,0.0
-2026-02-05,Frontend & UI,0.0,0.57143,0.01039
 2026-02-05,Offensive security,0.0,0.0,0.0
 2026-02-05,Unclassified,5.0,0.71429,0.01299
 2026-02-05,Finance & trading,0.0,0.0,0.0
@@ -947,9 +947,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-06,Other AI apps,0.0,0.0,0.0
 2026-02-06,Mobile & desktop apps,0.0,2.42857,0.04416
 2026-02-06,"Media, music & creative",0.0,0.0,0.0
+2026-02-06,Frontend & UI,0.0,0.57143,0.01039
 2026-02-06,RAG & knowledge,0.0,1.28571,0.02338
 2026-02-06,Generative media,0.0,0.0,0.0
-2026-02-06,Frontend & UI,0.0,0.57143,0.01039
 2026-02-06,Offensive security,4.0,0.57143,0.01039
 2026-02-06,Unclassified,0.0,0.71429,0.01299
 2026-02-06,Finance & trading,0.0,0.0,0.0
@@ -973,9 +973,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-07,Other AI apps,0.0,0.0,0.0
 2026-02-07,Mobile & desktop apps,0.0,2.42857,0.0445
 2026-02-07,"Media, music & creative",4.0,0.57143,0.01047
+2026-02-07,Frontend & UI,0.0,0.57143,0.01047
 2026-02-07,RAG & knowledge,0.0,1.28571,0.02356
 2026-02-07,Generative media,0.0,0.0,0.0
-2026-02-07,Frontend & UI,0.0,0.57143,0.01047
 2026-02-07,Offensive security,6.0,1.42857,0.02618
 2026-02-07,Unclassified,7.0,1.71429,0.03141
 2026-02-07,Finance & trading,0.0,0.0,0.0
@@ -999,9 +999,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-08,Other AI apps,0.0,0.0,0.0
 2026-02-08,Mobile & desktop apps,2.0,1.42857,0.02618
 2026-02-08,"Media, music & creative",0.0,0.57143,0.01047
+2026-02-08,Frontend & UI,0.0,0.57143,0.01047
 2026-02-08,RAG & knowledge,0.0,0.28571,0.00524
 2026-02-08,Generative media,0.0,0.0,0.0
-2026-02-08,Frontend & UI,0.0,0.57143,0.01047
 2026-02-08,Offensive security,14.0,3.42857,0.06283
 2026-02-08,Unclassified,5.0,2.42857,0.0445
 2026-02-08,Finance & trading,0.0,0.0,0.0
@@ -1025,9 +1025,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-09,Other AI apps,0.0,0.0,0.0
 2026-02-09,Mobile & desktop apps,0.0,1.42857,0.02618
 2026-02-09,"Media, music & creative",0.0,0.57143,0.01047
+2026-02-09,Frontend & UI,0.0,0.57143,0.01047
 2026-02-09,RAG & knowledge,0.0,0.28571,0.00524
 2026-02-09,Generative media,0.0,0.0,0.0
-2026-02-09,Frontend & UI,0.0,0.57143,0.01047
 2026-02-09,Offensive security,10.0,4.85714,0.08901
 2026-02-09,Unclassified,5.0,3.14286,0.05759
 2026-02-09,Finance & trading,0.0,0.0,0.0
@@ -1051,9 +1051,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-10,Other AI apps,0.0,0.0,0.0
 2026-02-10,Mobile & desktop apps,2.0,0.57143,0.01047
 2026-02-10,"Media, music & creative",0.0,0.57143,0.01047
+2026-02-10,Frontend & UI,0.0,0.0,0.0
 2026-02-10,RAG & knowledge,0.0,0.0,0.0
 2026-02-10,Generative media,0.0,0.0,0.0
-2026-02-10,Frontend & UI,0.0,0.0,0.0
 2026-02-10,Offensive security,10.0,6.28571,0.11518
 2026-02-10,Unclassified,0.0,3.14286,0.05759
 2026-02-10,Finance & trading,0.0,0.0,0.0
@@ -1077,9 +1077,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-11,Other AI apps,0.0,0.0,0.0
 2026-02-11,Mobile & desktop apps,4.0,1.14286,0.02094
 2026-02-11,"Media, music & creative",0.0,0.57143,0.01047
+2026-02-11,Frontend & UI,0.0,0.0,0.0
 2026-02-11,RAG & knowledge,0.0,0.0,0.0
 2026-02-11,Generative media,0.0,0.0,0.0
-2026-02-11,Frontend & UI,0.0,0.0,0.0
 2026-02-11,Offensive security,8.0,7.42857,0.13613
 2026-02-11,Unclassified,0.0,3.14286,0.05759
 2026-02-11,Finance & trading,0.0,0.0,0.0
@@ -1103,9 +1103,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-12,Other AI apps,0.0,0.0,0.0
 2026-02-12,Mobile & desktop apps,8.0,2.28571,0.04255
 2026-02-12,"Media, music & creative",0.0,0.57143,0.01064
+2026-02-12,Frontend & UI,0.0,0.0,0.0
 2026-02-12,RAG & knowledge,0.0,0.0,0.0
 2026-02-12,Generative media,0.0,0.0,0.0
-2026-02-12,Frontend & UI,0.0,0.0,0.0
 2026-02-12,Offensive security,0.0,7.42857,0.1383
 2026-02-12,Unclassified,0.0,2.42857,0.04521
 2026-02-12,Finance & trading,0.0,0.0,0.0
@@ -1129,9 +1129,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-13,Other AI apps,0.0,0.0,0.0
 2026-02-13,Mobile & desktop apps,6.0,3.14286,0.05851
 2026-02-13,"Media, music & creative",0.0,0.57143,0.01064
+2026-02-13,Frontend & UI,10.0,1.42857,0.0266
 2026-02-13,RAG & knowledge,0.0,0.0,0.0
 2026-02-13,Generative media,1.0,0.14286,0.00266
-2026-02-13,Frontend & UI,10.0,1.42857,0.0266
 2026-02-13,Offensive security,0.0,6.85714,0.12766
 2026-02-13,Unclassified,0.0,2.42857,0.04521
 2026-02-13,Finance & trading,0.0,0.0,0.0
@@ -1155,9 +1155,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-14,Other AI apps,0.0,0.0,0.0
 2026-02-14,Mobile & desktop apps,1.0,3.28571,0.06069
 2026-02-14,"Media, music & creative",0.0,0.0,0.0
+2026-02-14,Frontend & UI,0.0,1.42857,0.02639
 2026-02-14,RAG & knowledge,0.0,0.0,0.0
 2026-02-14,Generative media,0.0,0.14286,0.00264
-2026-02-14,Frontend & UI,0.0,1.42857,0.02639
 2026-02-14,Offensive security,0.0,6.0,0.11082
 2026-02-14,Unclassified,5.0,2.14286,0.03958
 2026-02-14,Finance & trading,0.0,0.0,0.0
@@ -1181,9 +1181,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-15,Other AI apps,0.0,0.0,0.0
 2026-02-15,Mobile & desktop apps,0.0,3.0,0.05541
 2026-02-15,"Media, music & creative",0.0,0.0,0.0
+2026-02-15,Frontend & UI,10.0,2.85714,0.05277
 2026-02-15,RAG & knowledge,5.0,0.71429,0.01319
 2026-02-15,Generative media,0.0,0.14286,0.00264
-2026-02-15,Frontend & UI,10.0,2.85714,0.05277
 2026-02-15,Offensive security,0.0,4.0,0.07388
 2026-02-15,Unclassified,0.0,1.42857,0.02639
 2026-02-15,Finance & trading,0.0,0.0,0.0
@@ -1207,9 +1207,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-16,Other AI apps,0.0,0.0,0.0
 2026-02-16,Mobile & desktop apps,2.0,3.28571,0.06069
 2026-02-16,"Media, music & creative",0.0,0.0,0.0
+2026-02-16,Frontend & UI,0.0,2.85714,0.05277
 2026-02-16,RAG & knowledge,5.0,1.42857,0.02639
 2026-02-16,Generative media,0.0,0.14286,0.00264
-2026-02-16,Frontend & UI,0.0,2.85714,0.05277
 2026-02-16,Offensive security,0.0,2.57143,0.04749
 2026-02-16,Unclassified,0.0,0.71429,0.01319
 2026-02-16,Finance & trading,10.0,1.42857,0.02639
@@ -1233,9 +1233,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-17,Other AI apps,0.0,0.0,0.0
 2026-02-17,Mobile & desktop apps,0.0,3.0,0.05541
 2026-02-17,"Media, music & creative",0.0,0.0,0.0
+2026-02-17,Frontend & UI,0.0,2.85714,0.05277
 2026-02-17,RAG & knowledge,10.0,2.85714,0.05277
 2026-02-17,Generative media,0.0,0.14286,0.00264
-2026-02-17,Frontend & UI,0.0,2.85714,0.05277
 2026-02-17,Offensive security,0.0,1.14286,0.02111
 2026-02-17,Unclassified,0.0,0.71429,0.01319
 2026-02-17,Finance & trading,9.0,2.71429,0.05013
@@ -1259,9 +1259,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-18,Other AI apps,0.0,0.0,0.0
 2026-02-18,Mobile & desktop apps,0.0,2.42857,0.04485
 2026-02-18,"Media, music & creative",0.0,0.0,0.0
+2026-02-18,Frontend & UI,0.0,2.85714,0.05277
 2026-02-18,RAG & knowledge,6.0,3.71429,0.0686
 2026-02-18,Generative media,0.0,0.14286,0.00264
-2026-02-18,Frontend & UI,0.0,2.85714,0.05277
 2026-02-18,Offensive security,0.0,0.0,0.0
 2026-02-18,Unclassified,0.0,0.71429,0.01319
 2026-02-18,Finance & trading,0.0,2.71429,0.05013
@@ -1285,9 +1285,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-19,Other AI apps,0.0,0.0,0.0
 2026-02-19,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-02-19,"Media, music & creative",0.0,0.0,0.0
+2026-02-19,Frontend & UI,0.0,2.85714,0.05195
 2026-02-19,RAG & knowledge,16.0,6.0,0.10909
 2026-02-19,Generative media,0.0,0.14286,0.0026
-2026-02-19,Frontend & UI,0.0,2.85714,0.05195
 2026-02-19,Offensive security,8.0,1.14286,0.02078
 2026-02-19,Unclassified,1.0,0.85714,0.01558
 2026-02-19,Finance & trading,0.0,2.71429,0.04935
@@ -1311,9 +1311,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-20,Other AI apps,0.0,0.0,0.0
 2026-02-20,Mobile & desktop apps,0.0,0.42857,0.00785
 2026-02-20,"Media, music & creative",0.0,0.0,0.0
+2026-02-20,Frontend & UI,0.0,1.42857,0.02618
 2026-02-20,RAG & knowledge,0.0,6.0,0.10995
 2026-02-20,Generative media,0.0,0.0,0.0
-2026-02-20,Frontend & UI,0.0,1.42857,0.02618
 2026-02-20,Offensive security,0.0,1.14286,0.02094
 2026-02-20,Unclassified,4.0,1.42857,0.02618
 2026-02-20,Finance & trading,0.0,2.71429,0.04974
@@ -1337,9 +1337,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-21,Other AI apps,0.0,0.0,0.0
 2026-02-21,Mobile & desktop apps,9.0,1.57143,0.0288
 2026-02-21,"Media, music & creative",0.0,0.0,0.0
+2026-02-21,Frontend & UI,0.0,1.42857,0.02618
 2026-02-21,RAG & knowledge,0.0,6.0,0.10995
 2026-02-21,Generative media,0.0,0.0,0.0
-2026-02-21,Frontend & UI,0.0,1.42857,0.02618
 2026-02-21,Offensive security,6.0,2.0,0.03665
 2026-02-21,Unclassified,2.0,1.0,0.01832
 2026-02-21,Finance & trading,0.0,2.71429,0.04974
@@ -1363,9 +1363,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-22,Other AI apps,0.0,0.0,0.0
 2026-02-22,Mobile & desktop apps,0.0,1.57143,0.0288
 2026-02-22,"Media, music & creative",0.0,0.0,0.0
+2026-02-22,Frontend & UI,0.0,0.0,0.0
 2026-02-22,RAG & knowledge,0.0,5.28571,0.09686
 2026-02-22,Generative media,0.0,0.0,0.0
-2026-02-22,Frontend & UI,0.0,0.0,0.0
 2026-02-22,Offensive security,0.0,2.0,0.03665
 2026-02-22,Unclassified,6.0,1.85714,0.03403
 2026-02-22,Finance & trading,0.0,2.71429,0.04974
@@ -1389,9 +1389,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-23,Other AI apps,0.0,0.0,0.0
 2026-02-23,Mobile & desktop apps,0.0,1.28571,0.02362
 2026-02-23,"Media, music & creative",0.0,0.0,0.0
+2026-02-23,Frontend & UI,0.0,0.0,0.0
 2026-02-23,RAG & knowledge,0.0,4.57143,0.08399
 2026-02-23,Generative media,0.0,0.0,0.0
-2026-02-23,Frontend & UI,0.0,0.0,0.0
 2026-02-23,Offensive security,0.0,2.0,0.03675
 2026-02-23,Unclassified,8.0,3.0,0.05512
 2026-02-23,Finance & trading,0.0,1.28571,0.02362
@@ -1415,9 +1415,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-24,Other AI apps,0.0,0.0,0.0
 2026-02-24,Mobile & desktop apps,0.0,1.28571,0.02362
 2026-02-24,"Media, music & creative",0.0,0.0,0.0
+2026-02-24,Frontend & UI,0.0,0.0,0.0
 2026-02-24,RAG & knowledge,1.0,3.28571,0.06037
 2026-02-24,Generative media,5.0,0.71429,0.01312
-2026-02-24,Frontend & UI,0.0,0.0,0.0
 2026-02-24,Offensive security,0.0,2.0,0.03675
 2026-02-24,Unclassified,5.0,3.71429,0.06824
 2026-02-24,Finance & trading,0.0,0.0,0.0
@@ -1441,9 +1441,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-25,Other AI apps,0.0,0.0,0.0
 2026-02-25,Mobile & desktop apps,0.0,1.28571,0.02362
 2026-02-25,"Media, music & creative",2.0,0.28571,0.00525
+2026-02-25,Frontend & UI,0.0,0.0,0.0
 2026-02-25,RAG & knowledge,0.0,2.42857,0.04462
 2026-02-25,Generative media,0.0,0.71429,0.01312
-2026-02-25,Frontend & UI,0.0,0.0,0.0
 2026-02-25,Offensive security,1.0,2.14286,0.03937
 2026-02-25,Unclassified,0.0,3.71429,0.06824
 2026-02-25,Finance & trading,0.0,0.0,0.0
@@ -1467,9 +1467,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-26,Other AI apps,0.0,0.0,0.0
 2026-02-26,Mobile & desktop apps,0.0,1.28571,0.02362
 2026-02-26,"Media, music & creative",0.0,0.28571,0.00525
+2026-02-26,Frontend & UI,0.0,0.0,0.0
 2026-02-26,RAG & knowledge,3.0,0.57143,0.0105
 2026-02-26,Generative media,0.0,0.71429,0.01312
-2026-02-26,Frontend & UI,0.0,0.0,0.0
 2026-02-26,Offensive security,0.0,1.0,0.01837
 2026-02-26,Unclassified,0.0,3.57143,0.06562
 2026-02-26,Finance & trading,0.0,0.0,0.0
@@ -1493,9 +1493,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-27,Other AI apps,0.0,0.0,0.0
 2026-02-27,Mobile & desktop apps,0.0,1.28571,0.02344
 2026-02-27,"Media, music & creative",0.0,0.28571,0.00521
+2026-02-27,Frontend & UI,0.0,0.0,0.0
 2026-02-27,RAG & knowledge,0.0,0.57143,0.01042
 2026-02-27,Generative media,0.0,0.71429,0.01302
-2026-02-27,Frontend & UI,0.0,0.0,0.0
 2026-02-27,Offensive security,0.0,1.0,0.01823
 2026-02-27,Unclassified,0.0,3.0,0.05469
 2026-02-27,Finance & trading,0.0,0.0,0.0
@@ -1519,9 +1519,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-28,Other AI apps,0.0,0.0,0.0
 2026-02-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-02-28,"Media, music & creative",0.0,0.28571,0.00521
+2026-02-28,Frontend & UI,0.0,0.0,0.0
 2026-02-28,RAG & knowledge,0.0,0.57143,0.01042
 2026-02-28,Generative media,0.0,0.71429,0.01302
-2026-02-28,Frontend & UI,0.0,0.0,0.0
 2026-02-28,Offensive security,0.0,0.14286,0.0026
 2026-02-28,Unclassified,0.0,2.71429,0.04948
 2026-02-28,Finance & trading,0.0,0.0,0.0
@@ -1545,9 +1545,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-01,Other AI apps,0.0,0.0,0.0
 2026-03-01,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-01,"Media, music & creative",0.0,0.28571,0.00521
+2026-03-01,Frontend & UI,0.0,0.0,0.0
 2026-03-01,RAG & knowledge,0.0,0.57143,0.01042
 2026-03-01,Generative media,0.0,0.71429,0.01302
-2026-03-01,Frontend & UI,0.0,0.0,0.0
 2026-03-01,Offensive security,0.0,0.14286,0.0026
 2026-03-01,Unclassified,0.0,1.85714,0.03385
 2026-03-01,Finance & trading,0.0,0.0,0.0
@@ -1571,9 +1571,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-02,Other AI apps,0.0,0.0,0.0
 2026-03-02,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-02,"Media, music & creative",0.0,0.28571,0.00519
+2026-03-02,Frontend & UI,0.0,0.0,0.0
 2026-03-02,RAG & knowledge,7.0,1.57143,0.02857
 2026-03-02,Generative media,0.0,0.71429,0.01299
-2026-03-02,Frontend & UI,0.0,0.0,0.0
 2026-03-02,Offensive security,0.0,0.14286,0.0026
 2026-03-02,Unclassified,2.0,1.0,0.01818
 2026-03-02,Finance & trading,0.0,0.0,0.0
@@ -1597,9 +1597,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-03,Other AI apps,0.0,0.0,0.0
 2026-03-03,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-03,"Media, music & creative",0.0,0.28571,0.00521
+2026-03-03,Frontend & UI,0.0,0.0,0.0
 2026-03-03,RAG & knowledge,7.0,2.42857,0.04427
 2026-03-03,Generative media,0.0,0.0,0.0
-2026-03-03,Frontend & UI,0.0,0.0,0.0
 2026-03-03,Offensive security,0.0,0.14286,0.0026
 2026-03-03,Unclassified,0.0,0.28571,0.00521
 2026-03-03,Finance & trading,0.0,0.0,0.0
@@ -1623,9 +1623,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-04,Other AI apps,0.0,0.0,0.0
 2026-03-04,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-04,"Media, music & creative",0.0,0.0,0.0
+2026-03-04,Frontend & UI,0.0,0.0,0.0
 2026-03-04,RAG & knowledge,0.0,2.42857,0.04427
 2026-03-04,Generative media,0.0,0.0,0.0
-2026-03-04,Frontend & UI,0.0,0.0,0.0
 2026-03-04,Offensive security,2.0,0.28571,0.00521
 2026-03-04,Unclassified,0.0,0.28571,0.00521
 2026-03-04,Finance & trading,0.0,0.0,0.0
@@ -1649,9 +1649,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-05,Other AI apps,3.0,0.42857,0.00781
 2026-03-05,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-05,"Media, music & creative",0.0,0.0,0.0
+2026-03-05,Frontend & UI,0.0,0.0,0.0
 2026-03-05,RAG & knowledge,0.0,2.0,0.03646
 2026-03-05,Generative media,0.0,0.0,0.0
-2026-03-05,Frontend & UI,0.0,0.0,0.0
 2026-03-05,Offensive security,18.0,2.85714,0.05208
 2026-03-05,Unclassified,0.0,0.28571,0.00521
 2026-03-05,Finance & trading,0.0,0.0,0.0
@@ -1675,9 +1675,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-06,Other AI apps,0.0,0.42857,0.00781
 2026-03-06,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-06,"Media, music & creative",0.0,0.0,0.0
+2026-03-06,Frontend & UI,0.0,0.0,0.0
 2026-03-06,RAG & knowledge,0.0,2.0,0.03646
 2026-03-06,Generative media,0.0,0.0,0.0
-2026-03-06,Frontend & UI,0.0,0.0,0.0
 2026-03-06,Offensive security,15.0,5.0,0.09115
 2026-03-06,Unclassified,0.0,0.28571,0.00521
 2026-03-06,Finance & trading,0.0,0.0,0.0
@@ -1701,9 +1701,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-07,Other AI apps,2.0,0.71429,0.01302
 2026-03-07,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-07,"Media, music & creative",0.0,0.0,0.0
+2026-03-07,Frontend & UI,0.0,0.0,0.0
 2026-03-07,RAG & knowledge,0.0,2.0,0.03646
 2026-03-07,Generative media,0.0,0.0,0.0
-2026-03-07,Frontend & UI,0.0,0.0,0.0
 2026-03-07,Offensive security,0.0,5.0,0.09115
 2026-03-07,Unclassified,0.0,0.28571,0.00521
 2026-03-07,Finance & trading,0.0,0.0,0.0
@@ -1727,9 +1727,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-08,Other AI apps,4.0,1.28571,0.02344
 2026-03-08,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-08,"Media, music & creative",0.0,0.0,0.0
+2026-03-08,Frontend & UI,1.0,0.14286,0.0026
 2026-03-08,RAG & knowledge,2.0,2.28571,0.04167
 2026-03-08,Generative media,0.0,0.0,0.0
-2026-03-08,Frontend & UI,1.0,0.14286,0.0026
 2026-03-08,Offensive security,0.0,5.0,0.09115
 2026-03-08,Unclassified,0.0,0.28571,0.00521
 2026-03-08,Finance & trading,0.0,0.0,0.0
@@ -1753,9 +1753,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-09,Other AI apps,2.0,1.57143,0.02865
 2026-03-09,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-09,"Media, music & creative",0.0,0.0,0.0
+2026-03-09,Frontend & UI,8.0,1.28571,0.02344
 2026-03-09,RAG & knowledge,6.0,2.14286,0.03906
 2026-03-09,Generative media,0.0,0.0,0.0
-2026-03-09,Frontend & UI,8.0,1.28571,0.02344
 2026-03-09,Offensive security,0.0,5.0,0.09115
 2026-03-09,Unclassified,0.0,0.0,0.0
 2026-03-09,Finance & trading,0.0,0.0,0.0
@@ -1779,9 +1779,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-10,Other AI apps,0.0,1.57143,0.02857
 2026-03-10,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-10,"Media, music & creative",0.0,0.0,0.0
+2026-03-10,Frontend & UI,0.0,1.28571,0.02338
 2026-03-10,RAG & knowledge,0.0,1.14286,0.02078
 2026-03-10,Generative media,0.0,0.0,0.0
-2026-03-10,Frontend & UI,0.0,1.28571,0.02338
 2026-03-10,Offensive security,0.0,5.0,0.09091
 2026-03-10,Unclassified,0.0,0.0,0.0
 2026-03-10,Finance & trading,0.0,0.0,0.0
@@ -1805,9 +1805,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-11,Other AI apps,5.0,2.28571,0.04156
 2026-03-11,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-11,"Media, music & creative",0.0,0.0,0.0
+2026-03-11,Frontend & UI,0.0,1.28571,0.02338
 2026-03-11,RAG & knowledge,0.0,1.14286,0.02078
 2026-03-11,Generative media,0.0,0.0,0.0
-2026-03-11,Frontend & UI,0.0,1.28571,0.02338
 2026-03-11,Offensive security,0.0,4.71429,0.08571
 2026-03-11,Unclassified,0.0,0.0,0.0
 2026-03-11,Finance & trading,1.0,0.14286,0.0026
@@ -1831,9 +1831,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-12,Other AI apps,5.0,2.57143,0.04688
 2026-03-12,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-12,"Media, music & creative",0.0,0.0,0.0
+2026-03-12,Frontend & UI,0.0,1.28571,0.02344
 2026-03-12,RAG & knowledge,0.0,1.14286,0.02083
 2026-03-12,Generative media,6.0,0.85714,0.01562
-2026-03-12,Frontend & UI,0.0,1.28571,0.02344
 2026-03-12,Offensive security,0.0,2.14286,0.03906
 2026-03-12,Unclassified,0.0,0.0,0.0
 2026-03-12,Finance & trading,0.0,0.14286,0.0026
@@ -1857,9 +1857,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-13,Other AI apps,0.0,2.57143,0.04687
 2026-03-13,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-13,"Media, music & creative",0.0,0.0,0.0
+2026-03-13,Frontend & UI,0.0,1.28571,0.02344
 2026-03-13,RAG & knowledge,8.0,2.28571,0.04167
 2026-03-13,Generative media,9.0,2.14286,0.03906
-2026-03-13,Frontend & UI,0.0,1.28571,0.02344
 2026-03-13,Offensive security,0.0,0.0,0.0
 2026-03-13,Unclassified,0.0,0.0,0.0
 2026-03-13,Finance & trading,0.0,0.14286,0.0026
@@ -1883,9 +1883,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-14,Other AI apps,0.0,2.28571,0.04167
 2026-03-14,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-14,"Media, music & creative",0.0,0.0,0.0
+2026-03-14,Frontend & UI,0.0,1.28571,0.02344
 2026-03-14,RAG & knowledge,9.0,3.57143,0.0651
 2026-03-14,Generative media,1.0,2.28571,0.04167
-2026-03-14,Frontend & UI,0.0,1.28571,0.02344
 2026-03-14,Offensive security,0.0,0.0,0.0
 2026-03-14,Unclassified,0.0,0.0,0.0
 2026-03-14,Finance & trading,0.0,0.14286,0.0026
@@ -1909,9 +1909,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-15,Other AI apps,0.0,1.71429,0.03125
 2026-03-15,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-15,"Media, music & creative",0.0,0.0,0.0
+2026-03-15,Frontend & UI,0.0,1.14286,0.02083
 2026-03-15,RAG & knowledge,6.0,4.14286,0.07552
 2026-03-15,Generative media,3.0,2.71429,0.04948
-2026-03-15,Frontend & UI,0.0,1.14286,0.02083
 2026-03-15,Offensive security,0.0,0.0,0.0
 2026-03-15,Unclassified,0.0,0.0,0.0
 2026-03-15,Finance & trading,0.0,0.14286,0.0026
@@ -1935,9 +1935,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-16,Other AI apps,0.0,1.42857,0.02604
 2026-03-16,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-16,"Media, music & creative",0.0,0.0,0.0
+2026-03-16,Frontend & UI,0.0,0.0,0.0
 2026-03-16,RAG & knowledge,0.0,3.28571,0.0599
 2026-03-16,Generative media,0.0,2.71429,0.04948
-2026-03-16,Frontend & UI,0.0,0.0,0.0
 2026-03-16,Offensive security,0.0,0.0,0.0
 2026-03-16,Unclassified,0.0,0.0,0.0
 2026-03-16,Finance & trading,0.0,0.14286,0.0026
@@ -1961,9 +1961,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-17,Other AI apps,0.0,1.42857,0.02604
 2026-03-17,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-17,"Media, music & creative",0.0,0.0,0.0
+2026-03-17,Frontend & UI,0.0,0.0,0.0
 2026-03-17,RAG & knowledge,0.0,3.28571,0.0599
 2026-03-17,Generative media,0.0,2.71429,0.04948
-2026-03-17,Frontend & UI,0.0,0.0,0.0
 2026-03-17,Offensive security,0.0,0.0,0.0
 2026-03-17,Unclassified,0.0,0.0,0.0
 2026-03-17,Finance & trading,0.0,0.14286,0.0026
@@ -1987,9 +1987,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-18,Other AI apps,0.0,0.71429,0.01337
 2026-03-18,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-18,"Media, music & creative",0.0,0.0,0.0
+2026-03-18,Frontend & UI,0.0,0.0,0.0
 2026-03-18,RAG & knowledge,0.0,3.28571,0.0615
 2026-03-18,Generative media,0.0,2.71429,0.0508
-2026-03-18,Frontend & UI,0.0,0.0,0.0
 2026-03-18,Offensive security,0.0,0.0,0.0
 2026-03-18,Unclassified,0.0,0.0,0.0
 2026-03-18,Finance & trading,0.0,0.0,0.0
@@ -2013,9 +2013,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-19,Other AI apps,0.0,0.0,0.0
 2026-03-19,Mobile & desktop apps,6.0,0.85714,0.01644
 2026-03-19,"Media, music & creative",0.0,0.0,0.0
+2026-03-19,Frontend & UI,0.0,0.0,0.0
 2026-03-19,RAG & knowledge,0.0,3.28571,0.06301
 2026-03-19,Generative media,8.0,3.0,0.05753
-2026-03-19,Frontend & UI,0.0,0.0,0.0
 2026-03-19,Offensive security,0.0,0.0,0.0
 2026-03-19,Unclassified,0.0,0.0,0.0
 2026-03-19,Finance & trading,0.0,0.0,0.0
@@ -2039,9 +2039,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-20,Other AI apps,0.0,0.0,0.0
 2026-03-20,Mobile & desktop apps,4.0,1.42857,0.0274
 2026-03-20,"Media, music & creative",0.0,0.0,0.0
+2026-03-20,Frontend & UI,0.0,0.0,0.0
 2026-03-20,RAG & knowledge,10.0,3.57143,0.06849
 2026-03-20,Generative media,6.0,2.57143,0.04932
-2026-03-20,Frontend & UI,0.0,0.0,0.0
 2026-03-20,Offensive security,0.0,0.0,0.0
 2026-03-20,Unclassified,0.0,0.0,0.0
 2026-03-20,Finance & trading,0.0,0.0,0.0
@@ -2065,9 +2065,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-21,Other AI apps,0.0,0.0,0.0
 2026-03-21,Mobile & desktop apps,0.0,1.42857,0.02747
 2026-03-21,"Media, music & creative",0.0,0.0,0.0
+2026-03-21,Frontend & UI,0.0,0.0,0.0
 2026-03-21,RAG & knowledge,7.0,3.28571,0.06319
 2026-03-21,Generative media,0.0,2.42857,0.0467
-2026-03-21,Frontend & UI,0.0,0.0,0.0
 2026-03-21,Offensive security,0.0,0.0,0.0
 2026-03-21,Unclassified,0.0,0.0,0.0
 2026-03-21,Finance & trading,0.0,0.0,0.0
@@ -2091,9 +2091,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-22,Other AI apps,0.0,0.0,0.0
 2026-03-22,Mobile & desktop apps,0.0,1.42857,0.02755
 2026-03-22,"Media, music & creative",0.0,0.0,0.0
+2026-03-22,Frontend & UI,0.0,0.0,0.0
 2026-03-22,RAG & knowledge,6.0,3.28571,0.06336
 2026-03-22,Generative media,0.0,2.0,0.03857
-2026-03-22,Frontend & UI,0.0,0.0,0.0
 2026-03-22,Offensive security,8.0,1.14286,0.02204
 2026-03-22,Unclassified,0.0,0.0,0.0
 2026-03-22,Finance & trading,0.0,0.0,0.0
@@ -2117,9 +2117,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-23,Other AI apps,0.0,0.0,0.0
 2026-03-23,Mobile & desktop apps,0.0,1.42857,0.02755
 2026-03-23,"Media, music & creative",0.0,0.0,0.0
+2026-03-23,Frontend & UI,0.0,0.0,0.0
 2026-03-23,RAG & knowledge,1.0,3.42857,0.06612
 2026-03-23,Generative media,0.0,2.0,0.03857
-2026-03-23,Frontend & UI,0.0,0.0,0.0
 2026-03-23,Offensive security,0.0,1.14286,0.02204
 2026-03-23,Unclassified,0.0,0.0,0.0
 2026-03-23,Finance & trading,0.0,0.0,0.0
@@ -2143,9 +2143,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-24,Other AI apps,0.0,0.0,0.0
 2026-03-24,Mobile & desktop apps,0.0,1.42857,0.02755
 2026-03-24,"Media, music & creative",0.0,0.0,0.0
+2026-03-24,Frontend & UI,0.0,0.0,0.0
 2026-03-24,RAG & knowledge,0.0,3.42857,0.06612
 2026-03-24,Generative media,0.0,2.0,0.03857
-2026-03-24,Frontend & UI,0.0,0.0,0.0
 2026-03-24,Offensive security,0.0,1.14286,0.02204
 2026-03-24,Unclassified,0.0,0.0,0.0
 2026-03-24,Finance & trading,0.0,0.0,0.0
@@ -2169,9 +2169,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-25,Other AI apps,0.0,0.0,0.0
 2026-03-25,Mobile & desktop apps,0.0,1.42857,0.02681
 2026-03-25,"Media, music & creative",6.0,0.85714,0.01609
+2026-03-25,Frontend & UI,0.0,0.0,0.0
 2026-03-25,RAG & knowledge,0.0,3.42857,0.06434
 2026-03-25,Generative media,0.0,2.0,0.03753
-2026-03-25,Frontend & UI,0.0,0.0,0.0
 2026-03-25,Offensive security,0.0,1.14286,0.02145
 2026-03-25,Unclassified,0.0,0.0,0.0
 2026-03-25,Finance & trading,0.0,0.0,0.0
@@ -2195,9 +2195,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-26,Other AI apps,0.0,0.0,0.0
 2026-03-26,Mobile & desktop apps,0.0,0.57143,0.01044
 2026-03-26,"Media, music & creative",0.0,0.85714,0.01567
+2026-03-26,Frontend & UI,0.0,0.0,0.0
 2026-03-26,RAG & knowledge,0.0,3.42857,0.06266
 2026-03-26,Generative media,0.0,0.85714,0.01567
-2026-03-26,Frontend & UI,0.0,0.0,0.0
 2026-03-26,Offensive security,0.0,1.14286,0.02089
 2026-03-26,Unclassified,0.0,0.0,0.0
 2026-03-26,Finance & trading,0.0,0.0,0.0
@@ -2221,9 +2221,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-27,Other AI apps,3.0,0.42857,0.00785
 2026-03-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-27,"Media, music & creative",0.0,0.85714,0.01571
+2026-03-27,Frontend & UI,0.0,0.0,0.0
 2026-03-27,RAG & knowledge,2.0,2.28571,0.04188
 2026-03-27,Generative media,5.0,0.71429,0.01309
-2026-03-27,Frontend & UI,0.0,0.0,0.0
 2026-03-27,Offensive security,0.0,1.14286,0.02094
 2026-03-27,Unclassified,0.0,0.0,0.0
 2026-03-27,Finance & trading,0.0,0.0,0.0
@@ -2247,9 +2247,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-28,Other AI apps,13.0,2.28571,0.04178
 2026-03-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-28,"Media, music & creative",10.0,2.28571,0.04178
+2026-03-28,Frontend & UI,0.0,0.0,0.0
 2026-03-28,RAG & knowledge,5.0,2.0,0.03655
 2026-03-28,Generative media,0.0,0.71429,0.01305
-2026-03-28,Frontend & UI,0.0,0.0,0.0
 2026-03-28,Offensive security,0.0,1.14286,0.02089
 2026-03-28,Unclassified,0.0,0.0,0.0
 2026-03-28,Finance & trading,0.0,0.0,0.0
@@ -2273,9 +2273,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-29,Other AI apps,6.0,3.14286,0.05744
 2026-03-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-29,"Media, music & creative",10.0,3.71429,0.06789
+2026-03-29,Frontend & UI,0.0,0.0,0.0
 2026-03-29,RAG & knowledge,4.0,1.71429,0.03133
 2026-03-29,Generative media,0.0,0.71429,0.01305
-2026-03-29,Frontend & UI,0.0,0.0,0.0
 2026-03-29,Offensive security,0.0,0.0,0.0
 2026-03-29,Unclassified,0.0,0.0,0.0
 2026-03-29,Finance & trading,0.0,0.0,0.0
@@ -2299,9 +2299,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-30,Other AI apps,9.0,4.42857,0.08094
 2026-03-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-30,"Media, music & creative",4.0,4.28571,0.07833
+2026-03-30,Frontend & UI,0.0,0.0,0.0
 2026-03-30,RAG & knowledge,0.0,1.57143,0.02872
 2026-03-30,Generative media,0.0,0.71429,0.01305
-2026-03-30,Frontend & UI,0.0,0.0,0.0
 2026-03-30,Offensive security,0.0,0.0,0.0
 2026-03-30,Unclassified,0.0,0.0,0.0
 2026-03-30,Finance & trading,0.0,0.0,0.0
@@ -2325,9 +2325,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-31,Other AI apps,10.0,5.85714,0.10705
 2026-03-31,Mobile & desktop apps,0.0,0.0,0.0
 2026-03-31,"Media, music & creative",7.0,5.28571,0.09661
+2026-03-31,Frontend & UI,0.0,0.0,0.0
 2026-03-31,RAG & knowledge,0.0,1.57143,0.02872
 2026-03-31,Generative media,0.0,0.71429,0.01305
-2026-03-31,Frontend & UI,0.0,0.0,0.0
 2026-03-31,Offensive security,0.0,0.0,0.0
 2026-03-31,Unclassified,0.0,0.0,0.0
 2026-03-31,Finance & trading,0.0,0.0,0.0
@@ -2351,9 +2351,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-01,Other AI apps,9.0,7.14286,0.13055
 2026-04-01,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-01,"Media, music & creative",0.0,4.42857,0.08094
+2026-04-01,Frontend & UI,0.0,0.0,0.0
 2026-04-01,RAG & knowledge,3.0,2.0,0.03655
 2026-04-01,Generative media,0.0,0.71429,0.01305
-2026-04-01,Frontend & UI,0.0,0.0,0.0
 2026-04-01,Offensive security,0.0,0.0,0.0
 2026-04-01,Unclassified,0.0,0.0,0.0
 2026-04-01,Finance & trading,0.0,0.0,0.0
@@ -2377,9 +2377,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-02,Other AI apps,9.0,8.42857,0.1565
 2026-04-02,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-02,"Media, music & creative",0.0,4.42857,0.08223
+2026-04-02,Frontend & UI,0.0,0.0,0.0
 2026-04-02,RAG & knowledge,0.0,2.0,0.03714
 2026-04-02,Generative media,0.0,0.71429,0.01326
-2026-04-02,Frontend & UI,0.0,0.0,0.0
 2026-04-02,Offensive security,0.0,0.0,0.0
 2026-04-02,Unclassified,0.0,0.0,0.0
 2026-04-02,Finance & trading,0.0,0.0,0.0
@@ -2403,9 +2403,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-03,Other AI apps,0.0,8.0,0.15686
 2026-04-03,Mobile & desktop apps,10.0,1.42857,0.02801
 2026-04-03,"Media, music & creative",0.0,4.42857,0.08683
+2026-04-03,Frontend & UI,0.0,0.0,0.0
 2026-04-03,RAG & knowledge,0.0,1.71429,0.03361
 2026-04-03,Generative media,0.0,0.0,0.0
-2026-04-03,Frontend & UI,0.0,0.0,0.0
 2026-04-03,Offensive security,0.0,0.0,0.0
 2026-04-03,Unclassified,0.0,0.0,0.0
 2026-04-03,Finance & trading,0.0,0.0,0.0
@@ -2429,9 +2429,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-04,Other AI apps,0.0,6.14286,0.12251
 2026-04-04,Mobile & desktop apps,7.0,2.42857,0.04843
 2026-04-04,"Media, music & creative",0.0,3.0,0.05983
+2026-04-04,Frontend & UI,0.0,0.0,0.0
 2026-04-04,RAG & knowledge,0.0,1.0,0.01994
 2026-04-04,Generative media,0.0,0.0,0.0
-2026-04-04,Frontend & UI,0.0,0.0,0.0
 2026-04-04,Offensive security,0.0,0.0,0.0
 2026-04-04,Unclassified,0.0,0.0,0.0
 2026-04-04,Finance & trading,0.0,0.0,0.0
@@ -2455,9 +2455,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-05,Other AI apps,0.0,5.28571,0.10602
 2026-04-05,Mobile & desktop apps,7.0,3.42857,0.06877
 2026-04-05,"Media, music & creative",0.0,1.57143,0.03152
+2026-04-05,Frontend & UI,0.0,0.0,0.0
 2026-04-05,RAG & knowledge,0.0,0.42857,0.0086
 2026-04-05,Generative media,0.0,0.0,0.0
-2026-04-05,Frontend & UI,0.0,0.0,0.0
 2026-04-05,Offensive security,0.0,0.0,0.0
 2026-04-05,Unclassified,0.0,0.0,0.0
 2026-04-05,Finance & trading,0.0,0.0,0.0
@@ -2481,9 +2481,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-06,Other AI apps,10.0,5.42857,0.10888
 2026-04-06,Mobile & desktop apps,8.0,4.57143,0.09169
 2026-04-06,"Media, music & creative",0.0,1.0,0.02006
+2026-04-06,Frontend & UI,0.0,0.0,0.0
 2026-04-06,RAG & knowledge,0.0,0.42857,0.0086
 2026-04-06,Generative media,0.0,0.0,0.0
-2026-04-06,Frontend & UI,0.0,0.0,0.0
 2026-04-06,Offensive security,0.0,0.0,0.0
 2026-04-06,Unclassified,0.0,0.0,0.0
 2026-04-06,Finance & trading,0.0,0.0,0.0
@@ -2507,9 +2507,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-07,Other AI apps,9.0,5.28571,0.10602
 2026-04-07,Mobile & desktop apps,0.0,4.57143,0.09169
 2026-04-07,"Media, music & creative",0.0,0.0,0.0
+2026-04-07,Frontend & UI,0.0,0.0,0.0
 2026-04-07,RAG & knowledge,4.0,1.0,0.02006
 2026-04-07,Generative media,0.0,0.0,0.0
-2026-04-07,Frontend & UI,0.0,0.0,0.0
 2026-04-07,Offensive security,6.0,0.85714,0.01719
 2026-04-07,Unclassified,0.0,0.0,0.0
 2026-04-07,Finance & trading,0.0,0.0,0.0
@@ -2533,9 +2533,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-08,Other AI apps,10.0,5.42857,0.1092
 2026-04-08,Mobile & desktop apps,0.0,4.57143,0.09195
 2026-04-08,"Media, music & creative",4.0,0.57143,0.01149
+2026-04-08,Frontend & UI,0.0,0.0,0.0
 2026-04-08,RAG & knowledge,6.0,1.42857,0.02874
 2026-04-08,Generative media,0.0,0.0,0.0
-2026-04-08,Frontend & UI,0.0,0.0,0.0
 2026-04-08,Offensive security,0.0,0.85714,0.01724
 2026-04-08,Unclassified,8.0,1.14286,0.02299
 2026-04-08,Finance & trading,0.0,0.0,0.0
@@ -2559,9 +2559,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-09,Other AI apps,9.0,5.42857,0.10734
 2026-04-09,Mobile & desktop apps,0.0,4.57143,0.0904
 2026-04-09,"Media, music & creative",5.0,1.28571,0.02542
+2026-04-09,Frontend & UI,0.0,0.0,0.0
 2026-04-09,RAG & knowledge,0.0,1.42857,0.02825
 2026-04-09,Generative media,0.0,0.0,0.0
-2026-04-09,Frontend & UI,0.0,0.0,0.0
 2026-04-09,Offensive security,0.0,0.85714,0.01695
 2026-04-09,Unclassified,7.0,2.14286,0.04237
 2026-04-09,Finance & trading,0.0,0.0,0.0
@@ -2585,9 +2585,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-10,Other AI apps,0.0,5.42857,0.10133
 2026-04-10,Mobile & desktop apps,0.0,3.14286,0.05867
 2026-04-10,"Media, music & creative",0.0,1.28571,0.024
+2026-04-10,Frontend & UI,0.0,0.0,0.0
 2026-04-10,RAG & knowledge,6.0,2.28571,0.04267
 2026-04-10,Generative media,7.0,1.0,0.01867
-2026-04-10,Frontend & UI,0.0,0.0,0.0
 2026-04-10,Offensive security,0.0,0.85714,0.016
 2026-04-10,Unclassified,0.0,2.14286,0.04
 2026-04-10,Finance & trading,2.0,0.28571,0.00533
@@ -2611,9 +2611,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-11,Other AI apps,0.0,5.42857,0.09974
 2026-04-11,Mobile & desktop apps,0.0,2.14286,0.03937
 2026-04-11,"Media, music & creative",0.0,1.28571,0.02362
+2026-04-11,Frontend & UI,0.0,0.0,0.0
 2026-04-11,RAG & knowledge,12.0,4.0,0.07349
 2026-04-11,Generative media,0.0,1.0,0.01837
-2026-04-11,Frontend & UI,0.0,0.0,0.0
 2026-04-11,Offensive security,0.0,0.85714,0.01575
 2026-04-11,Unclassified,0.0,2.14286,0.03937
 2026-04-11,Finance & trading,4.0,0.85714,0.01575
@@ -2637,9 +2637,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-12,Other AI apps,0.0,5.42857,0.09896
 2026-04-12,Mobile & desktop apps,0.0,1.14286,0.02083
 2026-04-12,"Media, music & creative",0.0,1.28571,0.02344
+2026-04-12,Frontend & UI,0.0,0.0,0.0
 2026-04-12,RAG & knowledge,10.0,5.42857,0.09896
 2026-04-12,Generative media,3.0,1.42857,0.02604
-2026-04-12,Frontend & UI,0.0,0.0,0.0
 2026-04-12,Offensive security,0.0,0.85714,0.01562
 2026-04-12,Unclassified,0.0,2.14286,0.03906
 2026-04-12,Finance & trading,2.0,1.14286,0.02083
@@ -2663,9 +2663,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-13,Other AI apps,0.0,4.0,0.07292
 2026-04-13,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-13,"Media, music & creative",0.0,1.28571,0.02344
+2026-04-13,Frontend & UI,0.0,0.0,0.0
 2026-04-13,RAG & knowledge,7.0,6.42857,0.11719
 2026-04-13,Generative media,3.0,1.85714,0.03385
-2026-04-13,Frontend & UI,0.0,0.0,0.0
 2026-04-13,Offensive security,0.0,0.85714,0.01562
 2026-04-13,Unclassified,0.0,2.14286,0.03906
 2026-04-13,Finance & trading,9.0,2.42857,0.04427
@@ -2689,9 +2689,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-14,Other AI apps,2.0,3.0,0.05469
 2026-04-14,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-14,"Media, music & creative",0.0,1.28571,0.02344
+2026-04-14,Frontend & UI,0.0,0.0,0.0
 2026-04-14,RAG & knowledge,6.0,6.71429,0.1224
 2026-04-14,Generative media,0.0,1.85714,0.03385
-2026-04-14,Frontend & UI,0.0,0.0,0.0
 2026-04-14,Offensive security,0.0,0.0,0.0
 2026-04-14,Unclassified,0.0,2.14286,0.03906
 2026-04-14,Finance & trading,8.0,3.57143,0.0651
@@ -2715,9 +2715,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-15,Other AI apps,11.0,3.14286,0.05714
 2026-04-15,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-15,"Media, music & creative",0.0,0.71429,0.01299
+2026-04-15,Frontend & UI,0.0,0.0,0.0
 2026-04-15,RAG & knowledge,6.0,6.71429,0.12208
 2026-04-15,Generative media,0.0,1.85714,0.03377
-2026-04-15,Frontend & UI,0.0,0.0,0.0
 2026-04-15,Offensive security,0.0,0.0,0.0
 2026-04-15,Unclassified,0.0,1.0,0.01818
 2026-04-15,Finance & trading,2.0,3.85714,0.07013
@@ -2741,9 +2741,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-16,Other AI apps,9.0,3.14286,0.05714
 2026-04-16,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-16,"Media, music & creative",0.0,0.0,0.0
+2026-04-16,Frontend & UI,0.0,0.0,0.0
 2026-04-16,RAG & knowledge,0.0,6.71429,0.12208
 2026-04-16,Generative media,0.0,1.85714,0.03377
-2026-04-16,Frontend & UI,0.0,0.0,0.0
 2026-04-16,Offensive security,0.0,0.0,0.0
 2026-04-16,Unclassified,0.0,0.0,0.0
 2026-04-16,Finance & trading,0.0,3.85714,0.07013
@@ -2767,9 +2767,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-17,Other AI apps,12.0,4.85714,0.08831
 2026-04-17,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-17,"Media, music & creative",0.0,0.0,0.0
+2026-04-17,Frontend & UI,0.0,0.0,0.0
 2026-04-17,RAG & knowledge,0.0,5.85714,0.10649
 2026-04-17,Generative media,2.0,1.14286,0.02078
-2026-04-17,Frontend & UI,0.0,0.0,0.0
 2026-04-17,Offensive security,0.0,0.0,0.0
 2026-04-17,Unclassified,0.0,0.0,0.0
 2026-04-17,Finance & trading,0.0,3.57143,0.06494
@@ -2793,9 +2793,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-18,Other AI apps,4.0,5.42857,0.0987
 2026-04-18,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-18,"Media, music & creative",0.0,0.0,0.0
+2026-04-18,Frontend & UI,0.0,0.0,0.0
 2026-04-18,RAG & knowledge,0.0,4.14286,0.07532
 2026-04-18,Generative media,0.0,1.14286,0.02078
-2026-04-18,Frontend & UI,0.0,0.0,0.0
 2026-04-18,Offensive security,0.0,0.0,0.0
 2026-04-18,Unclassified,0.0,0.0,0.0
 2026-04-18,Finance & trading,0.0,3.0,0.05455
@@ -2819,9 +2819,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-19,Other AI apps,10.0,6.85714,0.12468
 2026-04-19,Mobile & desktop apps,3.0,0.42857,0.00779
 2026-04-19,"Media, music & creative",0.0,0.0,0.0
+2026-04-19,Frontend & UI,0.0,0.0,0.0
 2026-04-19,RAG & knowledge,0.0,2.71429,0.04935
 2026-04-19,Generative media,0.0,0.71429,0.01299
-2026-04-19,Frontend & UI,0.0,0.0,0.0
 2026-04-19,Offensive security,0.0,0.0,0.0
 2026-04-19,Unclassified,0.0,0.0,0.0
 2026-04-19,Finance & trading,0.0,2.71429,0.04935
@@ -2845,9 +2845,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-20,Other AI apps,9.0,8.14286,0.14805
 2026-04-20,Mobile & desktop apps,0.0,0.42857,0.00779
 2026-04-20,"Media, music & creative",0.0,0.0,0.0
+2026-04-20,Frontend & UI,0.0,0.0,0.0
 2026-04-20,RAG & knowledge,0.0,1.71429,0.03117
 2026-04-20,Generative media,0.0,0.28571,0.00519
-2026-04-20,Frontend & UI,0.0,0.0,0.0
 2026-04-20,Offensive security,0.0,0.0,0.0
 2026-04-20,Unclassified,0.0,0.0,0.0
 2026-04-20,Finance & trading,0.0,1.42857,0.02597
@@ -2871,9 +2871,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-21,Other AI apps,8.0,9.0,0.16364
 2026-04-21,Mobile & desktop apps,0.0,0.42857,0.00779
 2026-04-21,"Media, music & creative",0.0,0.0,0.0
+2026-04-21,Frontend & UI,5.0,0.71429,0.01299
 2026-04-21,RAG & knowledge,0.0,0.85714,0.01558
 2026-04-21,Generative media,0.0,0.28571,0.00519
-2026-04-21,Frontend & UI,5.0,0.71429,0.01299
 2026-04-21,Offensive security,0.0,0.0,0.0
 2026-04-21,Unclassified,0.0,0.0,0.0
 2026-04-21,Finance & trading,0.0,0.28571,0.00519
@@ -2897,9 +2897,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-22,Other AI apps,9.0,8.71429,0.15885
 2026-04-22,Mobile & desktop apps,0.0,0.42857,0.00781
 2026-04-22,"Media, music & creative",0.0,0.0,0.0
+2026-04-22,Frontend & UI,0.0,0.71429,0.01302
 2026-04-22,RAG & knowledge,4.0,0.57143,0.01042
 2026-04-22,Generative media,0.0,0.28571,0.00521
-2026-04-22,Frontend & UI,0.0,0.71429,0.01302
 2026-04-22,Offensive security,0.0,0.0,0.0
 2026-04-22,Unclassified,0.0,0.0,0.0
 2026-04-22,Finance & trading,0.0,0.0,0.0
@@ -2923,9 +2923,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-23,Other AI apps,0.0,7.42857,0.13542
 2026-04-23,Mobile & desktop apps,0.0,0.42857,0.00781
 2026-04-23,"Media, music & creative",1.0,0.14286,0.0026
+2026-04-23,Frontend & UI,8.0,1.85714,0.03385
 2026-04-23,RAG & knowledge,3.0,1.0,0.01823
 2026-04-23,Generative media,0.0,0.28571,0.00521
-2026-04-23,Frontend & UI,8.0,1.85714,0.03385
 2026-04-23,Offensive security,6.0,0.85714,0.01562
 2026-04-23,Unclassified,0.0,0.0,0.0
 2026-04-23,Finance & trading,0.0,0.0,0.0
@@ -2949,9 +2949,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-24,Other AI apps,0.0,5.71429,0.10417
 2026-04-24,Mobile & desktop apps,0.0,0.42857,0.00781
 2026-04-24,"Media, music & creative",0.0,0.14286,0.0026
+2026-04-24,Frontend & UI,0.0,1.85714,0.03385
 2026-04-24,RAG & knowledge,8.0,2.14286,0.03906
 2026-04-24,Generative media,5.0,0.71429,0.01302
-2026-04-24,Frontend & UI,0.0,1.85714,0.03385
 2026-04-24,Offensive security,7.0,1.85714,0.03385
 2026-04-24,Unclassified,0.0,0.0,0.0
 2026-04-24,Finance & trading,0.0,0.0,0.0
@@ -2975,9 +2975,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-25,Other AI apps,0.0,5.14286,0.09375
 2026-04-25,Mobile & desktop apps,0.0,0.42857,0.00781
 2026-04-25,"Media, music & creative",0.0,0.14286,0.0026
+2026-04-25,Frontend & UI,0.0,1.85714,0.03385
 2026-04-25,RAG & knowledge,0.0,2.14286,0.03906
 2026-04-25,Generative media,2.0,1.0,0.01823
-2026-04-25,Frontend & UI,0.0,1.85714,0.03385
 2026-04-25,Offensive security,15.0,4.0,0.07292
 2026-04-25,Unclassified,0.0,0.0,0.0
 2026-04-25,Finance & trading,0.0,0.0,0.0
@@ -3001,9 +3001,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-26,Other AI apps,0.0,3.71429,0.06771
 2026-04-26,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-26,"Media, music & creative",0.0,0.14286,0.0026
+2026-04-26,Frontend & UI,0.0,1.85714,0.03385
 2026-04-26,RAG & knowledge,0.0,2.14286,0.03906
 2026-04-26,Generative media,0.0,1.0,0.01823
-2026-04-26,Frontend & UI,0.0,1.85714,0.03385
 2026-04-26,Offensive security,8.0,5.14286,0.09375
 2026-04-26,Unclassified,0.0,0.0,0.0
 2026-04-26,Finance & trading,0.0,0.0,0.0
@@ -3027,9 +3027,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-27,Other AI apps,0.0,2.42857,0.04427
 2026-04-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-27,"Media, music & creative",0.0,0.14286,0.0026
+2026-04-27,Frontend & UI,5.0,2.57143,0.04687
 2026-04-27,RAG & knowledge,0.0,2.14286,0.03906
 2026-04-27,Generative media,0.0,1.0,0.01823
-2026-04-27,Frontend & UI,5.0,2.57143,0.04687
 2026-04-27,Offensive security,8.0,6.28571,0.11458
 2026-04-27,Unclassified,0.0,0.0,0.0
 2026-04-27,Finance & trading,0.0,0.0,0.0
@@ -3053,9 +3053,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-28,Other AI apps,3.0,1.71429,0.03125
 2026-04-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-28,"Media, music & creative",0.0,0.14286,0.0026
+2026-04-28,Frontend & UI,5.0,2.57143,0.04687
 2026-04-28,RAG & knowledge,0.0,2.14286,0.03906
 2026-04-28,Generative media,0.0,1.0,0.01823
-2026-04-28,Frontend & UI,5.0,2.57143,0.04687
 2026-04-28,Offensive security,2.0,6.57143,0.11979
 2026-04-28,Unclassified,0.0,0.0,0.0
 2026-04-28,Finance & trading,0.0,0.0,0.0
@@ -3079,9 +3079,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-29,Other AI apps,7.0,1.42857,0.02597
 2026-04-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-29,"Media, music & creative",0.0,0.14286,0.0026
+2026-04-29,Frontend & UI,0.0,2.57143,0.04675
 2026-04-29,RAG & knowledge,0.0,1.57143,0.02857
 2026-04-29,Generative media,4.0,1.57143,0.02857
-2026-04-29,Frontend & UI,0.0,2.57143,0.04675
 2026-04-29,Offensive security,5.0,7.28571,0.13247
 2026-04-29,Unclassified,0.0,0.0,0.0
 2026-04-29,Finance & trading,0.0,0.0,0.0
@@ -3105,9 +3105,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-30,Other AI apps,4.0,2.0,0.03636
 2026-04-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-04-30,"Media, music & creative",0.0,0.0,0.0
+2026-04-30,Frontend & UI,0.0,1.42857,0.02597
 2026-04-30,RAG & knowledge,0.0,1.14286,0.02078
 2026-04-30,Generative media,0.0,1.57143,0.02857
-2026-04-30,Frontend & UI,0.0,1.42857,0.02597
 2026-04-30,Offensive security,8.0,7.57143,0.13766
 2026-04-30,Unclassified,0.0,0.0,0.0
 2026-04-30,Finance & trading,0.0,0.0,0.0
@@ -3131,9 +3131,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-01,Other AI apps,0.0,2.0,0.03636
 2026-05-01,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-01,"Media, music & creative",0.0,0.0,0.0
+2026-05-01,Frontend & UI,0.0,1.42857,0.02597
 2026-05-01,RAG & knowledge,1.0,0.14286,0.0026
 2026-05-01,Generative media,0.0,0.85714,0.01558
-2026-05-01,Frontend & UI,0.0,1.42857,0.02597
 2026-05-01,Offensive security,5.0,7.28571,0.13247
 2026-05-01,Unclassified,0.0,0.0,0.0
 2026-05-01,Finance & trading,0.0,0.0,0.0
@@ -3157,9 +3157,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-02,Other AI apps,0.0,2.0,0.03646
 2026-05-02,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-02,"Media, music & creative",2.0,0.28571,0.00521
+2026-05-02,Frontend & UI,0.0,1.42857,0.02604
 2026-05-02,RAG & knowledge,0.0,0.14286,0.0026
 2026-05-02,Generative media,0.0,0.57143,0.01042
-2026-05-02,Frontend & UI,0.0,1.42857,0.02604
 2026-05-02,Offensive security,9.0,6.42857,0.11719
 2026-05-02,Unclassified,0.0,0.0,0.0
 2026-05-02,Finance & trading,0.0,0.0,0.0
@@ -3183,9 +3183,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-03,Other AI apps,0.0,2.0,0.03675
 2026-05-03,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-03,"Media, music & creative",6.0,1.14286,0.021
+2026-05-03,Frontend & UI,0.0,1.42857,0.02625
 2026-05-03,RAG & knowledge,4.0,0.71429,0.01312
 2026-05-03,Generative media,0.0,0.57143,0.0105
-2026-05-03,Frontend & UI,0.0,1.42857,0.02625
 2026-05-03,Offensive security,7.0,6.28571,0.11549
 2026-05-03,Unclassified,0.0,0.0,0.0
 2026-05-03,Finance & trading,0.0,0.0,0.0
@@ -3209,9 +3209,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-04,Other AI apps,0.0,2.0,0.03684
 2026-05-04,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-04,"Media, music & creative",6.0,2.0,0.03684
+2026-05-04,Frontend & UI,0.0,0.71429,0.01316
 2026-05-04,RAG & knowledge,0.0,0.71429,0.01316
 2026-05-04,Generative media,0.0,0.57143,0.01053
-2026-05-04,Frontend & UI,0.0,0.71429,0.01316
 2026-05-04,Offensive security,8.0,6.28571,0.11579
 2026-05-04,Unclassified,0.0,0.0,0.0
 2026-05-04,Finance & trading,0.0,0.0,0.0
@@ -3235,9 +3235,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-05,Other AI apps,0.0,1.57143,0.02895
 2026-05-05,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-05,"Media, music & creative",0.0,2.0,0.03684
+2026-05-05,Frontend & UI,0.0,0.0,0.0
 2026-05-05,RAG & knowledge,0.0,0.71429,0.01316
 2026-05-05,Generative media,0.0,0.57143,0.01053
-2026-05-05,Frontend & UI,0.0,0.0,0.0
 2026-05-05,Offensive security,6.0,6.85714,0.12632
 2026-05-05,Unclassified,5.0,0.71429,0.01316
 2026-05-05,Finance & trading,0.0,0.0,0.0
@@ -3261,9 +3261,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-06,Other AI apps,0.0,0.57143,0.01053
 2026-05-06,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-06,"Media, music & creative",0.0,2.0,0.03684
+2026-05-06,Frontend & UI,7.0,1.0,0.01842
 2026-05-06,RAG & knowledge,0.0,0.71429,0.01316
 2026-05-06,Generative media,0.0,0.0,0.0
-2026-05-06,Frontend & UI,7.0,1.0,0.01842
 2026-05-06,Offensive security,0.0,6.14286,0.11316
 2026-05-06,Unclassified,0.0,0.71429,0.01316
 2026-05-06,Finance & trading,0.0,0.0,0.0
@@ -3287,9 +3287,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-07,Other AI apps,0.0,0.0,0.0
 2026-05-07,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-07,"Media, music & creative",0.0,2.0,0.03684
+2026-05-07,Frontend & UI,7.0,2.0,0.03684
 2026-05-07,RAG & knowledge,0.0,0.71429,0.01316
 2026-05-07,Generative media,0.0,0.0,0.0
-2026-05-07,Frontend & UI,7.0,2.0,0.03684
 2026-05-07,Offensive security,0.0,5.0,0.09211
 2026-05-07,Unclassified,0.0,0.71429,0.01316
 2026-05-07,Finance & trading,2.0,0.28571,0.00526
@@ -3313,9 +3313,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-08,Other AI apps,0.0,0.0,0.0
 2026-05-08,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-08,"Media, music & creative",0.0,2.0,0.03684
+2026-05-08,Frontend & UI,2.0,2.28571,0.04211
 2026-05-08,RAG & knowledge,4.0,1.14286,0.02105
 2026-05-08,Generative media,8.0,1.14286,0.02105
-2026-05-08,Frontend & UI,2.0,2.28571,0.04211
 2026-05-08,Offensive security,0.0,4.28571,0.07895
 2026-05-08,Unclassified,0.0,0.71429,0.01316
 2026-05-08,Finance & trading,10.0,1.71429,0.03158
@@ -3339,9 +3339,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-09,Other AI apps,0.0,0.0,0.0
 2026-05-09,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-09,"Media, music & creative",0.0,1.71429,0.0315
+2026-05-09,Frontend & UI,0.0,2.28571,0.04199
 2026-05-09,RAG & knowledge,0.0,1.14286,0.021
 2026-05-09,Generative media,7.0,2.14286,0.03937
-2026-05-09,Frontend & UI,0.0,2.28571,0.04199
 2026-05-09,Offensive security,0.0,3.0,0.05512
 2026-05-09,Unclassified,0.0,0.71429,0.01312
 2026-05-09,Finance & trading,10.0,3.14286,0.05774
@@ -3365,9 +3365,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-10,Other AI apps,0.0,0.0,0.0
 2026-05-10,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-10,"Media, music & creative",0.0,0.85714,0.01562
+2026-05-10,Frontend & UI,0.0,2.28571,0.04167
 2026-05-10,RAG & knowledge,0.0,0.57143,0.01042
 2026-05-10,Generative media,0.0,2.14286,0.03906
-2026-05-10,Frontend & UI,0.0,2.28571,0.04167
 2026-05-10,Offensive security,0.0,2.0,0.03646
 2026-05-10,Unclassified,0.0,0.71429,0.01302
 2026-05-10,Finance & trading,10.0,4.57143,0.08333
@@ -3391,9 +3391,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-11,Other AI apps,0.0,0.0,0.0
 2026-05-11,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-11,"Media, music & creative",0.0,0.0,0.0
+2026-05-11,Frontend & UI,0.0,2.28571,0.04156
 2026-05-11,RAG & knowledge,0.0,0.57143,0.01039
 2026-05-11,Generative media,0.0,2.14286,0.03896
-2026-05-11,Frontend & UI,0.0,2.28571,0.04156
 2026-05-11,Offensive security,0.0,0.85714,0.01558
 2026-05-11,Unclassified,0.0,0.71429,0.01299
 2026-05-11,Finance & trading,9.0,5.85714,0.10649
@@ -3417,9 +3417,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-12,Other AI apps,8.0,1.14286,0.02078
 2026-05-12,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-12,"Media, music & creative",0.0,0.0,0.0
+2026-05-12,Frontend & UI,0.0,2.28571,0.04156
 2026-05-12,RAG & knowledge,0.0,0.57143,0.01039
 2026-05-12,Generative media,1.0,2.28571,0.04156
-2026-05-12,Frontend & UI,0.0,2.28571,0.04156
 2026-05-12,Offensive security,0.0,0.0,0.0
 2026-05-12,Unclassified,0.0,0.0,0.0
 2026-05-12,Finance & trading,0.0,5.85714,0.10649
@@ -3443,9 +3443,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-13,Other AI apps,1.0,1.28571,0.02338
 2026-05-13,Mobile & desktop apps,5.0,0.71429,0.01299
 2026-05-13,"Media, music & creative",0.0,0.0,0.0
+2026-05-13,Frontend & UI,0.0,1.28571,0.02338
 2026-05-13,RAG & knowledge,0.0,0.57143,0.01039
 2026-05-13,Generative media,0.0,2.28571,0.04156
-2026-05-13,Frontend & UI,0.0,1.28571,0.02338
 2026-05-13,Offensive security,0.0,0.0,0.0
 2026-05-13,Unclassified,0.0,0.0,0.0
 2026-05-13,Finance & trading,0.0,5.85714,0.10649
@@ -3469,9 +3469,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-14,Other AI apps,7.0,2.28571,0.04156
 2026-05-14,Mobile & desktop apps,0.0,0.71429,0.01299
 2026-05-14,"Media, music & creative",0.0,0.0,0.0
+2026-05-14,Frontend & UI,0.0,0.28571,0.00519
 2026-05-14,RAG & knowledge,0.0,0.57143,0.01039
 2026-05-14,Generative media,2.0,2.57143,0.04675
-2026-05-14,Frontend & UI,0.0,0.28571,0.00519
 2026-05-14,Offensive security,0.0,0.0,0.0
 2026-05-14,Unclassified,0.0,0.0,0.0
 2026-05-14,Finance & trading,0.0,5.57143,0.1013
@@ -3495,9 +3495,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-15,Other AI apps,0.0,2.28571,0.04156
 2026-05-15,Mobile & desktop apps,1.0,0.85714,0.01558
 2026-05-15,"Media, music & creative",0.0,0.0,0.0
+2026-05-15,Frontend & UI,0.0,0.0,0.0
 2026-05-15,RAG & knowledge,0.0,0.0,0.0
 2026-05-15,Generative media,2.0,1.71429,0.03117
-2026-05-15,Frontend & UI,0.0,0.0,0.0
 2026-05-15,Offensive security,0.0,0.0,0.0
 2026-05-15,Unclassified,0.0,0.0,0.0
 2026-05-15,Finance & trading,5.0,4.85714,0.08831
@@ -3521,9 +3521,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-16,Other AI apps,0.0,2.28571,0.04156
 2026-05-16,Mobile & desktop apps,0.0,0.85714,0.01558
 2026-05-16,"Media, music & creative",0.0,0.0,0.0
+2026-05-16,Frontend & UI,0.0,0.0,0.0
 2026-05-16,RAG & knowledge,0.0,0.0,0.0
 2026-05-16,Generative media,7.0,1.71429,0.03117
-2026-05-16,Frontend & UI,0.0,0.0,0.0
 2026-05-16,Offensive security,0.0,0.0,0.0
 2026-05-16,Unclassified,0.0,0.0,0.0
 2026-05-16,Finance & trading,0.0,3.42857,0.06234
@@ -3547,9 +3547,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-17,Other AI apps,0.0,2.28571,0.04188
 2026-05-17,Mobile & desktop apps,0.0,0.85714,0.01571
 2026-05-17,"Media, music & creative",0.0,0.0,0.0
+2026-05-17,Frontend & UI,0.0,0.0,0.0
 2026-05-17,RAG & knowledge,0.0,0.0,0.0
 2026-05-17,Generative media,13.0,3.57143,0.06545
-2026-05-17,Frontend & UI,0.0,0.0,0.0
 2026-05-17,Offensive security,0.0,0.0,0.0
 2026-05-17,Unclassified,0.0,0.0,0.0
 2026-05-17,Finance & trading,0.0,2.0,0.03665
@@ -3573,9 +3573,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-18,Other AI apps,0.0,2.28571,0.04188
 2026-05-18,Mobile & desktop apps,0.0,0.85714,0.01571
 2026-05-18,"Media, music & creative",0.0,0.0,0.0
+2026-05-18,Frontend & UI,0.0,0.0,0.0
 2026-05-18,RAG & knowledge,0.0,0.0,0.0
 2026-05-18,Generative media,6.0,4.42857,0.08115
-2026-05-18,Frontend & UI,0.0,0.0,0.0
 2026-05-18,Offensive security,0.0,0.0,0.0
 2026-05-18,Unclassified,0.0,0.0,0.0
 2026-05-18,Finance & trading,0.0,0.71429,0.01309
@@ -3599,9 +3599,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-19,Other AI apps,0.0,1.14286,0.02094
 2026-05-19,Mobile & desktop apps,0.0,0.85714,0.01571
 2026-05-19,"Media, music & creative",0.0,0.0,0.0
+2026-05-19,Frontend & UI,0.0,0.0,0.0
 2026-05-19,RAG & knowledge,0.0,0.0,0.0
 2026-05-19,Generative media,6.0,5.14286,0.09424
-2026-05-19,Frontend & UI,0.0,0.0,0.0
 2026-05-19,Offensive security,0.0,0.0,0.0
 2026-05-19,Unclassified,0.0,0.0,0.0
 2026-05-19,Finance & trading,0.0,0.71429,0.01309
@@ -3625,9 +3625,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-20,Other AI apps,0.0,1.0,0.01832
 2026-05-20,Mobile & desktop apps,0.0,0.14286,0.00262
 2026-05-20,"Media, music & creative",0.0,0.0,0.0
+2026-05-20,Frontend & UI,0.0,0.0,0.0
 2026-05-20,RAG & knowledge,0.0,0.0,0.0
 2026-05-20,Generative media,0.0,5.14286,0.09424
-2026-05-20,Frontend & UI,0.0,0.0,0.0
 2026-05-20,Offensive security,0.0,0.0,0.0
 2026-05-20,Unclassified,0.0,0.0,0.0
 2026-05-20,Finance & trading,0.0,0.71429,0.01309
@@ -3651,9 +3651,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-21,Other AI apps,0.0,0.0,0.0
 2026-05-21,Mobile & desktop apps,0.0,0.14286,0.00262
 2026-05-21,"Media, music & creative",0.0,0.0,0.0
+2026-05-21,Frontend & UI,0.0,0.0,0.0
 2026-05-21,RAG & knowledge,0.0,0.0,0.0
 2026-05-21,Generative media,0.0,4.85714,0.08901
-2026-05-21,Frontend & UI,0.0,0.0,0.0
 2026-05-21,Offensive security,0.0,0.0,0.0
 2026-05-21,Unclassified,0.0,0.0,0.0
 2026-05-21,Finance & trading,0.0,0.71429,0.01309
@@ -3677,9 +3677,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-22,Other AI apps,0.0,0.0,0.0
 2026-05-22,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-22,"Media, music & creative",0.0,0.0,0.0
+2026-05-22,Frontend & UI,0.0,0.0,0.0
 2026-05-22,RAG & knowledge,0.0,0.0,0.0
 2026-05-22,Generative media,0.0,4.57143,0.08377
-2026-05-22,Frontend & UI,0.0,0.0,0.0
 2026-05-22,Offensive security,0.0,0.0,0.0
 2026-05-22,Unclassified,0.0,0.0,0.0
 2026-05-22,Finance & trading,0.0,0.0,0.0
@@ -3703,9 +3703,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-23,Other AI apps,0.0,0.0,0.0
 2026-05-23,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-23,"Media, music & creative",0.0,0.0,0.0
+2026-05-23,Frontend & UI,0.0,0.0,0.0
 2026-05-23,RAG & knowledge,0.0,0.0,0.0
 2026-05-23,Generative media,0.0,3.57143,0.06545
-2026-05-23,Frontend & UI,0.0,0.0,0.0
 2026-05-23,Offensive security,0.0,0.0,0.0
 2026-05-23,Unclassified,5.0,0.71429,0.01309
 2026-05-23,Finance & trading,0.0,0.0,0.0
@@ -3729,9 +3729,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-24,Other AI apps,1.0,0.14286,0.0026
 2026-05-24,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-24,"Media, music & creative",0.0,0.0,0.0
+2026-05-24,Frontend & UI,0.0,0.0,0.0
 2026-05-24,RAG & knowledge,0.0,0.0,0.0
 2026-05-24,Generative media,0.0,1.71429,0.03117
-2026-05-24,Frontend & UI,0.0,0.0,0.0
 2026-05-24,Offensive security,0.0,0.0,0.0
 2026-05-24,Unclassified,0.0,0.71429,0.01299
 2026-05-24,Finance & trading,0.0,0.0,0.0
@@ -3755,9 +3755,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-25,Other AI apps,0.0,0.14286,0.0026
 2026-05-25,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-25,"Media, music & creative",0.0,0.0,0.0
+2026-05-25,Frontend & UI,0.0,0.0,0.0
 2026-05-25,RAG & knowledge,0.0,0.0,0.0
 2026-05-25,Generative media,0.0,0.85714,0.01558
-2026-05-25,Frontend & UI,0.0,0.0,0.0
 2026-05-25,Offensive security,0.0,0.0,0.0
 2026-05-25,Unclassified,0.0,0.71429,0.01299
 2026-05-25,Finance & trading,1.0,0.14286,0.0026
@@ -3781,9 +3781,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-26,Other AI apps,0.0,0.14286,0.0026
 2026-05-26,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-26,"Media, music & creative",0.0,0.0,0.0
+2026-05-26,Frontend & UI,0.0,0.0,0.0
 2026-05-26,RAG & knowledge,0.0,0.0,0.0
 2026-05-26,Generative media,0.0,0.0,0.0
-2026-05-26,Frontend & UI,0.0,0.0,0.0
 2026-05-26,Offensive security,0.0,0.0,0.0
 2026-05-26,Unclassified,0.0,0.71429,0.01299
 2026-05-26,Finance & trading,0.0,0.14286,0.0026
@@ -3807,9 +3807,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-27,Other AI apps,0.0,0.14286,0.0026
 2026-05-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-27,"Media, music & creative",0.0,0.0,0.0
+2026-05-27,Frontend & UI,0.0,0.0,0.0
 2026-05-27,RAG & knowledge,0.0,0.0,0.0
 2026-05-27,Generative media,0.0,0.0,0.0
-2026-05-27,Frontend & UI,0.0,0.0,0.0
 2026-05-27,Offensive security,0.0,0.0,0.0
 2026-05-27,Unclassified,0.0,0.71429,0.01299
 2026-05-27,Finance & trading,0.0,0.14286,0.0026
@@ -3833,9 +3833,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-28,Other AI apps,1.0,0.28571,0.00519
 2026-05-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-28,"Media, music & creative",10.0,1.42857,0.02597
+2026-05-28,Frontend & UI,0.0,0.0,0.0
 2026-05-28,RAG & knowledge,0.0,0.0,0.0
 2026-05-28,Generative media,0.0,0.0,0.0
-2026-05-28,Frontend & UI,0.0,0.0,0.0
 2026-05-28,Offensive security,0.0,0.0,0.0
 2026-05-28,Unclassified,0.0,0.71429,0.01299
 2026-05-28,Finance & trading,3.0,0.57143,0.01039
@@ -3859,9 +3859,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-29,Other AI apps,10.0,1.71429,0.03117
 2026-05-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-29,"Media, music & creative",10.0,2.85714,0.05195
+2026-05-29,Frontend & UI,0.0,0.0,0.0
 2026-05-29,RAG & knowledge,3.0,0.42857,0.00779
 2026-05-29,Generative media,0.0,0.0,0.0
-2026-05-29,Frontend & UI,0.0,0.0,0.0
 2026-05-29,Offensive security,0.0,0.0,0.0
 2026-05-29,Unclassified,0.0,0.71429,0.01299
 2026-05-29,Finance & trading,0.0,0.57143,0.01039
@@ -3885,9 +3885,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-30,Other AI apps,8.0,2.85714,0.05195
 2026-05-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-30,"Media, music & creative",10.0,4.28571,0.07792
+2026-05-30,Frontend & UI,0.0,0.0,0.0
 2026-05-30,RAG & knowledge,9.0,1.71429,0.03117
 2026-05-30,Generative media,0.0,0.0,0.0
-2026-05-30,Frontend & UI,0.0,0.0,0.0
 2026-05-30,Offensive security,0.0,0.0,0.0
 2026-05-30,Unclassified,0.0,0.0,0.0
 2026-05-30,Finance & trading,0.0,0.57143,0.01039
@@ -3911,9 +3911,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-31,Other AI apps,0.0,2.71429,0.04935
 2026-05-31,Mobile & desktop apps,0.0,0.0,0.0
 2026-05-31,"Media, music & creative",9.0,5.57143,0.1013
+2026-05-31,Frontend & UI,0.0,0.0,0.0
 2026-05-31,RAG & knowledge,10.0,3.14286,0.05714
 2026-05-31,Generative media,3.0,0.42857,0.00779
-2026-05-31,Frontend & UI,0.0,0.0,0.0
 2026-05-31,Offensive security,0.0,0.0,0.0
 2026-05-31,Unclassified,0.0,0.0,0.0
 2026-05-31,Finance & trading,0.0,0.57143,0.01039
@@ -3937,9 +3937,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-01,Other AI apps,0.0,2.71429,0.04935
 2026-06-01,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-01,"Media, music & creative",10.0,7.0,0.12727
+2026-06-01,Frontend & UI,0.0,0.0,0.0
 2026-06-01,RAG & knowledge,9.0,4.42857,0.08052
 2026-06-01,Generative media,4.0,1.0,0.01818
-2026-06-01,Frontend & UI,0.0,0.0,0.0
 2026-06-01,Offensive security,0.0,0.0,0.0
 2026-06-01,Unclassified,0.0,0.0,0.0
 2026-06-01,Finance & trading,0.0,0.42857,0.00779
@@ -3963,9 +3963,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-02,Other AI apps,0.0,2.71429,0.04935
 2026-06-02,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-02,"Media, music & creative",7.0,8.0,0.14545
+2026-06-02,Frontend & UI,0.0,0.0,0.0
 2026-06-02,RAG & knowledge,10.0,5.85714,0.10649
 2026-06-02,Generative media,0.0,1.0,0.01818
-2026-06-02,Frontend & UI,0.0,0.0,0.0
 2026-06-02,Offensive security,0.0,0.0,0.0
 2026-06-02,Unclassified,0.0,0.0,0.0
 2026-06-02,Finance & trading,0.0,0.42857,0.00779
@@ -3989,9 +3989,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-03,Other AI apps,0.0,2.71429,0.04935
 2026-06-03,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-03,"Media, music & creative",0.0,8.0,0.14545
+2026-06-03,Frontend & UI,0.0,0.0,0.0
 2026-06-03,RAG & knowledge,9.0,7.14286,0.12987
 2026-06-03,Generative media,4.0,1.57143,0.02857
-2026-06-03,Frontend & UI,0.0,0.0,0.0
 2026-06-03,Offensive security,5.0,0.71429,0.01299
 2026-06-03,Unclassified,0.0,0.0,0.0
 2026-06-03,Finance & trading,0.0,0.42857,0.00779
@@ -4015,9 +4015,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-04,Other AI apps,0.0,2.57143,0.04675
 2026-06-04,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-04,"Media, music & creative",0.0,6.57143,0.11948
+2026-06-04,Frontend & UI,0.0,0.0,0.0
 2026-06-04,RAG & knowledge,9.0,8.42857,0.15325
 2026-06-04,Generative media,0.0,1.57143,0.02857
-2026-06-04,Frontend & UI,0.0,0.0,0.0
 2026-06-04,Offensive security,8.0,1.85714,0.03377
 2026-06-04,Unclassified,2.0,0.28571,0.00519
 2026-06-04,Finance & trading,0.0,0.0,0.0
@@ -4041,9 +4041,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-05,Other AI apps,0.0,1.14286,0.02078
 2026-06-05,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-05,"Media, music & creative",0.0,5.14286,0.09351
+2026-06-05,Frontend & UI,0.0,0.0,0.0
 2026-06-05,RAG & knowledge,7.0,9.0,0.16364
 2026-06-05,Generative media,0.0,1.57143,0.02857
-2026-06-05,Frontend & UI,0.0,0.0,0.0
 2026-06-05,Offensive security,1.0,2.0,0.03636
 2026-06-05,Unclassified,0.0,0.28571,0.00519
 2026-06-05,Finance & trading,0.0,0.0,0.0
@@ -4067,9 +4067,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-06,Other AI apps,0.0,0.0,0.0
 2026-06-06,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-06,"Media, music & creative",0.0,3.71429,0.06753
+2026-06-06,Frontend & UI,0.0,0.0,0.0
 2026-06-06,RAG & knowledge,1.0,7.85714,0.14286
 2026-06-06,Generative media,0.0,1.57143,0.02857
-2026-06-06,Frontend & UI,0.0,0.0,0.0
 2026-06-06,Offensive security,0.0,2.0,0.03636
 2026-06-06,Unclassified,0.0,0.28571,0.00519
 2026-06-06,Finance & trading,0.0,0.0,0.0
@@ -4093,9 +4093,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-07,Other AI apps,8.0,1.14286,0.02078
 2026-06-07,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-07,"Media, music & creative",0.0,2.42857,0.04416
+2026-06-07,Frontend & UI,4.0,0.57143,0.01039
 2026-06-07,RAG & knowledge,0.0,6.42857,0.11688
 2026-06-07,Generative media,0.0,1.14286,0.02078
-2026-06-07,Frontend & UI,4.0,0.57143,0.01039
 2026-06-07,Offensive security,2.0,2.28571,0.04156
 2026-06-07,Unclassified,1.0,0.42857,0.00779
 2026-06-07,Finance & trading,0.0,0.0,0.0
@@ -4119,9 +4119,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-08,Other AI apps,5.0,1.85714,0.03377
 2026-06-08,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-08,"Media, music & creative",0.0,1.0,0.01818
+2026-06-08,Frontend & UI,0.0,0.57143,0.01039
 2026-06-08,RAG & knowledge,0.0,5.14286,0.09351
 2026-06-08,Generative media,0.0,0.57143,0.01039
-2026-06-08,Frontend & UI,0.0,0.57143,0.01039
 2026-06-08,Offensive security,0.0,2.28571,0.04156
 2026-06-08,Unclassified,0.0,0.42857,0.00779
 2026-06-08,Finance & trading,1.0,0.14286,0.0026
@@ -4145,9 +4145,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-09,Other AI apps,0.0,1.85714,0.03377
 2026-06-09,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-09,"Media, music & creative",0.0,0.0,0.0
+2026-06-09,Frontend & UI,0.0,0.57143,0.01039
 2026-06-09,RAG & knowledge,7.0,4.71429,0.08571
 2026-06-09,Generative media,0.0,0.57143,0.01039
-2026-06-09,Frontend & UI,0.0,0.57143,0.01039
 2026-06-09,Offensive security,0.0,2.28571,0.04156
 2026-06-09,Unclassified,0.0,0.42857,0.00779
 2026-06-09,Finance & trading,9.0,1.42857,0.02597
@@ -4171,9 +4171,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-10,Other AI apps,1.0,2.0,0.03636
 2026-06-10,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-10,"Media, music & creative",0.0,0.0,0.0
+2026-06-10,Frontend & UI,0.0,0.57143,0.01039
 2026-06-10,RAG & knowledge,6.0,4.28571,0.07792
 2026-06-10,Generative media,0.0,0.0,0.0
-2026-06-10,Frontend & UI,0.0,0.57143,0.01039
 2026-06-10,Offensive security,0.0,1.57143,0.02857
 2026-06-10,Unclassified,0.0,0.42857,0.00779
 2026-06-10,Finance & trading,9.0,2.71429,0.04935
@@ -4197,9 +4197,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-11,Other AI apps,0.0,2.0,0.03636
 2026-06-11,Mobile & desktop apps,0.0,0.0,0.0
 2026-06-11,"Media, music & creative",2.0,0.28571,0.00519
+2026-06-11,Frontend & UI,0.0,0.57143,0.01039
 2026-06-11,RAG & knowledge,8.0,4.14286,0.07532
 2026-06-11,Generative media,0.0,0.0,0.0
-2026-06-11,Frontend & UI,0.0,0.57143,0.01039
 2026-06-11,Offensive security,6.0,1.28571,0.02338
 2026-06-11,Unclassified,0.0,0.14286,0.0026
 2026-06-11,Finance & trading,0.0,2.71429,0.04935
@@ -4223,9 +4223,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-12,Other AI apps,0.0,2.0,0.03636
 2026-06-12,Mobile & desktop apps,10.0,1.42857,0.02597
 2026-06-12,"Media, music & creative",0.0,0.28571,0.00519
+2026-06-12,Frontend & UI,0.0,0.57143,0.01039
 2026-06-12,RAG & knowledge,3.0,3.57143,0.06494
 2026-06-12,Generative media,0.0,0.0,0.0
-2026-06-12,Frontend & UI,0.0,0.57143,0.01039
 2026-06-12,Offensive security,5.0,1.85714,0.03377
 2026-06-12,Unclassified,1.0,0.28571,0.00519
 2026-06-12,Finance & trading,0.0,2.71429,0.04935
@@ -4249,9 +4249,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-13,Other AI apps,0.0,2.0,0.03636
 2026-06-13,Mobile & desktop apps,7.0,2.42857,0.04416
 2026-06-13,"Media, music & creative",0.0,0.28571,0.00519
+2026-06-13,Frontend & UI,0.0,0.57143,0.01039
 2026-06-13,RAG & knowledge,4.0,4.0,0.07273
 2026-06-13,Generative media,0.0,0.0,0.0
-2026-06-13,Frontend & UI,0.0,0.57143,0.01039
 2026-06-13,Offensive security,0.0,1.85714,0.03377
 2026-06-13,Unclassified,0.0,0.28571,0.00519
 2026-06-13,Finance & trading,0.0,2.71429,0.04935
@@ -4275,9 +4275,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-14,Other AI apps,1.0,1.0,0.01818
 2026-06-14,Mobile & desktop apps,8.0,3.57143,0.06494
 2026-06-14,"Media, music & creative",0.0,0.28571,0.00519
+2026-06-14,Frontend & UI,0.0,0.0,0.0
 2026-06-14,RAG & knowledge,0.0,4.0,0.07273
 2026-06-14,Generative media,0.0,0.0,0.0
-2026-06-14,Frontend & UI,0.0,0.0,0.0
 2026-06-14,Offensive security,0.0,1.57143,0.02857
 2026-06-14,Unclassified,0.0,0.14286,0.0026
 2026-06-14,Finance & trading,0.0,2.71429,0.04935
@@ -4301,9 +4301,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-15,Other AI apps,0.0,0.28571,0.00519
 2026-06-15,Mobile & desktop apps,0.0,3.57143,0.06494
 2026-06-15,"Media, music & creative",0.0,0.28571,0.00519
+2026-06-15,Frontend & UI,0.0,0.0,0.0
 2026-06-15,RAG & knowledge,0.0,4.0,0.07273
 2026-06-15,Generative media,0.0,0.0,0.0
-2026-06-15,Frontend & UI,0.0,0.0,0.0
 2026-06-15,Offensive security,0.0,1.57143,0.02857
 2026-06-15,Unclassified,0.0,0.14286,0.0026
 2026-06-15,Finance & trading,0.0,2.57143,0.04675
@@ -4327,9 +4327,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-16,Other AI apps,0.0,0.28571,0.00519
 2026-06-16,Mobile & desktop apps,5.0,4.28571,0.07792
 2026-06-16,"Media, music & creative",0.0,0.28571,0.00519
+2026-06-16,Frontend & UI,0.0,0.0,0.0
 2026-06-16,RAG & knowledge,0.0,3.0,0.05455
 2026-06-16,Generative media,0.0,0.0,0.0
-2026-06-16,Frontend & UI,0.0,0.0,0.0
 2026-06-16,Offensive security,0.0,1.57143,0.02857
 2026-06-16,Unclassified,0.0,0.14286,0.0026
 2026-06-16,Finance & trading,0.0,1.28571,0.02338
@@ -4353,9 +4353,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-17,Other AI apps,0.0,0.14286,0.0026
 2026-06-17,Mobile & desktop apps,0.0,4.28571,0.07792
 2026-06-17,"Media, music & creative",0.0,0.28571,0.00519
+2026-06-17,Frontend & UI,0.0,0.0,0.0
 2026-06-17,RAG & knowledge,0.0,2.14286,0.03896
 2026-06-17,Generative media,1.0,0.14286,0.0026
-2026-06-17,Frontend & UI,0.0,0.0,0.0
 2026-06-17,Offensive security,0.0,1.57143,0.02857
 2026-06-17,Unclassified,0.0,0.14286,0.0026
 2026-06-17,Finance & trading,0.0,0.0,0.0
@@ -4379,9 +4379,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-18,Other AI apps,0.0,0.14286,0.0026
 2026-06-18,Mobile & desktop apps,1.0,4.42857,0.08052
 2026-06-18,"Media, music & creative",4.0,0.57143,0.01039
+2026-06-18,Frontend & UI,2.0,0.28571,0.00519
 2026-06-18,RAG & knowledge,0.0,1.0,0.01818
 2026-06-18,Generative media,0.0,0.14286,0.0026
-2026-06-18,Frontend & UI,2.0,0.28571,0.00519
 2026-06-18,Offensive security,0.0,0.71429,0.01299
 2026-06-18,Unclassified,0.0,0.14286,0.0026
 2026-06-18,Finance & trading,0.0,0.0,0.0
@@ -4405,9 +4405,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-19,Other AI apps,0.0,0.14286,0.0026
 2026-06-19,Mobile & desktop apps,0.0,3.0,0.05455
 2026-06-19,"Media, music & creative",0.0,0.57143,0.01039
+2026-06-19,Frontend & UI,0.0,0.28571,0.00519
 2026-06-19,RAG & knowledge,3.0,1.0,0.01818
 2026-06-19,Generative media,0.0,0.14286,0.0026
-2026-06-19,Frontend & UI,0.0,0.28571,0.00519
 2026-06-19,Offensive security,0.0,0.0,0.0
 2026-06-19,Unclassified,0.0,0.0,0.0
 2026-06-19,Finance & trading,0.0,0.0,0.0
@@ -4431,9 +4431,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-20,Other AI apps,0.0,0.14286,0.0026
 2026-06-20,Mobile & desktop apps,0.0,2.0,0.03636
 2026-06-20,"Media, music & creative",0.0,0.57143,0.01039
+2026-06-20,Frontend & UI,7.0,1.28571,0.02338
 2026-06-20,RAG & knowledge,0.0,0.42857,0.00779
 2026-06-20,Generative media,0.0,0.14286,0.0026
-2026-06-20,Frontend & UI,7.0,1.28571,0.02338
 2026-06-20,Offensive security,0.0,0.0,0.0
 2026-06-20,Unclassified,0.0,0.0,0.0
 2026-06-20,Finance & trading,0.0,0.0,0.0
@@ -4457,9 +4457,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-21,Other AI apps,4.0,0.57143,0.01039
 2026-06-21,Mobile & desktop apps,2.0,1.14286,0.02078
 2026-06-21,"Media, music & creative",0.0,0.57143,0.01039
+2026-06-21,Frontend & UI,9.0,2.57143,0.04675
 2026-06-21,RAG & knowledge,0.0,0.42857,0.00779
 2026-06-21,Generative media,0.0,0.14286,0.0026
-2026-06-21,Frontend & UI,9.0,2.57143,0.04675
 2026-06-21,Offensive security,0.0,0.0,0.0
 2026-06-21,Unclassified,0.0,0.0,0.0
 2026-06-21,Finance & trading,0.0,0.0,0.0
@@ -4483,9 +4483,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-22,Other AI apps,0.0,0.57143,0.01039
 2026-06-22,Mobile & desktop apps,0.0,1.14286,0.02078
 2026-06-22,"Media, music & creative",0.0,0.57143,0.01039
+2026-06-22,Frontend & UI,10.0,4.0,0.07273
 2026-06-22,RAG & knowledge,0.0,0.42857,0.00779
 2026-06-22,Generative media,0.0,0.14286,0.0026
-2026-06-22,Frontend & UI,10.0,4.0,0.07273
 2026-06-22,Offensive security,0.0,0.0,0.0
 2026-06-22,Unclassified,0.0,0.0,0.0
 2026-06-22,Finance & trading,0.0,0.0,0.0
@@ -4509,9 +4509,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-23,Other AI apps,8.0,1.71429,0.03117
 2026-06-23,Mobile & desktop apps,0.0,0.42857,0.00779
 2026-06-23,"Media, music & creative",0.0,0.57143,0.01039
+2026-06-23,Frontend & UI,6.0,4.85714,0.08831
 2026-06-23,RAG & knowledge,0.0,0.42857,0.00779
 2026-06-23,Generative media,0.0,0.14286,0.0026
-2026-06-23,Frontend & UI,6.0,4.85714,0.08831
 2026-06-23,Offensive security,0.0,0.0,0.0
 2026-06-23,Unclassified,0.0,0.0,0.0
 2026-06-23,Finance & trading,0.0,0.0,0.0
@@ -4535,9 +4535,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-24,Other AI apps,0.0,1.71429,0.03117
 2026-06-24,Mobile & desktop apps,0.0,0.42857,0.00779
 2026-06-24,"Media, music & creative",0.0,0.57143,0.01039
+2026-06-24,Frontend & UI,5.0,5.57143,0.1013
 2026-06-24,RAG & knowledge,0.0,0.42857,0.00779
 2026-06-24,Generative media,0.0,0.0,0.0
-2026-06-24,Frontend & UI,5.0,5.57143,0.1013
 2026-06-24,Offensive security,0.0,0.0,0.0
 2026-06-24,Unclassified,0.0,0.0,0.0
 2026-06-24,Finance & trading,0.0,0.0,0.0
@@ -4561,9 +4561,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-25,Other AI apps,0.0,1.71429,0.03117
 2026-06-25,Mobile & desktop apps,15.0,2.42857,0.04416
 2026-06-25,"Media, music & creative",0.0,0.0,0.0
+2026-06-25,Frontend & UI,0.0,5.28571,0.0961
 2026-06-25,RAG & knowledge,0.0,0.42857,0.00779
 2026-06-25,Generative media,0.0,0.0,0.0
-2026-06-25,Frontend & UI,0.0,5.28571,0.0961
 2026-06-25,Offensive security,0.0,0.0,0.0
 2026-06-25,Unclassified,0.0,0.0,0.0
 2026-06-25,Finance & trading,0.0,0.0,0.0
@@ -4587,9 +4587,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-26,Other AI apps,0.0,1.71429,0.03117
 2026-06-26,Mobile & desktop apps,6.0,3.28571,0.05974
 2026-06-26,"Media, music & creative",0.0,0.0,0.0
+2026-06-26,Frontend & UI,0.0,5.28571,0.0961
 2026-06-26,RAG & knowledge,0.0,0.0,0.0
 2026-06-26,Generative media,0.0,0.0,0.0
-2026-06-26,Frontend & UI,0.0,5.28571,0.0961
 2026-06-26,Offensive security,0.0,0.0,0.0
 2026-06-26,Unclassified,0.0,0.0,0.0
 2026-06-26,Finance & trading,0.0,0.0,0.0
@@ -4613,9 +4613,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-27,Other AI apps,0.0,1.71429,0.03117
 2026-06-27,Mobile & desktop apps,10.0,4.71429,0.08571
 2026-06-27,"Media, music & creative",0.0,0.0,0.0
+2026-06-27,Frontend & UI,0.0,4.28571,0.07792
 2026-06-27,RAG & knowledge,0.0,0.0,0.0
 2026-06-27,Generative media,0.0,0.0,0.0
-2026-06-27,Frontend & UI,0.0,4.28571,0.07792
 2026-06-27,Offensive security,0.0,0.0,0.0
 2026-06-27,Unclassified,0.0,0.0,0.0
 2026-06-27,Finance & trading,0.0,0.0,0.0
@@ -4639,9 +4639,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-28,Other AI apps,0.0,1.14286,0.02078
 2026-06-28,Mobile & desktop apps,14.0,6.42857,0.11688
 2026-06-28,"Media, music & creative",0.0,0.0,0.0
+2026-06-28,Frontend & UI,0.0,3.0,0.05455
 2026-06-28,RAG & knowledge,0.0,0.0,0.0
 2026-06-28,Generative media,0.0,0.0,0.0
-2026-06-28,Frontend & UI,0.0,3.0,0.05455
 2026-06-28,Offensive security,0.0,0.0,0.0
 2026-06-28,Unclassified,0.0,0.0,0.0
 2026-06-28,Finance & trading,0.0,0.0,0.0
@@ -4665,9 +4665,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-29,Other AI apps,0.0,1.14286,0.02078
 2026-06-29,Mobile & desktop apps,13.0,8.28571,0.15065
 2026-06-29,"Media, music & creative",0.0,0.0,0.0
+2026-06-29,Frontend & UI,0.0,1.57143,0.02857
 2026-06-29,RAG & knowledge,0.0,0.0,0.0
 2026-06-29,Generative media,0.0,0.0,0.0
-2026-06-29,Frontend & UI,0.0,1.57143,0.02857
 2026-06-29,Offensive security,0.0,0.0,0.0
 2026-06-29,Unclassified,0.0,0.0,0.0
 2026-06-29,Finance & trading,0.0,0.0,0.0
@@ -4691,9 +4691,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-30,Other AI apps,0.0,0.0,0.0
 2026-06-30,Mobile & desktop apps,17.0,10.71429,0.19481
 2026-06-30,"Media, music & creative",0.0,0.0,0.0
+2026-06-30,Frontend & UI,0.0,0.71429,0.01299
 2026-06-30,RAG & knowledge,0.0,0.0,0.0
 2026-06-30,Generative media,0.0,0.0,0.0
-2026-06-30,Frontend & UI,0.0,0.71429,0.01299
 2026-06-30,Offensive security,6.0,0.85714,0.01558
 2026-06-30,Unclassified,0.0,0.0,0.0
 2026-06-30,Finance & trading,0.0,0.0,0.0
@@ -4717,9 +4717,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-01,Other AI apps,0.0,0.0,0.0
 2026-07-01,Mobile & desktop apps,7.0,11.71429,0.21299
 2026-07-01,"Media, music & creative",10.0,1.42857,0.02597
+2026-07-01,Frontend & UI,0.0,0.0,0.0
 2026-07-01,RAG & knowledge,0.0,0.0,0.0
 2026-07-01,Generative media,0.0,0.0,0.0
-2026-07-01,Frontend & UI,0.0,0.0,0.0
 2026-07-01,Offensive security,9.0,2.14286,0.03896
 2026-07-01,Unclassified,0.0,0.0,0.0
 2026-07-01,Finance & trading,0.0,0.0,0.0
@@ -4743,9 +4743,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-02,Other AI apps,0.0,0.0,0.0
 2026-07-02,Mobile & desktop apps,2.0,9.85714,0.17922
 2026-07-02,"Media, music & creative",7.0,2.42857,0.04416
+2026-07-02,Frontend & UI,0.0,0.0,0.0
 2026-07-02,RAG & knowledge,0.0,0.0,0.0
 2026-07-02,Generative media,0.0,0.0,0.0
-2026-07-02,Frontend & UI,0.0,0.0,0.0
 2026-07-02,Offensive security,9.0,3.42857,0.06234
 2026-07-02,Unclassified,0.0,0.0,0.0
 2026-07-02,Finance & trading,0.0,0.0,0.0
@@ -4769,9 +4769,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-03,Other AI apps,0.0,0.0,0.0
 2026-07-03,Mobile & desktop apps,0.0,9.0,0.16364
 2026-07-03,"Media, music & creative",7.0,3.42857,0.06234
+2026-07-03,Frontend & UI,0.0,0.0,0.0
 2026-07-03,RAG & knowledge,0.0,0.0,0.0
 2026-07-03,Generative media,0.0,0.0,0.0
-2026-07-03,Frontend & UI,0.0,0.0,0.0
 2026-07-03,Offensive security,10.0,4.85714,0.08831
 2026-07-03,Unclassified,2.0,0.28571,0.00519
 2026-07-03,Finance & trading,0.0,0.0,0.0
@@ -4795,9 +4795,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-04,Other AI apps,0.0,0.0,0.0
 2026-07-04,Mobile & desktop apps,0.0,7.57143,0.13766
 2026-07-04,"Media, music & creative",0.0,3.42857,0.06234
+2026-07-04,Frontend & UI,0.0,0.0,0.0
 2026-07-04,RAG & knowledge,0.0,0.0,0.0
 2026-07-04,Generative media,0.0,0.0,0.0
-2026-07-04,Frontend & UI,0.0,0.0,0.0
 2026-07-04,Offensive security,10.0,6.28571,0.11429
 2026-07-04,Unclassified,6.0,1.14286,0.02078
 2026-07-04,Finance & trading,0.0,0.0,0.0
@@ -4821,9 +4821,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-05,Other AI apps,0.0,0.0,0.0
 2026-07-05,Mobile & desktop apps,0.0,5.57143,0.1013
 2026-07-05,"Media, music & creative",0.0,3.42857,0.06234
+2026-07-05,Frontend & UI,0.0,0.0,0.0
 2026-07-05,RAG & knowledge,0.0,0.0,0.0
 2026-07-05,Generative media,5.0,0.71429,0.01299
-2026-07-05,Frontend & UI,0.0,0.0,0.0
 2026-07-05,Offensive security,7.0,7.28571,0.13247
 2026-07-05,Unclassified,0.0,1.14286,0.02078
 2026-07-05,Finance & trading,0.0,0.0,0.0
@@ -4847,9 +4847,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-06,Other AI apps,0.0,0.0,0.0
 2026-07-06,Mobile & desktop apps,0.0,3.71429,0.06753
 2026-07-06,"Media, music & creative",0.0,3.42857,0.06234
+2026-07-06,Frontend & UI,0.0,0.0,0.0
 2026-07-06,RAG & knowledge,0.0,0.0,0.0
 2026-07-06,Generative media,10.0,2.14286,0.03896
-2026-07-06,Frontend & UI,0.0,0.0,0.0
 2026-07-06,Offensive security,1.0,7.42857,0.13506
 2026-07-06,Unclassified,0.0,1.14286,0.02078
 2026-07-06,Finance & trading,0.0,0.0,0.0
@@ -4873,9 +4873,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-07,Other AI apps,0.0,0.0,0.0
 2026-07-07,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-07-07,"Media, music & creative",0.0,3.42857,0.06234
+2026-07-07,Frontend & UI,0.0,0.0,0.0
 2026-07-07,RAG & knowledge,0.0,0.0,0.0
 2026-07-07,Generative media,8.0,3.28571,0.05974
-2026-07-07,Frontend & UI,0.0,0.0,0.0
 2026-07-07,Offensive security,0.0,6.57143,0.11948
 2026-07-07,Unclassified,0.0,1.14286,0.02078
 2026-07-07,Finance & trading,0.0,0.0,0.0
@@ -4899,9 +4899,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-08,Other AI apps,0.0,0.0,0.0
 2026-07-08,Mobile & desktop apps,0.0,0.28571,0.00519
 2026-07-08,"Media, music & creative",0.0,2.0,0.03636
+2026-07-08,Frontend & UI,4.0,0.57143,0.01039
 2026-07-08,RAG & knowledge,0.0,0.0,0.0
 2026-07-08,Generative media,9.0,4.57143,0.08312
-2026-07-08,Frontend & UI,4.0,0.57143,0.01039
 2026-07-08,Offensive security,0.0,5.28571,0.0961
 2026-07-08,Unclassified,0.0,1.14286,0.02078
 2026-07-08,Finance & trading,0.0,0.0,0.0
@@ -4925,9 +4925,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-09,Other AI apps,0.0,0.0,0.0
 2026-07-09,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-09,"Media, music & creative",0.0,1.0,0.01818
+2026-07-09,Frontend & UI,0.0,0.57143,0.01039
 2026-07-09,RAG & knowledge,0.0,0.0,0.0
 2026-07-09,Generative media,0.0,4.57143,0.08312
-2026-07-09,Frontend & UI,0.0,0.57143,0.01039
 2026-07-09,Offensive security,0.0,4.0,0.07273
 2026-07-09,Unclassified,0.0,1.14286,0.02078
 2026-07-09,Finance & trading,0.0,0.0,0.0
@@ -4951,9 +4951,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-10,Other AI apps,0.0,0.0,0.0
 2026-07-10,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-10,"Media, music & creative",0.0,0.0,0.0
+2026-07-10,Frontend & UI,0.0,0.57143,0.01039
 2026-07-10,RAG & knowledge,0.0,0.0,0.0
 2026-07-10,Generative media,0.0,4.57143,0.08312
-2026-07-10,Frontend & UI,0.0,0.57143,0.01039
 2026-07-10,Offensive security,0.0,2.57143,0.04675
 2026-07-10,Unclassified,0.0,0.85714,0.01558
 2026-07-10,Finance & trading,0.0,0.0,0.0
@@ -4977,9 +4977,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-11,Other AI apps,0.0,0.0,0.0
 2026-07-11,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-11,"Media, music & creative",0.0,0.0,0.0
+2026-07-11,Frontend & UI,3.0,1.0,0.01818
 2026-07-11,RAG & knowledge,0.0,0.0,0.0
 2026-07-11,Generative media,0.0,4.57143,0.08312
-2026-07-11,Frontend & UI,3.0,1.0,0.01818
 2026-07-11,Offensive security,0.0,1.14286,0.02078
 2026-07-11,Unclassified,0.0,0.0,0.0
 2026-07-11,Finance & trading,0.0,0.0,0.0
@@ -5003,9 +5003,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-12,Other AI apps,0.0,0.0,0.0
 2026-07-12,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-12,"Media, music & creative",0.0,0.0,0.0
+2026-07-12,Frontend & UI,0.0,1.0,0.01818
 2026-07-12,RAG & knowledge,0.0,0.0,0.0
 2026-07-12,Generative media,0.0,3.85714,0.07013
-2026-07-12,Frontend & UI,0.0,1.0,0.01818
 2026-07-12,Offensive security,0.0,0.14286,0.0026
 2026-07-12,Unclassified,0.0,0.0,0.0
 2026-07-12,Finance & trading,0.0,0.0,0.0
@@ -5029,9 +5029,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-13,Other AI apps,0.0,0.0,0.0
 2026-07-13,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-13,"Media, music & creative",0.0,0.0,0.0
+2026-07-13,Frontend & UI,1.0,1.14286,0.02078
 2026-07-13,RAG & knowledge,0.0,0.0,0.0
 2026-07-13,Generative media,0.0,2.42857,0.04416
-2026-07-13,Frontend & UI,1.0,1.14286,0.02078
 2026-07-13,Offensive security,0.0,0.0,0.0
 2026-07-13,Unclassified,0.0,0.0,0.0
 2026-07-13,Finance & trading,0.0,0.0,0.0
@@ -5055,9 +5055,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-14,Other AI apps,0.0,0.0,0.0
 2026-07-14,Mobile & desktop apps,5.0,0.71429,0.01299
 2026-07-14,"Media, music & creative",3.0,0.42857,0.00779
+2026-07-14,Frontend & UI,0.0,1.14286,0.02078
 2026-07-14,RAG & knowledge,0.0,0.0,0.0
 2026-07-14,Generative media,0.0,1.28571,0.02338
-2026-07-14,Frontend & UI,0.0,1.14286,0.02078
 2026-07-14,Offensive security,0.0,0.0,0.0
 2026-07-14,Unclassified,0.0,0.0,0.0
 2026-07-14,Finance & trading,0.0,0.0,0.0
@@ -5081,9 +5081,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-15,Other AI apps,6.0,0.85714,0.01558
 2026-07-15,Mobile & desktop apps,3.0,1.14286,0.02078
 2026-07-15,"Media, music & creative",2.0,0.71429,0.01299
+2026-07-15,Frontend & UI,1.0,0.71429,0.01299
 2026-07-15,RAG & knowledge,0.0,0.0,0.0
 2026-07-15,Generative media,0.0,0.0,0.0
-2026-07-15,Frontend & UI,1.0,0.71429,0.01299
 2026-07-15,Offensive security,0.0,0.0,0.0
 2026-07-15,Unclassified,0.0,0.0,0.0
 2026-07-15,Finance & trading,0.0,0.0,0.0
@@ -5107,9 +5107,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-16,Other AI apps,0.0,0.85714,0.01558
 2026-07-16,Mobile & desktop apps,0.0,1.14286,0.02078
 2026-07-16,"Media, music & creative",0.0,0.71429,0.01299
+2026-07-16,Frontend & UI,0.0,0.71429,0.01299
 2026-07-16,RAG & knowledge,0.0,0.0,0.0
 2026-07-16,Generative media,0.0,0.0,0.0
-2026-07-16,Frontend & UI,0.0,0.71429,0.01299
 2026-07-16,Offensive security,0.0,0.0,0.0
 2026-07-16,Unclassified,0.0,0.0,0.0
 2026-07-16,Finance & trading,0.0,0.0,0.0
@@ -5133,9 +5133,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-17,Other AI apps,0.0,0.85714,0.01558
 2026-07-17,Mobile & desktop apps,0.0,1.14286,0.02078
 2026-07-17,"Media, music & creative",4.0,1.28571,0.02338
+2026-07-17,Frontend & UI,0.0,0.71429,0.01299
 2026-07-17,RAG & knowledge,0.0,0.0,0.0
 2026-07-17,Generative media,0.0,0.0,0.0
-2026-07-17,Frontend & UI,0.0,0.71429,0.01299
 2026-07-17,Offensive security,0.0,0.0,0.0
 2026-07-17,Unclassified,1.0,0.14286,0.0026
 2026-07-17,Finance & trading,0.0,0.0,0.0
@@ -5159,9 +5159,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-18,Other AI apps,0.0,0.85714,0.01558
 2026-07-18,Mobile & desktop apps,0.0,1.14286,0.02078
 2026-07-18,"Media, music & creative",0.0,1.28571,0.02338
+2026-07-18,Frontend & UI,1.0,0.42857,0.00779
 2026-07-18,RAG & knowledge,0.0,0.0,0.0
 2026-07-18,Generative media,0.0,0.0,0.0
-2026-07-18,Frontend & UI,1.0,0.42857,0.00779
 2026-07-18,Offensive security,0.0,0.0,0.0
 2026-07-18,Unclassified,5.0,0.85714,0.01558
 2026-07-18,Finance & trading,0.0,0.0,0.0
@@ -5185,9 +5185,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-19,Other AI apps,0.0,0.85714,0.01558
 2026-07-19,Mobile & desktop apps,0.0,1.14286,0.02078
 2026-07-19,"Media, music & creative",0.0,1.28571,0.02338
+2026-07-19,Frontend & UI,7.0,1.42857,0.02597
 2026-07-19,RAG & knowledge,0.0,0.0,0.0
 2026-07-19,Generative media,0.0,0.0,0.0
-2026-07-19,Frontend & UI,7.0,1.42857,0.02597
 2026-07-19,Offensive security,0.0,0.0,0.0
 2026-07-19,Unclassified,0.0,0.85714,0.01558
 2026-07-19,Finance & trading,0.0,0.0,0.0
@@ -5211,9 +5211,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-20,Other AI apps,6.0,1.71429,0.03117
 2026-07-20,Mobile & desktop apps,1.0,1.28571,0.02338
 2026-07-20,"Media, music & creative",0.0,1.28571,0.02338
+2026-07-20,Frontend & UI,0.0,1.28571,0.02338
 2026-07-20,RAG & knowledge,0.0,0.0,0.0
 2026-07-20,Generative media,0.0,0.0,0.0
-2026-07-20,Frontend & UI,0.0,1.28571,0.02338
 2026-07-20,Offensive security,0.0,0.0,0.0
 2026-07-20,Unclassified,4.0,1.42857,0.02597
 2026-07-20,Finance & trading,0.0,0.0,0.0
@@ -5237,9 +5237,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-21,Other AI apps,4.0,2.28571,0.04156
 2026-07-21,Mobile & desktop apps,0.0,0.57143,0.01039
 2026-07-21,"Media, music & creative",0.0,0.85714,0.01558
+2026-07-21,Frontend & UI,0.0,1.28571,0.02338
 2026-07-21,RAG & knowledge,0.0,0.0,0.0
 2026-07-21,Generative media,0.0,0.0,0.0
-2026-07-21,Frontend & UI,0.0,1.28571,0.02338
 2026-07-21,Offensive security,0.0,0.0,0.0
 2026-07-21,Unclassified,0.0,1.42857,0.02597
 2026-07-21,Finance & trading,0.0,0.0,0.0
@@ -5263,9 +5263,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-22,Other AI apps,6.0,2.28571,0.04156
 2026-07-22,Mobile & desktop apps,0.0,0.14286,0.0026
 2026-07-22,"Media, music & creative",0.0,0.57143,0.01039
+2026-07-22,Frontend & UI,10.0,2.57143,0.04675
 2026-07-22,RAG & knowledge,0.0,0.0,0.0
 2026-07-22,Generative media,0.0,0.0,0.0
-2026-07-22,Frontend & UI,10.0,2.57143,0.04675
 2026-07-22,Offensive security,0.0,0.0,0.0
 2026-07-22,Unclassified,0.0,1.42857,0.02597
 2026-07-22,Finance & trading,0.0,0.0,0.0
@@ -5289,9 +5289,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-23,Other AI apps,4.0,2.85714,0.05195
 2026-07-23,Mobile & desktop apps,0.0,0.14286,0.0026
 2026-07-23,"Media, music & creative",0.0,0.57143,0.01039
+2026-07-23,Frontend & UI,10.0,4.0,0.07273
 2026-07-23,RAG & knowledge,0.0,0.0,0.0
 2026-07-23,Generative media,0.0,0.0,0.0
-2026-07-23,Frontend & UI,10.0,4.0,0.07273
 2026-07-23,Offensive security,0.0,0.0,0.0
 2026-07-23,Unclassified,6.0,2.28571,0.04156
 2026-07-23,Finance & trading,2.0,0.28571,0.00519
@@ -5315,9 +5315,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-24,Other AI apps,2.0,3.14286,0.05714
 2026-07-24,Mobile & desktop apps,0.0,0.14286,0.0026
 2026-07-24,"Media, music & creative",0.0,0.0,0.0
+2026-07-24,Frontend & UI,9.0,5.28571,0.0961
 2026-07-24,RAG & knowledge,0.0,0.0,0.0
 2026-07-24,Generative media,0.0,0.0,0.0
-2026-07-24,Frontend & UI,9.0,5.28571,0.0961
 2026-07-24,Offensive security,0.0,0.0,0.0
 2026-07-24,Unclassified,10.0,3.57143,0.06494
 2026-07-24,Finance & trading,8.0,1.42857,0.02597
@@ -5341,9 +5341,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-25,Other AI apps,0.0,3.14286,0.05714
 2026-07-25,Mobile & desktop apps,0.0,0.14286,0.0026
 2026-07-25,"Media, music & creative",0.0,0.0,0.0
+2026-07-25,Frontend & UI,9.0,6.42857,0.11688
 2026-07-25,RAG & knowledge,0.0,0.0,0.0
 2026-07-25,Generative media,0.0,0.0,0.0
-2026-07-25,Frontend & UI,9.0,6.42857,0.11688
 2026-07-25,Offensive security,0.0,0.0,0.0
 2026-07-25,Unclassified,14.0,4.85714,0.08831
 2026-07-25,Finance & trading,6.0,2.28571,0.04156
@@ -5367,9 +5367,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-26,Other AI apps,0.0,3.14286,0.05714
 2026-07-26,Mobile & desktop apps,0.0,0.14286,0.0026
 2026-07-26,"Media, music & creative",0.0,0.0,0.0
+2026-07-26,Frontend & UI,0.0,5.42857,0.0987
 2026-07-26,RAG & knowledge,0.0,0.0,0.0
 2026-07-26,Generative media,0.0,0.0,0.0
-2026-07-26,Frontend & UI,0.0,5.42857,0.0987
 2026-07-26,Offensive security,0.0,0.0,0.0
 2026-07-26,Unclassified,10.0,6.28571,0.11429
 2026-07-26,Finance & trading,4.0,2.85714,0.05195
@@ -5393,9 +5393,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-27,Other AI apps,0.0,2.28571,0.04156
 2026-07-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-27,"Media, music & creative",0.0,0.0,0.0
+2026-07-27,Frontend & UI,0.0,5.42857,0.0987
 2026-07-27,RAG & knowledge,0.0,0.0,0.0
 2026-07-27,Generative media,0.0,0.0,0.0
-2026-07-27,Frontend & UI,0.0,5.42857,0.0987
 2026-07-27,Offensive security,0.0,0.0,0.0
 2026-07-27,Unclassified,8.0,6.85714,0.12468
 2026-07-27,Finance & trading,1.0,3.0,0.05455
@@ -5419,9 +5419,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-28,Other AI apps,0.0,1.71429,0.03117
 2026-07-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-28,"Media, music & creative",0.0,0.0,0.0
+2026-07-28,Frontend & UI,0.0,5.42857,0.0987
 2026-07-28,RAG & knowledge,0.0,0.0,0.0
 2026-07-28,Generative media,0.0,0.0,0.0
-2026-07-28,Frontend & UI,0.0,5.42857,0.0987
 2026-07-28,Offensive security,0.0,0.0,0.0
 2026-07-28,Unclassified,0.0,6.85714,0.12468
 2026-07-28,Finance & trading,3.0,3.42857,0.06234
@@ -5445,9 +5445,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-29,Other AI apps,7.0,1.85714,0.03377
 2026-07-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-29,"Media, music & creative",0.0,0.0,0.0
+2026-07-29,Frontend & UI,0.0,4.0,0.07273
 2026-07-29,RAG & knowledge,0.0,0.0,0.0
 2026-07-29,Generative media,0.0,0.0,0.0
-2026-07-29,Frontend & UI,0.0,4.0,0.07273
 2026-07-29,Offensive security,0.0,0.0,0.0
 2026-07-29,Unclassified,0.0,6.85714,0.12468
 2026-07-29,Finance & trading,5.0,4.14286,0.07532
@@ -5471,9 +5471,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-30,Other AI apps,3.0,1.71429,0.03117
 2026-07-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-07-30,"Media, music & creative",0.0,0.0,0.0
+2026-07-30,Frontend & UI,0.0,2.57143,0.04675
 2026-07-30,RAG & knowledge,0.0,0.0,0.0
 2026-07-30,Generative media,0.0,0.0,0.0
-2026-07-30,Frontend & UI,0.0,2.57143,0.04675
 2026-07-30,Offensive security,0.0,0.0,0.0
 2026-07-30,Unclassified,5.0,6.71429,0.12208
 2026-07-30,Finance & trading,0.0,3.85714,0.07013
@@ -5497,9 +5497,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-31,Other AI apps,0.0,1.42857,0.02597
 2026-07-31,Mobile & desktop apps,5.0,0.71429,0.01299
 2026-07-31,"Media, music & creative",0.0,0.0,0.0
+2026-07-31,Frontend & UI,0.0,1.28571,0.02338
 2026-07-31,RAG & knowledge,0.0,0.0,0.0
 2026-07-31,Generative media,0.0,0.0,0.0
-2026-07-31,Frontend & UI,0.0,1.28571,0.02338
 2026-07-31,Offensive security,6.0,0.85714,0.01558
 2026-07-31,Unclassified,0.0,5.28571,0.0961
 2026-07-31,Finance & trading,0.0,2.71429,0.04935
@@ -5523,9 +5523,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-01,Other AI apps,0.0,1.42857,0.02597
 2026-08-01,Mobile & desktop apps,0.0,0.71429,0.01299
 2026-08-01,"Media, music & creative",0.0,0.0,0.0
+2026-08-01,Frontend & UI,0.0,0.0,0.0
 2026-08-01,RAG & knowledge,0.0,0.0,0.0
 2026-08-01,Generative media,0.0,0.0,0.0
-2026-08-01,Frontend & UI,0.0,0.0,0.0
 2026-08-01,Offensive security,1.0,1.0,0.01818
 2026-08-01,Unclassified,0.0,3.28571,0.05974
 2026-08-01,Finance & trading,0.0,1.85714,0.03377
@@ -5549,9 +5549,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-02,Other AI apps,0.0,1.42857,0.02597
 2026-08-02,Mobile & desktop apps,0.0,0.71429,0.01299
 2026-08-02,"Media, music & creative",0.0,0.0,0.0
+2026-08-02,Frontend & UI,1.0,0.14286,0.0026
 2026-08-02,RAG & knowledge,0.0,0.0,0.0
 2026-08-02,Generative media,2.0,0.28571,0.00519
-2026-08-02,Frontend & UI,1.0,0.14286,0.0026
 2026-08-02,Offensive security,0.0,1.0,0.01818
 2026-08-02,Unclassified,0.0,1.85714,0.03377
 2026-08-02,Finance & trading,0.0,1.28571,0.02338
@@ -5575,9 +5575,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-03,Other AI apps,0.0,1.42857,0.02597
 2026-08-03,Mobile & desktop apps,0.0,0.71429,0.01299
 2026-08-03,"Media, music & creative",0.0,0.0,0.0
+2026-08-03,Frontend & UI,7.0,1.14286,0.02078
 2026-08-03,RAG & knowledge,0.0,0.0,0.0
 2026-08-03,Generative media,0.0,0.28571,0.00519
-2026-08-03,Frontend & UI,7.0,1.14286,0.02078
 2026-08-03,Offensive security,0.0,1.0,0.01818
 2026-08-03,Unclassified,0.0,0.71429,0.01299
 2026-08-03,Finance & trading,0.0,1.14286,0.02078
@@ -5601,9 +5601,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-04,Other AI apps,0.0,1.42857,0.02597
 2026-08-04,Mobile & desktop apps,0.0,0.71429,0.01299
 2026-08-04,"Media, music & creative",0.0,0.0,0.0
+2026-08-04,Frontend & UI,0.0,1.14286,0.02078
 2026-08-04,RAG & knowledge,0.0,0.0,0.0
 2026-08-04,Generative media,0.0,0.28571,0.00519
-2026-08-04,Frontend & UI,0.0,1.14286,0.02078
 2026-08-04,Offensive security,0.0,1.0,0.01818
 2026-08-04,Unclassified,0.0,0.71429,0.01299
 2026-08-04,Finance & trading,1.0,0.85714,0.01558
@@ -5627,9 +5627,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-05,Other AI apps,0.0,0.42857,0.00779
 2026-08-05,Mobile & desktop apps,0.0,0.71429,0.01299
 2026-08-05,"Media, music & creative",0.0,0.0,0.0
+2026-08-05,Frontend & UI,0.0,1.14286,0.02078
 2026-08-05,RAG & knowledge,0.0,0.0,0.0
 2026-08-05,Generative media,0.0,0.28571,0.00519
-2026-08-05,Frontend & UI,0.0,1.14286,0.02078
 2026-08-05,Offensive security,0.0,1.0,0.01818
 2026-08-05,Unclassified,0.0,0.71429,0.01299
 2026-08-05,Finance & trading,0.0,0.14286,0.0026
@@ -5653,9 +5653,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-06,Other AI apps,0.0,0.0,0.0
 2026-08-06,Mobile & desktop apps,0.0,0.71429,0.01299
 2026-08-06,"Media, music & creative",0.0,0.0,0.0
+2026-08-06,Frontend & UI,1.0,1.28571,0.02338
 2026-08-06,RAG & knowledge,0.0,0.0,0.0
 2026-08-06,Generative media,0.0,0.28571,0.00519
-2026-08-06,Frontend & UI,1.0,1.28571,0.02338
 2026-08-06,Offensive security,0.0,1.0,0.01818
 2026-08-06,Unclassified,0.0,0.0,0.0
 2026-08-06,Finance & trading,0.0,0.14286,0.0026
@@ -5679,9 +5679,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-07,Other AI apps,0.0,0.0,0.0
 2026-08-07,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-07,"Media, music & creative",0.0,0.0,0.0
+2026-08-07,Frontend & UI,0.0,1.28571,0.02338
 2026-08-07,RAG & knowledge,0.0,0.0,0.0
 2026-08-07,Generative media,0.0,0.28571,0.00519
-2026-08-07,Frontend & UI,0.0,1.28571,0.02338
 2026-08-07,Offensive security,0.0,0.14286,0.0026
 2026-08-07,Unclassified,4.0,0.57143,0.01039
 2026-08-07,Finance & trading,0.0,0.14286,0.0026
@@ -5705,9 +5705,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-08,Other AI apps,4.0,0.57143,0.01039
 2026-08-08,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-08,"Media, music & creative",0.0,0.0,0.0
+2026-08-08,Frontend & UI,0.0,1.28571,0.02338
 2026-08-08,RAG & knowledge,0.0,0.0,0.0
 2026-08-08,Generative media,0.0,0.28571,0.00519
-2026-08-08,Frontend & UI,0.0,1.28571,0.02338
 2026-08-08,Offensive security,0.0,0.0,0.0
 2026-08-08,Unclassified,1.0,0.71429,0.01299
 2026-08-08,Finance & trading,0.0,0.14286,0.0026
@@ -5731,9 +5731,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-09,Other AI apps,0.0,0.57143,0.01039
 2026-08-09,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-09,"Media, music & creative",0.0,0.0,0.0
+2026-08-09,Frontend & UI,0.0,1.14286,0.02078
 2026-08-09,RAG & knowledge,0.0,0.0,0.0
 2026-08-09,Generative media,0.0,0.0,0.0
-2026-08-09,Frontend & UI,0.0,1.14286,0.02078
 2026-08-09,Offensive security,0.0,0.0,0.0
 2026-08-09,Unclassified,3.0,1.14286,0.02078
 2026-08-09,Finance & trading,0.0,0.14286,0.0026
@@ -5757,9 +5757,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-10,Other AI apps,0.0,0.57143,0.01039
 2026-08-10,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-10,"Media, music & creative",0.0,0.0,0.0
+2026-08-10,Frontend & UI,0.0,0.14286,0.0026
 2026-08-10,RAG & knowledge,9.0,1.28571,0.02338
 2026-08-10,Generative media,1.0,0.14286,0.0026
-2026-08-10,Frontend & UI,0.0,0.14286,0.0026
 2026-08-10,Offensive security,0.0,0.0,0.0
 2026-08-10,Unclassified,6.0,2.0,0.03636
 2026-08-10,Finance & trading,0.0,0.14286,0.0026
@@ -5783,9 +5783,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-11,Other AI apps,10.0,2.0,0.03636
 2026-08-11,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-11,"Media, music & creative",0.0,0.0,0.0
+2026-08-11,Frontend & UI,0.0,0.14286,0.0026
 2026-08-11,RAG & knowledge,0.0,1.28571,0.02338
 2026-08-11,Generative media,0.0,0.14286,0.0026
-2026-08-11,Frontend & UI,0.0,0.14286,0.0026
 2026-08-11,Offensive security,0.0,0.0,0.0
 2026-08-11,Unclassified,0.0,2.0,0.03636
 2026-08-11,Finance & trading,0.0,0.0,0.0
@@ -5809,9 +5809,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-12,Other AI apps,9.0,3.28571,0.05974
 2026-08-12,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-12,"Media, music & creative",0.0,0.0,0.0
+2026-08-12,Frontend & UI,0.0,0.14286,0.0026
 2026-08-12,RAG & knowledge,5.0,2.0,0.03636
 2026-08-12,Generative media,0.0,0.14286,0.0026
-2026-08-12,Frontend & UI,0.0,0.14286,0.0026
 2026-08-12,Offensive security,0.0,0.0,0.0
 2026-08-12,Unclassified,0.0,2.0,0.03636
 2026-08-12,Finance & trading,0.0,0.0,0.0
@@ -5835,9 +5835,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-13,Other AI apps,8.0,4.42857,0.08052
 2026-08-13,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-13,"Media, music & creative",0.0,0.0,0.0
+2026-08-13,Frontend & UI,0.0,0.0,0.0
 2026-08-13,RAG & knowledge,0.0,2.0,0.03636
 2026-08-13,Generative media,0.0,0.14286,0.0026
-2026-08-13,Frontend & UI,0.0,0.0,0.0
 2026-08-13,Offensive security,0.0,0.0,0.0
 2026-08-13,Unclassified,0.0,2.0,0.03636
 2026-08-13,Finance & trading,5.0,0.71429,0.01299
@@ -5861,9 +5861,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-14,Other AI apps,9.0,5.71429,0.1039
 2026-08-14,Mobile & desktop apps,6.0,0.85714,0.01558
 2026-08-14,"Media, music & creative",0.0,0.0,0.0
+2026-08-14,Frontend & UI,0.0,0.0,0.0
 2026-08-14,RAG & knowledge,0.0,2.0,0.03636
 2026-08-14,Generative media,5.0,0.85714,0.01558
-2026-08-14,Frontend & UI,0.0,0.0,0.0
 2026-08-14,Offensive security,2.0,0.28571,0.00519
 2026-08-14,Unclassified,7.0,2.42857,0.04416
 2026-08-14,Finance & trading,0.0,0.71429,0.01299
@@ -5887,9 +5887,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-15,Other AI apps,0.0,5.14286,0.09351
 2026-08-15,Mobile & desktop apps,0.0,0.85714,0.01558
 2026-08-15,"Media, music & creative",0.0,0.0,0.0
+2026-08-15,Frontend & UI,0.0,0.0,0.0
 2026-08-15,RAG & knowledge,0.0,2.0,0.03636
 2026-08-15,Generative media,0.0,0.85714,0.01558
-2026-08-15,Frontend & UI,0.0,0.0,0.0
 2026-08-15,Offensive security,6.0,1.14286,0.02078
 2026-08-15,Unclassified,9.0,3.57143,0.06494
 2026-08-15,Finance & trading,0.0,0.71429,0.01299
@@ -5913,9 +5913,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-16,Other AI apps,0.0,5.14286,0.09351
 2026-08-16,Mobile & desktop apps,1.0,1.0,0.01818
 2026-08-16,"Media, music & creative",0.0,0.0,0.0
+2026-08-16,Frontend & UI,0.0,0.0,0.0
 2026-08-16,RAG & knowledge,0.0,2.0,0.03636
 2026-08-16,Generative media,6.0,1.71429,0.03117
-2026-08-16,Frontend & UI,0.0,0.0,0.0
 2026-08-16,Offensive security,0.0,1.14286,0.02078
 2026-08-16,Unclassified,7.0,4.14286,0.07532
 2026-08-16,Finance & trading,0.0,0.71429,0.01299
@@ -5939,9 +5939,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-17,Other AI apps,0.0,5.14286,0.09499
 2026-08-17,Mobile & desktop apps,0.0,1.0,0.01847
 2026-08-17,"Media, music & creative",0.0,0.0,0.0
+2026-08-17,Frontend & UI,0.0,0.0,0.0
 2026-08-17,RAG & knowledge,0.0,0.71429,0.01319
 2026-08-17,Generative media,8.0,2.71429,0.05013
-2026-08-17,Frontend & UI,0.0,0.0,0.0
 2026-08-17,Offensive security,0.0,1.14286,0.02111
 2026-08-17,Unclassified,13.0,5.14286,0.09499
 2026-08-17,Finance & trading,0.0,0.71429,0.01319
@@ -5965,9 +5965,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-18,Other AI apps,0.0,3.71429,0.0686
 2026-08-18,Mobile & desktop apps,0.0,1.0,0.01847
 2026-08-18,"Media, music & creative",10.0,1.42857,0.02639
+2026-08-18,Frontend & UI,0.0,0.0,0.0
 2026-08-18,RAG & knowledge,0.0,0.71429,0.01319
 2026-08-18,Generative media,0.0,2.71429,0.05013
-2026-08-18,Frontend & UI,0.0,0.0,0.0
 2026-08-18,Offensive security,9.0,2.42857,0.04485
 2026-08-18,Unclassified,0.0,5.14286,0.09499
 2026-08-18,Finance & trading,8.0,1.85714,0.0343
@@ -5991,9 +5991,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-19,Other AI apps,0.0,2.42857,0.04485
 2026-08-19,Mobile & desktop apps,0.0,1.0,0.01847
 2026-08-19,"Media, music & creative",13.0,3.28571,0.06069
+2026-08-19,Frontend & UI,0.0,0.0,0.0
 2026-08-19,RAG & knowledge,0.0,0.0,0.0
 2026-08-19,Generative media,0.0,2.71429,0.05013
-2026-08-19,Frontend & UI,0.0,0.0,0.0
 2026-08-19,Offensive security,0.0,2.42857,0.04485
 2026-08-19,Unclassified,4.0,5.71429,0.10554
 2026-08-19,Finance & trading,0.0,1.85714,0.0343
@@ -6017,9 +6017,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-20,Other AI apps,0.0,1.28571,0.02375
 2026-08-20,Mobile & desktop apps,0.0,1.0,0.01847
 2026-08-20,"Media, music & creative",10.0,4.71429,0.08707
+2026-08-20,Frontend & UI,0.0,0.0,0.0
 2026-08-20,RAG & knowledge,0.0,0.0,0.0
 2026-08-20,Generative media,0.0,2.71429,0.05013
-2026-08-20,Frontend & UI,0.0,0.0,0.0
 2026-08-20,Offensive security,0.0,2.42857,0.04485
 2026-08-20,Unclassified,0.0,5.71429,0.10554
 2026-08-20,Finance & trading,6.0,2.0,0.03694
@@ -6043,9 +6043,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-21,Other AI apps,0.0,0.0,0.0
 2026-08-21,Mobile & desktop apps,0.0,0.14286,0.00264
 2026-08-21,"Media, music & creative",3.0,5.14286,0.09499
+2026-08-21,Frontend & UI,0.0,0.0,0.0
 2026-08-21,RAG & knowledge,0.0,0.0,0.0
 2026-08-21,Generative media,0.0,2.0,0.03694
-2026-08-21,Frontend & UI,0.0,0.0,0.0
 2026-08-21,Offensive security,0.0,2.14286,0.03958
 2026-08-21,Unclassified,0.0,4.71429,0.08707
 2026-08-21,Finance & trading,0.0,2.0,0.03694
@@ -6069,9 +6069,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-22,Other AI apps,0.0,0.0,0.0
 2026-08-22,Mobile & desktop apps,0.0,0.14286,0.00264
 2026-08-22,"Media, music & creative",8.0,6.28571,0.11609
+2026-08-22,Frontend & UI,5.0,0.71429,0.01319
 2026-08-22,RAG & knowledge,0.0,0.0,0.0
 2026-08-22,Generative media,0.0,2.0,0.03694
-2026-08-22,Frontend & UI,5.0,0.71429,0.01319
 2026-08-22,Offensive security,0.0,1.28571,0.02375
 2026-08-22,Unclassified,9.0,4.71429,0.08707
 2026-08-22,Finance & trading,0.0,2.0,0.03694
@@ -6095,9 +6095,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-23,Other AI apps,0.0,0.0,0.0
 2026-08-23,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-23,"Media, music & creative",0.0,6.28571,0.11609
+2026-08-23,Frontend & UI,5.0,1.42857,0.02639
 2026-08-23,RAG & knowledge,0.0,0.0,0.0
 2026-08-23,Generative media,0.0,1.14286,0.02111
-2026-08-23,Frontend & UI,5.0,1.42857,0.02639
 2026-08-23,Offensive security,0.0,1.28571,0.02375
 2026-08-23,Unclassified,0.0,3.71429,0.0686
 2026-08-23,Finance & trading,0.0,2.0,0.03694
@@ -6121,9 +6121,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-24,Other AI apps,0.0,0.0,0.0
 2026-08-24,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-24,"Media, music & creative",0.0,6.28571,0.11429
+2026-08-24,Frontend & UI,0.0,1.42857,0.02597
 2026-08-24,RAG & knowledge,0.0,0.0,0.0
 2026-08-24,Generative media,0.0,0.0,0.0
-2026-08-24,Frontend & UI,0.0,1.42857,0.02597
 2026-08-24,Offensive security,0.0,1.28571,0.02338
 2026-08-24,Unclassified,12.0,3.57143,0.06494
 2026-08-24,Finance & trading,0.0,2.0,0.03636
@@ -6147,9 +6147,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-25,Other AI apps,0.0,0.0,0.0
 2026-08-25,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-25,"Media, music & creative",0.0,4.85714,0.08831
+2026-08-25,Frontend & UI,6.0,2.28571,0.04156
 2026-08-25,RAG & knowledge,0.0,0.0,0.0
 2026-08-25,Generative media,0.0,0.0,0.0
-2026-08-25,Frontend & UI,6.0,2.28571,0.04156
 2026-08-25,Offensive security,0.0,0.0,0.0
 2026-08-25,Unclassified,0.0,3.57143,0.06494
 2026-08-25,Finance & trading,0.0,0.85714,0.01558
@@ -6173,9 +6173,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-26,Other AI apps,0.0,0.0,0.0
 2026-08-26,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-26,"Media, music & creative",0.0,3.0,0.05455
+2026-08-26,Frontend & UI,0.0,2.28571,0.04156
 2026-08-26,RAG & knowledge,0.0,0.0,0.0
 2026-08-26,Generative media,0.0,0.0,0.0
-2026-08-26,Frontend & UI,0.0,2.28571,0.04156
 2026-08-26,Offensive security,0.0,0.0,0.0
 2026-08-26,Unclassified,2.0,3.28571,0.05974
 2026-08-26,Finance & trading,0.0,0.85714,0.01558
@@ -6199,9 +6199,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-27,Other AI apps,0.0,0.0,0.0
 2026-08-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-27,"Media, music & creative",0.0,1.57143,0.02857
+2026-08-27,Frontend & UI,0.0,2.28571,0.04156
 2026-08-27,RAG & knowledge,0.0,0.0,0.0
 2026-08-27,Generative media,0.0,0.0,0.0
-2026-08-27,Frontend & UI,0.0,2.28571,0.04156
 2026-08-27,Offensive security,0.0,0.0,0.0
 2026-08-27,Unclassified,4.0,3.85714,0.07013
 2026-08-27,Finance & trading,0.0,0.0,0.0
@@ -6225,9 +6225,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-28,Other AI apps,0.0,0.0,0.0
 2026-08-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-28,"Media, music & creative",10.0,2.57143,0.04675
+2026-08-28,Frontend & UI,9.0,3.57143,0.06494
 2026-08-28,RAG & knowledge,0.0,0.0,0.0
 2026-08-28,Generative media,0.0,0.0,0.0
-2026-08-28,Frontend & UI,9.0,3.57143,0.06494
 2026-08-28,Offensive security,0.0,0.0,0.0
 2026-08-28,Unclassified,0.0,3.85714,0.07013
 2026-08-28,Finance & trading,0.0,0.0,0.0
@@ -6251,9 +6251,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-29,Other AI apps,0.0,0.0,0.0
 2026-08-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-29,"Media, music & creative",7.0,2.42857,0.04416
+2026-08-29,Frontend & UI,3.0,3.28571,0.05974
 2026-08-29,RAG & knowledge,0.0,0.0,0.0
 2026-08-29,Generative media,0.0,0.0,0.0
-2026-08-29,Frontend & UI,3.0,3.28571,0.05974
 2026-08-29,Offensive security,0.0,0.0,0.0
 2026-08-29,Unclassified,0.0,2.57143,0.04675
 2026-08-29,Finance & trading,0.0,0.0,0.0
@@ -6277,9 +6277,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-30,Other AI apps,0.0,0.0,0.0
 2026-08-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-08-30,"Media, music & creative",9.0,3.71429,0.06753
+2026-08-30,Frontend & UI,4.0,3.14286,0.05714
 2026-08-30,RAG & knowledge,0.0,0.0,0.0
 2026-08-30,Generative media,0.0,0.0,0.0
-2026-08-30,Frontend & UI,4.0,3.14286,0.05714
 2026-08-30,Offensive security,0.0,0.0,0.0
 2026-08-30,Unclassified,7.0,3.57143,0.06494
 2026-08-30,Finance & trading,0.0,0.0,0.0
@@ -6303,9 +6303,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-31,Other AI apps,0.0,0.0,0.0
 2026-08-31,Mobile & desktop apps,3.0,0.42857,0.00779
 2026-08-31,"Media, music & creative",0.0,3.71429,0.06753
+2026-08-31,Frontend & UI,8.0,4.28571,0.07792
 2026-08-31,RAG & knowledge,0.0,0.0,0.0
 2026-08-31,Generative media,0.0,0.0,0.0
-2026-08-31,Frontend & UI,8.0,4.28571,0.07792
 2026-08-31,Offensive security,0.0,0.0,0.0
 2026-08-31,Unclassified,0.0,1.85714,0.03377
 2026-08-31,Finance & trading,0.0,0.0,0.0
@@ -6329,9 +6329,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-01,Other AI apps,4.0,0.57143,0.01039
 2026-09-01,Mobile & desktop apps,6.0,1.28571,0.02338
 2026-09-01,"Media, music & creative",0.0,3.71429,0.06753
+2026-09-01,Frontend & UI,7.0,4.42857,0.08052
 2026-09-01,RAG & knowledge,0.0,0.0,0.0
 2026-09-01,Generative media,0.0,0.0,0.0
-2026-09-01,Frontend & UI,7.0,4.42857,0.08052
 2026-09-01,Offensive security,0.0,0.0,0.0
 2026-09-01,Unclassified,0.0,1.85714,0.03377
 2026-09-01,Finance & trading,0.0,0.0,0.0
@@ -6355,9 +6355,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-02,Other AI apps,0.0,0.57143,0.01039
 2026-09-02,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-09-02,"Media, music & creative",0.0,3.71429,0.06753
+2026-09-02,Frontend & UI,7.0,5.42857,0.0987
 2026-09-02,RAG & knowledge,0.0,0.0,0.0
 2026-09-02,Generative media,0.0,0.0,0.0
-2026-09-02,Frontend & UI,7.0,5.42857,0.0987
 2026-09-02,Offensive security,0.0,0.0,0.0
 2026-09-02,Unclassified,0.0,1.57143,0.02857
 2026-09-02,Finance & trading,0.0,0.0,0.0
@@ -6381,9 +6381,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-03,Other AI apps,0.0,0.57143,0.01039
 2026-09-03,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-09-03,"Media, music & creative",0.0,3.71429,0.06753
+2026-09-03,Frontend & UI,0.0,5.42857,0.0987
 2026-09-03,RAG & knowledge,0.0,0.0,0.0
 2026-09-03,Generative media,7.0,1.0,0.01818
-2026-09-03,Frontend & UI,0.0,5.42857,0.0987
 2026-09-03,Offensive security,0.0,0.0,0.0
 2026-09-03,Unclassified,0.0,1.0,0.01818
 2026-09-03,Finance & trading,6.0,0.85714,0.01558
@@ -6407,9 +6407,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-04,Other AI apps,0.0,0.57143,0.01039
 2026-09-04,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-09-04,"Media, music & creative",0.0,2.28571,0.04156
+2026-09-04,Frontend & UI,1.0,4.28571,0.07792
 2026-09-04,RAG & knowledge,0.0,0.0,0.0
 2026-09-04,Generative media,0.0,1.0,0.01818
-2026-09-04,Frontend & UI,1.0,4.28571,0.07792
 2026-09-04,Offensive security,0.0,0.0,0.0
 2026-09-04,Unclassified,0.0,1.0,0.01818
 2026-09-04,Finance & trading,0.0,0.85714,0.01558
@@ -6433,9 +6433,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-05,Other AI apps,0.0,0.57143,0.01039
 2026-09-05,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-09-05,"Media, music & creative",0.0,1.28571,0.02338
+2026-09-05,Frontend & UI,0.0,3.85714,0.07013
 2026-09-05,RAG & knowledge,0.0,0.0,0.0
 2026-09-05,Generative media,0.0,1.0,0.01818
-2026-09-05,Frontend & UI,0.0,3.85714,0.07013
 2026-09-05,Offensive security,1.0,0.14286,0.0026
 2026-09-05,Unclassified,0.0,1.0,0.01818
 2026-09-05,Finance & trading,0.0,0.85714,0.01558
@@ -6459,9 +6459,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-06,Other AI apps,0.0,0.57143,0.01039
 2026-09-06,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-09-06,"Media, music & creative",0.0,0.0,0.0
+2026-09-06,Frontend & UI,0.0,3.28571,0.05974
 2026-09-06,RAG & knowledge,0.0,0.0,0.0
 2026-09-06,Generative media,0.0,1.0,0.01818
-2026-09-06,Frontend & UI,0.0,3.28571,0.05974
 2026-09-06,Offensive security,0.0,0.14286,0.0026
 2026-09-06,Unclassified,1.0,0.14286,0.0026
 2026-09-06,Finance & trading,0.0,0.85714,0.01558
@@ -6485,9 +6485,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-07,Other AI apps,0.0,0.57143,0.01039
 2026-09-07,Mobile & desktop apps,0.0,0.85714,0.01558
 2026-09-07,"Media, music & creative",0.0,0.0,0.0
+2026-09-07,Frontend & UI,0.0,2.14286,0.03896
 2026-09-07,RAG & knowledge,0.0,0.0,0.0
 2026-09-07,Generative media,0.0,1.0,0.01818
-2026-09-07,Frontend & UI,0.0,2.14286,0.03896
 2026-09-07,Offensive security,0.0,0.14286,0.0026
 2026-09-07,Unclassified,0.0,0.14286,0.0026
 2026-09-07,Finance & trading,0.0,0.85714,0.01558
@@ -6511,9 +6511,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-08,Other AI apps,0.0,0.0,0.0
 2026-09-08,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-08,"Media, music & creative",0.0,0.0,0.0
+2026-09-08,Frontend & UI,0.0,1.14286,0.02078
 2026-09-08,RAG & knowledge,9.0,1.28571,0.02338
 2026-09-08,Generative media,0.0,1.0,0.01818
-2026-09-08,Frontend & UI,0.0,1.14286,0.02078
 2026-09-08,Offensive security,0.0,0.14286,0.0026
 2026-09-08,Unclassified,0.0,0.14286,0.0026
 2026-09-08,Finance & trading,0.0,0.85714,0.01558
@@ -6537,9 +6537,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-09,Other AI apps,0.0,0.0,0.0
 2026-09-09,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-09,"Media, music & creative",0.0,0.0,0.0
+2026-09-09,Frontend & UI,0.0,0.14286,0.0026
 2026-09-09,RAG & knowledge,2.0,1.57143,0.02857
 2026-09-09,Generative media,0.0,1.0,0.01818
-2026-09-09,Frontend & UI,0.0,0.14286,0.0026
 2026-09-09,Offensive security,0.0,0.14286,0.0026
 2026-09-09,Unclassified,0.0,0.14286,0.0026
 2026-09-09,Finance & trading,0.0,0.85714,0.01558
@@ -6563,9 +6563,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-10,Other AI apps,6.0,0.85714,0.01558
 2026-09-10,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-10,"Media, music & creative",0.0,0.0,0.0
+2026-09-10,Frontend & UI,0.0,0.14286,0.0026
 2026-09-10,RAG & knowledge,0.0,1.57143,0.02857
 2026-09-10,Generative media,0.0,0.0,0.0
-2026-09-10,Frontend & UI,0.0,0.14286,0.0026
 2026-09-10,Offensive security,0.0,0.14286,0.0026
 2026-09-10,Unclassified,0.0,0.14286,0.0026
 2026-09-10,Finance & trading,0.0,0.0,0.0
@@ -6589,9 +6589,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-11,Other AI apps,0.0,0.85714,0.01558
 2026-09-11,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-11,"Media, music & creative",10.0,1.42857,0.02597
+2026-09-11,Frontend & UI,0.0,0.0,0.0
 2026-09-11,RAG & knowledge,0.0,1.57143,0.02857
 2026-09-11,Generative media,0.0,0.0,0.0
-2026-09-11,Frontend & UI,0.0,0.0,0.0
 2026-09-11,Offensive security,0.0,0.14286,0.0026
 2026-09-11,Unclassified,0.0,0.14286,0.0026
 2026-09-11,Finance & trading,0.0,0.0,0.0
@@ -6615,9 +6615,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-12,Other AI apps,0.0,0.85714,0.01558
 2026-09-12,Mobile & desktop apps,8.0,1.14286,0.02078
 2026-09-12,"Media, music & creative",14.0,3.42857,0.06234
+2026-09-12,Frontend & UI,0.0,0.0,0.0
 2026-09-12,RAG & knowledge,3.0,2.0,0.03636
 2026-09-12,Generative media,0.0,0.0,0.0
-2026-09-12,Frontend & UI,0.0,0.0,0.0
 2026-09-12,Offensive security,0.0,0.0,0.0
 2026-09-12,Unclassified,0.0,0.14286,0.0026
 2026-09-12,Finance & trading,0.0,0.0,0.0
@@ -6641,9 +6641,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-13,Other AI apps,0.0,0.85714,0.01558
 2026-09-13,Mobile & desktop apps,9.0,2.42857,0.04416
 2026-09-13,"Media, music & creative",16.0,5.71429,0.1039
+2026-09-13,Frontend & UI,0.0,0.0,0.0
 2026-09-13,RAG & knowledge,0.0,2.0,0.03636
 2026-09-13,Generative media,0.0,0.0,0.0
-2026-09-13,Frontend & UI,0.0,0.0,0.0
 2026-09-13,Offensive security,0.0,0.0,0.0
 2026-09-13,Unclassified,0.0,0.0,0.0
 2026-09-13,Finance & trading,0.0,0.0,0.0
@@ -6667,9 +6667,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-14,Other AI apps,0.0,0.85714,0.01558
 2026-09-14,Mobile & desktop apps,1.0,2.57143,0.04675
 2026-09-14,"Media, music & creative",8.0,6.85714,0.12468
+2026-09-14,Frontend & UI,0.0,0.0,0.0
 2026-09-14,RAG & knowledge,0.0,2.0,0.03636
 2026-09-14,Generative media,0.0,0.0,0.0
-2026-09-14,Frontend & UI,0.0,0.0,0.0
 2026-09-14,Offensive security,0.0,0.0,0.0
 2026-09-14,Unclassified,0.0,0.0,0.0
 2026-09-14,Finance & trading,0.0,0.0,0.0
@@ -6693,9 +6693,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-15,Other AI apps,0.0,0.85714,0.01558
 2026-09-15,Mobile & desktop apps,2.0,2.85714,0.05195
 2026-09-15,"Media, music & creative",0.0,6.85714,0.12468
+2026-09-15,Frontend & UI,0.0,0.0,0.0
 2026-09-15,RAG & knowledge,0.0,0.71429,0.01299
 2026-09-15,Generative media,7.0,1.0,0.01818
-2026-09-15,Frontend & UI,0.0,0.0,0.0
 2026-09-15,Offensive security,0.0,0.0,0.0
 2026-09-15,Unclassified,0.0,0.0,0.0
 2026-09-15,Finance & trading,0.0,0.0,0.0
@@ -6719,9 +6719,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-16,Other AI apps,0.0,0.85714,0.01558
 2026-09-16,Mobile & desktop apps,0.0,2.85714,0.05195
 2026-09-16,"Media, music & creative",0.0,6.85714,0.12468
+2026-09-16,Frontend & UI,6.0,0.85714,0.01558
 2026-09-16,RAG & knowledge,0.0,0.42857,0.00779
 2026-09-16,Generative media,7.0,2.0,0.03636
-2026-09-16,Frontend & UI,6.0,0.85714,0.01558
 2026-09-16,Offensive security,3.0,0.42857,0.00779
 2026-09-16,Unclassified,0.0,0.0,0.0
 2026-09-16,Finance & trading,0.0,0.0,0.0
@@ -6745,9 +6745,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-17,Other AI apps,6.0,0.85714,0.01558
 2026-09-17,Mobile & desktop apps,0.0,2.85714,0.05195
 2026-09-17,"Media, music & creative",0.0,6.85714,0.12468
+2026-09-17,Frontend & UI,5.0,1.57143,0.02857
 2026-09-17,RAG & knowledge,0.0,0.42857,0.00779
 2026-09-17,Generative media,0.0,2.0,0.03636
-2026-09-17,Frontend & UI,5.0,1.57143,0.02857
 2026-09-17,Offensive security,1.0,0.57143,0.01039
 2026-09-17,Unclassified,0.0,0.0,0.0
 2026-09-17,Finance & trading,0.0,0.0,0.0
@@ -6771,9 +6771,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-18,Other AI apps,0.0,0.85714,0.01558
 2026-09-18,Mobile & desktop apps,0.0,2.85714,0.05195
 2026-09-18,"Media, music & creative",0.0,5.42857,0.0987
+2026-09-18,Frontend & UI,0.0,1.57143,0.02857
 2026-09-18,RAG & knowledge,0.0,0.42857,0.00779
 2026-09-18,Generative media,0.0,2.0,0.03636
-2026-09-18,Frontend & UI,0.0,1.57143,0.02857
 2026-09-18,Offensive security,4.0,1.14286,0.02078
 2026-09-18,Unclassified,0.0,0.0,0.0
 2026-09-18,Finance & trading,0.0,0.0,0.0
@@ -6797,9 +6797,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-19,Other AI apps,0.0,0.85714,0.01558
 2026-09-19,Mobile & desktop apps,0.0,1.71429,0.03117
 2026-09-19,"Media, music & creative",0.0,3.42857,0.06234
+2026-09-19,Frontend & UI,0.0,1.57143,0.02857
 2026-09-19,RAG & knowledge,0.0,0.0,0.0
 2026-09-19,Generative media,0.0,2.0,0.03636
-2026-09-19,Frontend & UI,0.0,1.57143,0.02857
 2026-09-19,Offensive security,0.0,1.14286,0.02078
 2026-09-19,Unclassified,0.0,0.0,0.0
 2026-09-19,Finance & trading,0.0,0.0,0.0
@@ -6823,9 +6823,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-20,Other AI apps,3.0,1.28571,0.02338
 2026-09-20,Mobile & desktop apps,0.0,0.42857,0.00779
 2026-09-20,"Media, music & creative",0.0,1.14286,0.02078
+2026-09-20,Frontend & UI,0.0,1.57143,0.02857
 2026-09-20,RAG & knowledge,0.0,0.0,0.0
 2026-09-20,Generative media,0.0,2.0,0.03636
-2026-09-20,Frontend & UI,0.0,1.57143,0.02857
 2026-09-20,Offensive security,0.0,1.14286,0.02078
 2026-09-20,Unclassified,0.0,0.0,0.0
 2026-09-20,Finance & trading,5.0,0.71429,0.01299
@@ -6849,9 +6849,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-21,Other AI apps,0.0,1.28571,0.02338
 2026-09-21,Mobile & desktop apps,0.0,0.28571,0.00519
 2026-09-21,"Media, music & creative",0.0,0.0,0.0
+2026-09-21,Frontend & UI,0.0,1.57143,0.02857
 2026-09-21,RAG & knowledge,0.0,0.0,0.0
 2026-09-21,Generative media,0.0,2.0,0.03636
-2026-09-21,Frontend & UI,0.0,1.57143,0.02857
 2026-09-21,Offensive security,0.0,1.14286,0.02078
 2026-09-21,Unclassified,3.0,0.42857,0.00779
 2026-09-21,Finance & trading,7.0,1.71429,0.03117
@@ -6875,9 +6875,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-22,Other AI apps,0.0,1.28571,0.02338
 2026-09-22,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-22,"Media, music & creative",2.0,0.28571,0.00519
+2026-09-22,Frontend & UI,0.0,1.57143,0.02857
 2026-09-22,RAG & knowledge,0.0,0.0,0.0
 2026-09-22,Generative media,0.0,1.0,0.01818
-2026-09-22,Frontend & UI,0.0,1.57143,0.02857
 2026-09-22,Offensive security,0.0,1.14286,0.02078
 2026-09-22,Unclassified,1.0,0.57143,0.01039
 2026-09-22,Finance & trading,13.0,3.57143,0.06494
@@ -6901,9 +6901,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-23,Other AI apps,0.0,1.28571,0.02356
 2026-09-23,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-23,"Media, music & creative",0.0,0.28571,0.00524
+2026-09-23,Frontend & UI,0.0,0.71429,0.01309
 2026-09-23,RAG & knowledge,0.0,0.0,0.0
 2026-09-23,Generative media,0.0,0.0,0.0
-2026-09-23,Frontend & UI,0.0,0.71429,0.01309
 2026-09-23,Offensive security,0.0,0.71429,0.01309
 2026-09-23,Unclassified,0.0,0.57143,0.01047
 2026-09-23,Finance & trading,10.0,5.0,0.09162
@@ -6927,9 +6927,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-24,Other AI apps,0.0,0.42857,0.00785
 2026-09-24,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-24,"Media, music & creative",0.0,0.28571,0.00524
+2026-09-24,Frontend & UI,0.0,0.0,0.0
 2026-09-24,RAG & knowledge,0.0,0.0,0.0
 2026-09-24,Generative media,0.0,0.0,0.0
-2026-09-24,Frontend & UI,0.0,0.0,0.0
 2026-09-24,Offensive security,0.0,0.57143,0.01047
 2026-09-24,Unclassified,0.0,0.57143,0.01047
 2026-09-24,Finance & trading,14.0,7.0,0.12827
@@ -6953,9 +6953,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-25,Other AI apps,0.0,0.42857,0.00785
 2026-09-25,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-25,"Media, music & creative",5.0,1.0,0.01832
+2026-09-25,Frontend & UI,0.0,0.0,0.0
 2026-09-25,RAG & knowledge,0.0,0.0,0.0
 2026-09-25,Generative media,0.0,0.0,0.0
-2026-09-25,Frontend & UI,0.0,0.0,0.0
 2026-09-25,Offensive security,0.0,0.0,0.0
 2026-09-25,Unclassified,0.0,0.57143,0.01047
 2026-09-25,Finance & trading,4.0,7.57143,0.13874
@@ -6979,9 +6979,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-26,Other AI apps,0.0,0.42857,0.00785
 2026-09-26,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-26,"Media, music & creative",0.0,1.0,0.01832
+2026-09-26,Frontend & UI,0.0,0.0,0.0
 2026-09-26,RAG & knowledge,0.0,0.0,0.0
 2026-09-26,Generative media,0.0,0.0,0.0
-2026-09-26,Frontend & UI,0.0,0.0,0.0
 2026-09-26,Offensive security,0.0,0.0,0.0
 2026-09-26,Unclassified,0.0,0.57143,0.01047
 2026-09-26,Finance & trading,0.0,7.57143,0.13874
@@ -7005,9 +7005,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-27,Other AI apps,0.0,0.0,0.0
 2026-09-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-09-27,"Media, music & creative",0.0,1.0,0.01832
+2026-09-27,Frontend & UI,0.0,0.0,0.0
 2026-09-27,RAG & knowledge,0.0,0.0,0.0
 2026-09-27,Generative media,0.0,0.0,0.0
-2026-09-27,Frontend & UI,0.0,0.0,0.0
 2026-09-27,Offensive security,0.0,0.0,0.0
 2026-09-27,Unclassified,3.0,1.0,0.01832
 2026-09-27,Finance & trading,0.0,6.85714,0.12565
@@ -7031,9 +7031,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-28,Other AI apps,0.0,0.0,0.0
 2026-09-28,Mobile & desktop apps,8.0,1.14286,0.021
 2026-09-28,"Media, music & creative",0.0,1.0,0.01837
+2026-09-28,Frontend & UI,0.0,0.0,0.0
 2026-09-28,RAG & knowledge,0.0,0.0,0.0
 2026-09-28,Generative media,8.0,1.14286,0.021
-2026-09-28,Frontend & UI,0.0,0.0,0.0
 2026-09-28,Offensive security,0.0,0.0,0.0
 2026-09-28,Unclassified,0.0,0.57143,0.0105
 2026-09-28,Finance & trading,0.0,5.85714,0.10761
@@ -7057,9 +7057,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-29,Other AI apps,5.0,0.71429,0.01323
 2026-09-29,Mobile & desktop apps,0.0,1.14286,0.02116
 2026-09-29,"Media, music & creative",0.0,0.71429,0.01323
+2026-09-29,Frontend & UI,0.0,0.0,0.0
 2026-09-29,RAG & knowledge,0.0,0.0,0.0
 2026-09-29,Generative media,10.0,2.57143,0.04762
-2026-09-29,Frontend & UI,0.0,0.0,0.0
 2026-09-29,Offensive security,0.0,0.0,0.0
 2026-09-29,Unclassified,0.0,0.42857,0.00794
 2026-09-29,Finance & trading,0.0,4.0,0.07407
@@ -7083,9 +7083,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-30,Other AI apps,0.0,0.71429,0.01312
 2026-09-30,Mobile & desktop apps,0.0,1.14286,0.021
 2026-09-30,"Media, music & creative",0.0,0.71429,0.01312
+2026-09-30,Frontend & UI,3.0,0.42857,0.00787
 2026-09-30,RAG & knowledge,0.0,0.0,0.0
 2026-09-30,Generative media,10.0,4.0,0.07349
-2026-09-30,Frontend & UI,3.0,0.42857,0.00787
 2026-09-30,Offensive security,0.0,0.0,0.0
 2026-09-30,Unclassified,0.0,0.42857,0.00787
 2026-09-30,Finance & trading,0.0,2.57143,0.04724
@@ -7109,9 +7109,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-01,Other AI apps,0.0,0.71429,0.01312
 2026-10-01,Mobile & desktop apps,0.0,1.14286,0.021
 2026-10-01,"Media, music & creative",5.0,1.42857,0.02625
+2026-10-01,Frontend & UI,0.0,0.42857,0.00787
 2026-10-01,RAG & knowledge,0.0,0.0,0.0
 2026-10-01,Generative media,9.0,5.28571,0.09711
-2026-10-01,Frontend & UI,0.0,0.42857,0.00787
 2026-10-01,Offensive security,0.0,0.0,0.0
 2026-10-01,Unclassified,0.0,0.42857,0.00787
 2026-10-01,Finance & trading,0.0,0.57143,0.0105
@@ -7135,9 +7135,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-02,Other AI apps,0.0,0.71429,0.01312
 2026-10-02,Mobile & desktop apps,7.0,2.14286,0.03937
 2026-10-02,"Media, music & creative",0.0,0.71429,0.01312
+2026-10-02,Frontend & UI,0.0,0.42857,0.00787
 2026-10-02,RAG & knowledge,0.0,0.0,0.0
 2026-10-02,Generative media,0.0,5.28571,0.09711
-2026-10-02,Frontend & UI,0.0,0.42857,0.00787
 2026-10-02,Offensive security,0.0,0.0,0.0
 2026-10-02,Unclassified,0.0,0.42857,0.00787
 2026-10-02,Finance & trading,0.0,0.0,0.0
@@ -7161,9 +7161,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-03,Other AI apps,0.0,0.71429,0.01312
 2026-10-03,Mobile & desktop apps,0.0,2.14286,0.03937
 2026-10-03,"Media, music & creative",0.0,0.71429,0.01312
+2026-10-03,Frontend & UI,0.0,0.42857,0.00787
 2026-10-03,RAG & knowledge,0.0,0.0,0.0
 2026-10-03,Generative media,0.0,5.28571,0.09711
-2026-10-03,Frontend & UI,0.0,0.42857,0.00787
 2026-10-03,Offensive security,0.0,0.0,0.0
 2026-10-03,Unclassified,0.0,0.42857,0.00787
 2026-10-03,Finance & trading,0.0,0.0,0.0
@@ -7187,9 +7187,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-04,Other AI apps,0.0,0.71429,0.01312
 2026-10-04,Mobile & desktop apps,0.0,2.14286,0.03937
 2026-10-04,"Media, music & creative",0.0,0.71429,0.01312
+2026-10-04,Frontend & UI,7.0,1.42857,0.02625
 2026-10-04,RAG & knowledge,0.0,0.0,0.0
 2026-10-04,Generative media,0.0,5.28571,0.09711
-2026-10-04,Frontend & UI,7.0,1.42857,0.02625
 2026-10-04,Offensive security,0.0,0.0,0.0
 2026-10-04,Unclassified,0.0,0.0,0.0
 2026-10-04,Finance & trading,0.0,0.0,0.0
@@ -7213,9 +7213,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-05,Other AI apps,6.0,1.57143,0.0288
 2026-10-05,Mobile & desktop apps,10.0,2.42857,0.0445
 2026-10-05,"Media, music & creative",0.0,0.71429,0.01309
+2026-10-05,Frontend & UI,0.0,1.42857,0.02618
 2026-10-05,RAG & knowledge,0.0,0.0,0.0
 2026-10-05,Generative media,0.0,4.14286,0.07592
-2026-10-05,Frontend & UI,0.0,1.42857,0.02618
 2026-10-05,Offensive security,0.0,0.0,0.0
 2026-10-05,Unclassified,0.0,0.0,0.0
 2026-10-05,Finance & trading,0.0,0.0,0.0
@@ -7239,9 +7239,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-06,Other AI apps,8.0,2.0,0.03636
 2026-10-06,Mobile & desktop apps,18.0,5.0,0.09091
 2026-10-06,"Media, music & creative",0.0,0.71429,0.01299
+2026-10-06,Frontend & UI,0.0,1.42857,0.02597
 2026-10-06,RAG & knowledge,0.0,0.0,0.0
 2026-10-06,Generative media,0.0,2.71429,0.04935
-2026-10-06,Frontend & UI,0.0,1.42857,0.02597
 2026-10-06,Offensive security,0.0,0.0,0.0
 2026-10-06,Unclassified,0.0,0.0,0.0
 2026-10-06,Finance & trading,0.0,0.0,0.0
@@ -7265,9 +7265,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-07,Other AI apps,8.0,3.14286,0.05714
 2026-10-07,Mobile & desktop apps,17.0,7.42857,0.13506
 2026-10-07,"Media, music & creative",0.0,0.71429,0.01299
+2026-10-07,Frontend & UI,0.0,1.0,0.01818
 2026-10-07,RAG & knowledge,0.0,0.0,0.0
 2026-10-07,Generative media,0.0,1.28571,0.02338
-2026-10-07,Frontend & UI,0.0,1.0,0.01818
 2026-10-07,Offensive security,0.0,0.0,0.0
 2026-10-07,Unclassified,0.0,0.0,0.0
 2026-10-07,Finance & trading,0.0,0.0,0.0
@@ -7291,9 +7291,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-08,Other AI apps,0.0,3.14286,0.05714
 2026-10-08,Mobile & desktop apps,8.0,8.57143,0.15584
 2026-10-08,"Media, music & creative",0.0,0.0,0.0
+2026-10-08,Frontend & UI,0.0,1.0,0.01818
 2026-10-08,RAG & knowledge,0.0,0.0,0.0
 2026-10-08,Generative media,0.0,0.0,0.0
-2026-10-08,Frontend & UI,0.0,1.0,0.01818
 2026-10-08,Offensive security,0.0,0.0,0.0
 2026-10-08,Unclassified,0.0,0.0,0.0
 2026-10-08,Finance & trading,0.0,0.0,0.0
@@ -7317,9 +7317,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-09,Other AI apps,0.0,3.14286,0.05729
 2026-10-09,Mobile & desktop apps,10.0,9.0,0.16406
 2026-10-09,"Media, music & creative",3.0,0.42857,0.00781
+2026-10-09,Frontend & UI,0.0,1.0,0.01823
 2026-10-09,RAG & knowledge,0.0,0.0,0.0
 2026-10-09,Generative media,0.0,0.0,0.0
-2026-10-09,Frontend & UI,0.0,1.0,0.01823
 2026-10-09,Offensive security,0.0,0.0,0.0
 2026-10-09,Unclassified,0.0,0.0,0.0
 2026-10-09,Finance & trading,0.0,0.0,0.0
@@ -7343,9 +7343,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-10,Other AI apps,0.0,3.14286,0.05729
 2026-10-10,Mobile & desktop apps,9.0,10.28571,0.1875
 2026-10-10,"Media, music & creative",2.0,0.71429,0.01302
+2026-10-10,Frontend & UI,0.0,1.0,0.01823
 2026-10-10,RAG & knowledge,0.0,0.0,0.0
 2026-10-10,Generative media,0.0,0.0,0.0
-2026-10-10,Frontend & UI,0.0,1.0,0.01823
 2026-10-10,Offensive security,0.0,0.0,0.0
 2026-10-10,Unclassified,0.0,0.0,0.0
 2026-10-10,Finance & trading,0.0,0.0,0.0
@@ -7369,9 +7369,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-11,Other AI apps,0.0,3.14286,0.05729
 2026-10-11,Mobile & desktop apps,13.0,12.14286,0.22135
 2026-10-11,"Media, music & creative",8.0,1.85714,0.03385
+2026-10-11,Frontend & UI,0.0,0.0,0.0
 2026-10-11,RAG & knowledge,0.0,0.0,0.0
 2026-10-11,Generative media,0.0,0.0,0.0
-2026-10-11,Frontend & UI,0.0,0.0,0.0
 2026-10-11,Offensive security,0.0,0.0,0.0
 2026-10-11,Unclassified,0.0,0.0,0.0
 2026-10-11,Finance & trading,0.0,0.0,0.0
@@ -7395,9 +7395,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-12,Other AI apps,0.0,2.28571,0.04199
 2026-10-12,Mobile & desktop apps,9.0,12.0,0.22047
 2026-10-12,"Media, music & creative",14.0,3.85714,0.07087
+2026-10-12,Frontend & UI,0.0,0.0,0.0
 2026-10-12,RAG & knowledge,0.0,0.0,0.0
 2026-10-12,Generative media,0.0,0.0,0.0
-2026-10-12,Frontend & UI,0.0,0.0,0.0
 2026-10-12,Offensive security,0.0,0.0,0.0
 2026-10-12,Unclassified,0.0,0.0,0.0
 2026-10-12,Finance & trading,0.0,0.0,0.0
@@ -7421,9 +7421,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-13,Other AI apps,0.0,1.14286,0.02105
 2026-10-13,Mobile & desktop apps,0.0,9.42857,0.17368
 2026-10-13,"Media, music & creative",16.0,6.14286,0.11316
+2026-10-13,Frontend & UI,0.0,0.0,0.0
 2026-10-13,RAG & knowledge,0.0,0.0,0.0
 2026-10-13,Generative media,0.0,0.0,0.0
-2026-10-13,Frontend & UI,0.0,0.0,0.0
 2026-10-13,Offensive security,0.0,0.0,0.0
 2026-10-13,Unclassified,0.0,0.0,0.0
 2026-10-13,Finance & trading,0.0,0.0,0.0
@@ -7447,9 +7447,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-14,Other AI apps,0.0,0.0,0.0
 2026-10-14,Mobile & desktop apps,2.0,7.28571,0.13456
 2026-10-14,"Media, music & creative",12.0,7.85714,0.14512
+2026-10-14,Frontend & UI,0.0,0.0,0.0
 2026-10-14,RAG & knowledge,0.0,0.0,0.0
 2026-10-14,Generative media,8.0,1.14286,0.02111
-2026-10-14,Frontend & UI,0.0,0.0,0.0
 2026-10-14,Offensive security,0.0,0.0,0.0
 2026-10-14,Unclassified,0.0,0.0,0.0
 2026-10-14,Finance & trading,0.0,0.0,0.0
@@ -7473,9 +7473,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-15,Other AI apps,0.0,0.0,0.0
 2026-10-15,Mobile & desktop apps,1.0,6.28571,0.11609
 2026-10-15,"Media, music & creative",0.0,7.85714,0.14512
+2026-10-15,Frontend & UI,0.0,0.0,0.0
 2026-10-15,RAG & knowledge,0.0,0.0,0.0
 2026-10-15,Generative media,9.0,2.42857,0.04485
-2026-10-15,Frontend & UI,0.0,0.0,0.0
 2026-10-15,Offensive security,0.0,0.0,0.0
 2026-10-15,Unclassified,0.0,0.0,0.0
 2026-10-15,Finance & trading,0.0,0.0,0.0
@@ -7499,9 +7499,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-16,Other AI apps,0.0,0.0,0.0
 2026-10-16,Mobile & desktop apps,0.0,4.85714,0.08947
 2026-10-16,"Media, music & creative",0.0,7.42857,0.13684
+2026-10-16,Frontend & UI,0.0,0.0,0.0
 2026-10-16,RAG & knowledge,0.0,0.0,0.0
 2026-10-16,Generative media,6.0,3.28571,0.06053
-2026-10-16,Frontend & UI,0.0,0.0,0.0
 2026-10-16,Offensive security,2.0,0.28571,0.00526
 2026-10-16,Unclassified,0.0,0.0,0.0
 2026-10-16,Finance & trading,0.0,0.0,0.0
@@ -7525,9 +7525,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-17,Other AI apps,0.0,0.0,0.0
 2026-10-17,Mobile & desktop apps,4.0,4.14286,0.07632
 2026-10-17,"Media, music & creative",0.0,7.14286,0.13158
+2026-10-17,Frontend & UI,0.0,0.0,0.0
 2026-10-17,RAG & knowledge,0.0,0.0,0.0
 2026-10-17,Generative media,1.0,3.42857,0.06316
-2026-10-17,Frontend & UI,0.0,0.0,0.0
 2026-10-17,Offensive security,0.0,0.28571,0.00526
 2026-10-17,Unclassified,0.0,0.0,0.0
 2026-10-17,Finance & trading,0.0,0.0,0.0
@@ -7551,9 +7551,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-18,Other AI apps,0.0,0.0,0.0
 2026-10-18,Mobile & desktop apps,4.0,2.85714,0.05263
 2026-10-18,"Media, music & creative",0.0,6.0,0.11053
+2026-10-18,Frontend & UI,0.0,0.0,0.0
 2026-10-18,RAG & knowledge,0.0,0.0,0.0
 2026-10-18,Generative media,1.0,3.57143,0.06579
-2026-10-18,Frontend & UI,0.0,0.0,0.0
 2026-10-18,Offensive security,0.0,0.28571,0.00526
 2026-10-18,Unclassified,0.0,0.0,0.0
 2026-10-18,Finance & trading,0.0,0.0,0.0
@@ -7577,9 +7577,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-19,Other AI apps,0.0,0.0,0.0
 2026-10-19,Mobile & desktop apps,1.0,1.71429,0.03133
 2026-10-19,"Media, music & creative",0.0,4.0,0.07311
+2026-10-19,Frontend & UI,0.0,0.0,0.0
 2026-10-19,RAG & knowledge,0.0,0.0,0.0
 2026-10-19,Generative media,2.0,3.85714,0.0705
-2026-10-19,Frontend & UI,0.0,0.0,0.0
 2026-10-19,Offensive security,0.0,0.28571,0.00522
 2026-10-19,Unclassified,0.0,0.0,0.0
 2026-10-19,Finance & trading,0.0,0.0,0.0
@@ -7603,9 +7603,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-20,Other AI apps,0.0,0.0,0.0
 2026-10-20,Mobile & desktop apps,0.0,1.71429,0.03125
 2026-10-20,"Media, music & creative",2.0,2.0,0.03646
+2026-10-20,Frontend & UI,0.0,0.0,0.0
 2026-10-20,RAG & knowledge,0.0,0.0,0.0
 2026-10-20,Generative media,7.0,4.85714,0.08854
-2026-10-20,Frontend & UI,0.0,0.0,0.0
 2026-10-20,Offensive security,0.0,0.28571,0.00521
 2026-10-20,Unclassified,3.0,0.42857,0.00781
 2026-10-20,Finance & trading,0.0,0.0,0.0
@@ -7629,9 +7629,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-21,Other AI apps,0.0,0.0,0.0
 2026-10-21,Mobile & desktop apps,0.0,1.42857,0.02597
 2026-10-21,"Media, music & creative",0.0,0.28571,0.00519
+2026-10-21,Frontend & UI,0.0,0.0,0.0
 2026-10-21,RAG & knowledge,0.0,0.0,0.0
 2026-10-21,Generative media,6.0,4.57143,0.08312
-2026-10-21,Frontend & UI,0.0,0.0,0.0
 2026-10-21,Offensive security,0.0,0.28571,0.00519
 2026-10-21,Unclassified,0.0,0.42857,0.00779
 2026-10-21,Finance & trading,0.0,0.0,0.0
@@ -7655,9 +7655,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-22,Other AI apps,3.0,0.42857,0.00779
 2026-10-22,Mobile & desktop apps,0.0,1.28571,0.02338
 2026-10-22,"Media, music & creative",0.0,0.28571,0.00519
+2026-10-22,Frontend & UI,0.0,0.0,0.0
 2026-10-22,RAG & knowledge,0.0,0.0,0.0
 2026-10-22,Generative media,5.0,4.0,0.07273
-2026-10-22,Frontend & UI,0.0,0.0,0.0
 2026-10-22,Offensive security,0.0,0.28571,0.00519
 2026-10-22,Unclassified,0.0,0.42857,0.00779
 2026-10-22,Finance & trading,2.0,0.28571,0.00519
@@ -7681,9 +7681,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-23,Other AI apps,0.0,0.42857,0.00781
 2026-10-23,Mobile & desktop apps,0.0,1.28571,0.02344
 2026-10-23,"Media, music & creative",0.0,0.28571,0.00521
+2026-10-23,Frontend & UI,0.0,0.0,0.0
 2026-10-23,RAG & knowledge,0.0,0.0,0.0
 2026-10-23,Generative media,0.0,3.14286,0.05729
-2026-10-23,Frontend & UI,0.0,0.0,0.0
 2026-10-23,Offensive security,0.0,0.0,0.0
 2026-10-23,Unclassified,0.0,0.42857,0.00781
 2026-10-23,Finance & trading,0.0,0.28571,0.00521
@@ -7707,9 +7707,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-24,Other AI apps,0.0,0.42857,0.00787
 2026-10-24,Mobile & desktop apps,0.0,0.71429,0.01312
 2026-10-24,"Media, music & creative",0.0,0.28571,0.00525
+2026-10-24,Frontend & UI,6.0,0.85714,0.01575
 2026-10-24,RAG & knowledge,0.0,0.0,0.0
 2026-10-24,Generative media,4.0,3.57143,0.06562
-2026-10-24,Frontend & UI,6.0,0.85714,0.01575
 2026-10-24,Offensive security,0.0,0.0,0.0
 2026-10-24,Unclassified,0.0,0.42857,0.00787
 2026-10-24,Finance & trading,0.0,0.28571,0.00525
@@ -7733,9 +7733,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-25,Other AI apps,0.0,0.42857,0.00787
 2026-10-25,Mobile & desktop apps,0.0,0.14286,0.00262
 2026-10-25,"Media, music & creative",0.0,0.28571,0.00525
+2026-10-25,Frontend & UI,0.0,0.85714,0.01575
 2026-10-25,RAG & knowledge,0.0,0.0,0.0
 2026-10-25,Generative media,0.0,3.42857,0.06299
-2026-10-25,Frontend & UI,0.0,0.85714,0.01575
 2026-10-25,Offensive security,0.0,0.0,0.0
 2026-10-25,Unclassified,0.0,0.42857,0.00787
 2026-10-25,Finance & trading,0.0,0.28571,0.00525
@@ -7759,9 +7759,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-26,Other AI apps,0.0,0.42857,0.00787
 2026-10-26,Mobile & desktop apps,0.0,0.0,0.0
 2026-10-26,"Media, music & creative",0.0,0.28571,0.00525
+2026-10-26,Frontend & UI,4.0,1.42857,0.02625
 2026-10-26,RAG & knowledge,0.0,0.0,0.0
 2026-10-26,Generative media,8.0,4.28571,0.07874
-2026-10-26,Frontend & UI,4.0,1.42857,0.02625
 2026-10-26,Offensive security,0.0,0.0,0.0
 2026-10-26,Unclassified,0.0,0.42857,0.00787
 2026-10-26,Finance & trading,0.0,0.28571,0.00525
@@ -7785,9 +7785,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-27,Other AI apps,0.0,0.42857,0.00787
 2026-10-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-10-27,"Media, music & creative",0.0,0.0,0.0
+2026-10-27,Frontend & UI,0.0,1.42857,0.02625
 2026-10-27,RAG & knowledge,0.0,0.0,0.0
 2026-10-27,Generative media,0.0,3.28571,0.06037
-2026-10-27,Frontend & UI,0.0,1.42857,0.02625
 2026-10-27,Offensive security,0.0,0.0,0.0
 2026-10-27,Unclassified,0.0,0.0,0.0
 2026-10-27,Finance & trading,0.0,0.28571,0.00525
@@ -7811,9 +7811,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-28,Other AI apps,10.0,1.85714,0.03412
 2026-10-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-10-28,"Media, music & creative",0.0,0.0,0.0
+2026-10-28,Frontend & UI,0.0,1.42857,0.02625
 2026-10-28,RAG & knowledge,0.0,0.0,0.0
 2026-10-28,Generative media,0.0,2.42857,0.04462
-2026-10-28,Frontend & UI,0.0,1.42857,0.02625
 2026-10-28,Offensive security,0.0,0.0,0.0
 2026-10-28,Unclassified,0.0,0.0,0.0
 2026-10-28,Finance & trading,0.0,0.28571,0.00525
@@ -7837,9 +7837,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-29,Other AI apps,9.0,2.71429,0.04987
 2026-10-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-10-29,"Media, music & creative",0.0,0.0,0.0
+2026-10-29,Frontend & UI,0.0,1.42857,0.02625
 2026-10-29,RAG & knowledge,0.0,0.0,0.0
 2026-10-29,Generative media,0.0,1.71429,0.0315
-2026-10-29,Frontend & UI,0.0,1.42857,0.02625
 2026-10-29,Offensive security,0.0,0.0,0.0
 2026-10-29,Unclassified,0.0,0.0,0.0
 2026-10-29,Finance & trading,0.0,0.0,0.0
@@ -7863,9 +7863,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-30,Other AI apps,4.0,3.28571,0.06021
 2026-10-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-10-30,"Media, music & creative",0.0,0.0,0.0
+2026-10-30,Frontend & UI,0.0,1.42857,0.02618
 2026-10-30,RAG & knowledge,0.0,0.0,0.0
 2026-10-30,Generative media,0.0,1.71429,0.03141
-2026-10-30,Frontend & UI,0.0,1.42857,0.02618
 2026-10-30,Offensive security,0.0,0.0,0.0
 2026-10-30,Unclassified,0.0,0.0,0.0
 2026-10-30,Finance & trading,0.0,0.0,0.0
@@ -7889,9 +7889,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-31,Other AI apps,0.0,3.28571,0.05974
 2026-10-31,Mobile & desktop apps,0.0,0.0,0.0
 2026-10-31,"Media, music & creative",0.0,0.0,0.0
+2026-10-31,Frontend & UI,6.0,1.42857,0.02597
 2026-10-31,RAG & knowledge,0.0,0.0,0.0
 2026-10-31,Generative media,0.0,1.14286,0.02078
-2026-10-31,Frontend & UI,6.0,1.42857,0.02597
 2026-10-31,Offensive security,0.0,0.0,0.0
 2026-10-31,Unclassified,0.0,0.0,0.0
 2026-10-31,Finance & trading,0.0,0.0,0.0
@@ -7915,9 +7915,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-01,Other AI apps,0.0,3.28571,0.05974
 2026-11-01,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-01,"Media, music & creative",0.0,0.0,0.0
+2026-11-01,Frontend & UI,6.0,2.28571,0.04156
 2026-11-01,RAG & knowledge,0.0,0.0,0.0
 2026-11-01,Generative media,0.0,1.14286,0.02078
-2026-11-01,Frontend & UI,6.0,2.28571,0.04156
 2026-11-01,Offensive security,0.0,0.0,0.0
 2026-11-01,Unclassified,0.0,0.0,0.0
 2026-11-01,Finance & trading,0.0,0.0,0.0
@@ -7941,9 +7941,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-02,Other AI apps,0.0,3.28571,0.05974
 2026-11-02,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-02,"Media, music & creative",0.0,0.0,0.0
+2026-11-02,Frontend & UI,0.0,1.71429,0.03117
 2026-11-02,RAG & knowledge,0.0,0.0,0.0
 2026-11-02,Generative media,4.0,0.57143,0.01039
-2026-11-02,Frontend & UI,0.0,1.71429,0.03117
 2026-11-02,Offensive security,0.0,0.0,0.0
 2026-11-02,Unclassified,0.0,0.0,0.0
 2026-11-02,Finance & trading,8.0,1.14286,0.02078
@@ -7967,9 +7967,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-03,Other AI apps,2.0,3.57143,0.06494
 2026-11-03,Mobile & desktop apps,1.0,0.14286,0.0026
 2026-11-03,"Media, music & creative",4.0,0.57143,0.01039
+2026-11-03,Frontend & UI,0.0,1.71429,0.03117
 2026-11-03,RAG & knowledge,0.0,0.0,0.0
 2026-11-03,Generative media,0.0,0.57143,0.01039
-2026-11-03,Frontend & UI,0.0,1.71429,0.03117
 2026-11-03,Offensive security,0.0,0.0,0.0
 2026-11-03,Unclassified,0.0,0.0,0.0
 2026-11-03,Finance & trading,0.0,1.14286,0.02078
@@ -7993,9 +7993,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-04,Other AI apps,2.0,2.42857,0.04416
 2026-11-04,Mobile & desktop apps,1.0,0.28571,0.00519
 2026-11-04,"Media, music & creative",4.0,1.14286,0.02078
+2026-11-04,Frontend & UI,0.0,1.71429,0.03117
 2026-11-04,RAG & knowledge,0.0,0.0,0.0
 2026-11-04,Generative media,0.0,0.57143,0.01039
-2026-11-04,Frontend & UI,0.0,1.71429,0.03117
 2026-11-04,Offensive security,0.0,0.0,0.0
 2026-11-04,Unclassified,0.0,0.0,0.0
 2026-11-04,Finance & trading,0.0,1.14286,0.02078
@@ -8019,9 +8019,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-05,Other AI apps,0.0,1.14286,0.02078
 2026-11-05,Mobile & desktop apps,0.0,0.28571,0.00519
 2026-11-05,"Media, music & creative",2.0,1.42857,0.02597
+2026-11-05,Frontend & UI,0.0,1.71429,0.03117
 2026-11-05,RAG & knowledge,0.0,0.0,0.0
 2026-11-05,Generative media,0.0,0.57143,0.01039
-2026-11-05,Frontend & UI,0.0,1.71429,0.03117
 2026-11-05,Offensive security,0.0,0.0,0.0
 2026-11-05,Unclassified,0.0,0.0,0.0
 2026-11-05,Finance & trading,0.0,1.14286,0.02078
@@ -8045,9 +8045,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-06,Other AI apps,7.0,1.57143,0.02857
 2026-11-06,Mobile & desktop apps,0.0,0.28571,0.00519
 2026-11-06,"Media, music & creative",0.0,1.42857,0.02597
+2026-11-06,Frontend & UI,0.0,1.71429,0.03117
 2026-11-06,RAG & knowledge,0.0,0.0,0.0
 2026-11-06,Generative media,0.0,0.57143,0.01039
-2026-11-06,Frontend & UI,0.0,1.71429,0.03117
 2026-11-06,Offensive security,0.0,0.0,0.0
 2026-11-06,Unclassified,0.0,0.0,0.0
 2026-11-06,Finance & trading,0.0,1.14286,0.02078
@@ -8071,9 +8071,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-07,Other AI apps,0.0,1.57143,0.02857
 2026-11-07,Mobile & desktop apps,0.0,0.28571,0.00519
 2026-11-07,"Media, music & creative",0.0,1.42857,0.02597
+2026-11-07,Frontend & UI,9.0,2.14286,0.03896
 2026-11-07,RAG & knowledge,0.0,0.0,0.0
 2026-11-07,Generative media,0.0,0.57143,0.01039
-2026-11-07,Frontend & UI,9.0,2.14286,0.03896
 2026-11-07,Offensive security,0.0,0.0,0.0
 2026-11-07,Unclassified,0.0,0.0,0.0
 2026-11-07,Finance & trading,0.0,1.14286,0.02078
@@ -8097,9 +8097,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-08,Other AI apps,0.0,1.57143,0.02857
 2026-11-08,Mobile & desktop apps,0.0,0.28571,0.00519
 2026-11-08,"Media, music & creative",0.0,1.42857,0.02597
+2026-11-08,Frontend & UI,0.0,1.28571,0.02338
 2026-11-08,RAG & knowledge,0.0,0.0,0.0
 2026-11-08,Generative media,0.0,0.57143,0.01039
-2026-11-08,Frontend & UI,0.0,1.28571,0.02338
 2026-11-08,Offensive security,0.0,0.0,0.0
 2026-11-08,Unclassified,0.0,0.0,0.0
 2026-11-08,Finance & trading,0.0,1.14286,0.02078
@@ -8123,9 +8123,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-09,Other AI apps,0.0,1.57143,0.02865
 2026-11-09,Mobile & desktop apps,2.0,0.57143,0.01042
 2026-11-09,"Media, music & creative",0.0,1.42857,0.02604
+2026-11-09,Frontend & UI,0.0,1.28571,0.02344
 2026-11-09,RAG & knowledge,0.0,0.0,0.0
 2026-11-09,Generative media,0.0,0.0,0.0
-2026-11-09,Frontend & UI,0.0,1.28571,0.02344
 2026-11-09,Offensive security,0.0,0.0,0.0
 2026-11-09,Unclassified,0.0,0.0,0.0
 2026-11-09,Finance & trading,0.0,0.0,0.0
@@ -8149,9 +8149,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-10,Other AI apps,0.0,1.28571,0.02344
 2026-11-10,Mobile & desktop apps,0.0,0.42857,0.00781
 2026-11-10,"Media, music & creative",0.0,0.85714,0.01563
+2026-11-10,Frontend & UI,0.0,1.28571,0.02344
 2026-11-10,RAG & knowledge,0.0,0.0,0.0
 2026-11-10,Generative media,0.0,0.0,0.0
-2026-11-10,Frontend & UI,0.0,1.28571,0.02344
 2026-11-10,Offensive security,0.0,0.0,0.0
 2026-11-10,Unclassified,0.0,0.0,0.0
 2026-11-10,Finance & trading,0.0,0.0,0.0
@@ -8175,9 +8175,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-11,Other AI apps,0.0,1.0,0.01823
 2026-11-11,Mobile & desktop apps,0.0,0.28571,0.00521
 2026-11-11,"Media, music & creative",0.0,0.28571,0.00521
+2026-11-11,Frontend & UI,0.0,1.28571,0.02344
 2026-11-11,RAG & knowledge,0.0,0.0,0.0
 2026-11-11,Generative media,0.0,0.0,0.0
-2026-11-11,Frontend & UI,0.0,1.28571,0.02344
 2026-11-11,Offensive security,0.0,0.0,0.0
 2026-11-11,Unclassified,0.0,0.0,0.0
 2026-11-11,Finance & trading,5.0,0.71429,0.01302
@@ -8201,9 +8201,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-12,Other AI apps,0.0,1.0,0.01823
 2026-11-12,Mobile & desktop apps,0.0,0.28571,0.00521
 2026-11-12,"Media, music & creative",0.0,0.0,0.0
+2026-11-12,Frontend & UI,0.0,1.28571,0.02344
 2026-11-12,RAG & knowledge,0.0,0.0,0.0
 2026-11-12,Generative media,0.0,0.0,0.0
-2026-11-12,Frontend & UI,0.0,1.28571,0.02344
 2026-11-12,Offensive security,0.0,0.0,0.0
 2026-11-12,Unclassified,7.0,1.0,0.01823
 2026-11-12,Finance & trading,4.0,1.28571,0.02344
@@ -8227,9 +8227,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-13,Other AI apps,0.0,0.0,0.0
 2026-11-13,Mobile & desktop apps,0.0,0.28571,0.00521
 2026-11-13,"Media, music & creative",0.0,0.0,0.0
+2026-11-13,Frontend & UI,0.0,1.28571,0.02344
 2026-11-13,RAG & knowledge,0.0,0.0,0.0
 2026-11-13,Generative media,0.0,0.0,0.0
-2026-11-13,Frontend & UI,0.0,1.28571,0.02344
 2026-11-13,Offensive security,0.0,0.0,0.0
 2026-11-13,Unclassified,7.0,2.0,0.03646
 2026-11-13,Finance & trading,6.0,2.14286,0.03906
@@ -8253,9 +8253,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-14,Other AI apps,0.0,0.0,0.0
 2026-11-14,Mobile & desktop apps,0.0,0.28571,0.00521
 2026-11-14,"Media, music & creative",0.0,0.0,0.0
+2026-11-14,Frontend & UI,0.0,0.0,0.0
 2026-11-14,RAG & knowledge,0.0,0.0,0.0
 2026-11-14,Generative media,0.0,0.0,0.0
-2026-11-14,Frontend & UI,0.0,0.0,0.0
 2026-11-14,Offensive security,0.0,0.0,0.0
 2026-11-14,Unclassified,4.0,2.57143,0.04688
 2026-11-14,Finance & trading,6.0,3.0,0.05469
@@ -8279,9 +8279,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-15,Other AI apps,0.0,0.0,0.0
 2026-11-15,Mobile & desktop apps,0.0,0.28571,0.00521
 2026-11-15,"Media, music & creative",0.0,0.0,0.0
+2026-11-15,Frontend & UI,0.0,0.0,0.0
 2026-11-15,RAG & knowledge,0.0,0.0,0.0
 2026-11-15,Generative media,0.0,0.0,0.0
-2026-11-15,Frontend & UI,0.0,0.0,0.0
 2026-11-15,Offensive security,0.0,0.0,0.0
 2026-11-15,Unclassified,0.0,2.57143,0.04688
 2026-11-15,Finance & trading,0.0,3.0,0.05469
@@ -8305,9 +8305,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-16,Other AI apps,0.0,0.0,0.0
 2026-11-16,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-16,"Media, music & creative",0.0,0.0,0.0
+2026-11-16,Frontend & UI,0.0,0.0,0.0
 2026-11-16,RAG & knowledge,0.0,0.0,0.0
 2026-11-16,Generative media,0.0,0.0,0.0
-2026-11-16,Frontend & UI,0.0,0.0,0.0
 2026-11-16,Offensive security,0.0,0.0,0.0
 2026-11-16,Unclassified,0.0,2.57143,0.04675
 2026-11-16,Finance & trading,0.0,3.0,0.05455
@@ -8331,9 +8331,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-17,Other AI apps,0.0,0.0,0.0
 2026-11-17,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-17,"Media, music & creative",0.0,0.0,0.0
+2026-11-17,Frontend & UI,0.0,0.0,0.0
 2026-11-17,RAG & knowledge,0.0,0.0,0.0
 2026-11-17,Generative media,0.0,0.0,0.0
-2026-11-17,Frontend & UI,0.0,0.0,0.0
 2026-11-17,Offensive security,0.0,0.0,0.0
 2026-11-17,Unclassified,0.0,2.57143,0.04675
 2026-11-17,Finance & trading,0.0,3.0,0.05455
@@ -8357,9 +8357,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-18,Other AI apps,0.0,0.0,0.0
 2026-11-18,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-18,"Media, music & creative",0.0,0.0,0.0
+2026-11-18,Frontend & UI,0.0,0.0,0.0
 2026-11-18,RAG & knowledge,0.0,0.0,0.0
 2026-11-18,Generative media,0.0,0.0,0.0
-2026-11-18,Frontend & UI,0.0,0.0,0.0
 2026-11-18,Offensive security,0.0,0.0,0.0
 2026-11-18,Unclassified,0.0,2.57143,0.04675
 2026-11-18,Finance & trading,0.0,2.28571,0.04156
@@ -8383,9 +8383,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-19,Other AI apps,0.0,0.0,0.0
 2026-11-19,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-19,"Media, music & creative",0.0,0.0,0.0
+2026-11-19,Frontend & UI,1.0,0.14286,0.0026
 2026-11-19,RAG & knowledge,0.0,0.0,0.0
 2026-11-19,Generative media,0.0,0.0,0.0
-2026-11-19,Frontend & UI,1.0,0.14286,0.0026
 2026-11-19,Offensive security,0.0,0.0,0.0
 2026-11-19,Unclassified,0.0,1.57143,0.02857
 2026-11-19,Finance & trading,0.0,1.71429,0.03117
@@ -8409,9 +8409,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-20,Other AI apps,0.0,0.0,0.0
 2026-11-20,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-20,"Media, music & creative",0.0,0.0,0.0
+2026-11-20,Frontend & UI,0.0,0.14286,0.0026
 2026-11-20,RAG & knowledge,0.0,0.0,0.0
 2026-11-20,Generative media,0.0,0.0,0.0
-2026-11-20,Frontend & UI,0.0,0.14286,0.0026
 2026-11-20,Offensive security,0.0,0.0,0.0
 2026-11-20,Unclassified,0.0,0.57143,0.01039
 2026-11-20,Finance & trading,0.0,0.85714,0.01558
@@ -8435,9 +8435,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-21,Other AI apps,0.0,0.0,0.0
 2026-11-21,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-21,"Media, music & creative",0.0,0.0,0.0
+2026-11-21,Frontend & UI,0.0,0.14286,0.0026
 2026-11-21,RAG & knowledge,0.0,0.0,0.0
 2026-11-21,Generative media,0.0,0.0,0.0
-2026-11-21,Frontend & UI,0.0,0.14286,0.0026
 2026-11-21,Offensive security,0.0,0.0,0.0
 2026-11-21,Unclassified,0.0,0.0,0.0
 2026-11-21,Finance & trading,0.0,0.0,0.0
@@ -8461,9 +8461,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-22,Other AI apps,0.0,0.0,0.0
 2026-11-22,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-22,"Media, music & creative",0.0,0.0,0.0
+2026-11-22,Frontend & UI,0.0,0.14286,0.0026
 2026-11-22,RAG & knowledge,0.0,0.0,0.0
 2026-11-22,Generative media,0.0,0.0,0.0
-2026-11-22,Frontend & UI,0.0,0.14286,0.0026
 2026-11-22,Offensive security,0.0,0.0,0.0
 2026-11-22,Unclassified,0.0,0.0,0.0
 2026-11-22,Finance & trading,0.0,0.0,0.0
@@ -8487,9 +8487,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-23,Other AI apps,0.0,0.0,0.0
 2026-11-23,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-23,"Media, music & creative",0.0,0.0,0.0
+2026-11-23,Frontend & UI,0.0,0.14286,0.0026
 2026-11-23,RAG & knowledge,0.0,0.0,0.0
 2026-11-23,Generative media,0.0,0.0,0.0
-2026-11-23,Frontend & UI,0.0,0.14286,0.0026
 2026-11-23,Offensive security,0.0,0.0,0.0
 2026-11-23,Unclassified,0.0,0.0,0.0
 2026-11-23,Finance & trading,0.0,0.0,0.0
@@ -8513,9 +8513,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-24,Other AI apps,0.0,0.0,0.0
 2026-11-24,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-24,"Media, music & creative",0.0,0.0,0.0
+2026-11-24,Frontend & UI,0.0,0.14286,0.0026
 2026-11-24,RAG & knowledge,0.0,0.0,0.0
 2026-11-24,Generative media,0.0,0.0,0.0
-2026-11-24,Frontend & UI,0.0,0.14286,0.0026
 2026-11-24,Offensive security,0.0,0.0,0.0
 2026-11-24,Unclassified,0.0,0.0,0.0
 2026-11-24,Finance & trading,0.0,0.0,0.0
@@ -8539,9 +8539,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-25,Other AI apps,0.0,0.0,0.0
 2026-11-25,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-25,"Media, music & creative",0.0,0.0,0.0
+2026-11-25,Frontend & UI,0.0,0.14286,0.0026
 2026-11-25,RAG & knowledge,0.0,0.0,0.0
 2026-11-25,Generative media,0.0,0.0,0.0
-2026-11-25,Frontend & UI,0.0,0.14286,0.0026
 2026-11-25,Offensive security,0.0,0.0,0.0
 2026-11-25,Unclassified,0.0,0.0,0.0
 2026-11-25,Finance & trading,0.0,0.0,0.0
@@ -8565,9 +8565,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-26,Other AI apps,0.0,0.0,0.0
 2026-11-26,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-26,"Media, music & creative",0.0,0.0,0.0
+2026-11-26,Frontend & UI,0.0,0.0,0.0
 2026-11-26,RAG & knowledge,0.0,0.0,0.0
 2026-11-26,Generative media,0.0,0.0,0.0
-2026-11-26,Frontend & UI,0.0,0.0,0.0
 2026-11-26,Offensive security,0.0,0.0,0.0
 2026-11-26,Unclassified,0.0,0.0,0.0
 2026-11-26,Finance & trading,0.0,0.0,0.0
@@ -8591,9 +8591,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-27,Other AI apps,0.0,0.0,0.0
 2026-11-27,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-27,"Media, music & creative",0.0,0.0,0.0
+2026-11-27,Frontend & UI,0.0,0.0,0.0
 2026-11-27,RAG & knowledge,0.0,0.0,0.0
 2026-11-27,Generative media,0.0,0.0,0.0
-2026-11-27,Frontend & UI,0.0,0.0,0.0
 2026-11-27,Offensive security,0.0,0.0,0.0
 2026-11-27,Unclassified,0.0,0.0,0.0
 2026-11-27,Finance & trading,0.0,0.0,0.0
@@ -8617,9 +8617,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-28,Other AI apps,0.0,0.0,0.0
 2026-11-28,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-28,"Media, music & creative",0.0,0.0,0.0
+2026-11-28,Frontend & UI,0.0,0.0,0.0
 2026-11-28,RAG & knowledge,0.0,0.0,0.0
 2026-11-28,Generative media,0.0,0.0,0.0
-2026-11-28,Frontend & UI,0.0,0.0,0.0
 2026-11-28,Offensive security,0.0,0.0,0.0
 2026-11-28,Unclassified,0.0,0.0,0.0
 2026-11-28,Finance & trading,0.0,0.0,0.0
@@ -8643,9 +8643,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-29,Other AI apps,0.0,0.0,0.0
 2026-11-29,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-29,"Media, music & creative",0.0,0.0,0.0
+2026-11-29,Frontend & UI,0.0,0.0,0.0
 2026-11-29,RAG & knowledge,0.0,0.0,0.0
 2026-11-29,Generative media,0.0,0.0,0.0
-2026-11-29,Frontend & UI,0.0,0.0,0.0
 2026-11-29,Offensive security,0.0,0.0,0.0
 2026-11-29,Unclassified,0.0,0.0,0.0
 2026-11-29,Finance & trading,0.0,0.0,0.0
@@ -8669,9 +8669,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-30,Other AI apps,0.0,0.0,0.0
 2026-11-30,Mobile & desktop apps,0.0,0.0,0.0
 2026-11-30,"Media, music & creative",0.0,0.0,0.0
+2026-11-30,Frontend & UI,0.0,0.0,0.0
 2026-11-30,RAG & knowledge,0.0,0.0,0.0
 2026-11-30,Generative media,0.0,0.0,0.0
-2026-11-30,Frontend & UI,0.0,0.0,0.0
 2026-11-30,Offensive security,0.0,0.0,0.0
 2026-11-30,Unclassified,0.0,0.0,0.0
 2026-11-30,Finance & trading,0.0,0.0,0.0
@@ -8695,9 +8695,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-01,Other AI apps,0.0,0.0,0.0
 2026-12-01,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-01,"Media, music & creative",0.0,0.0,0.0
+2026-12-01,Frontend & UI,0.0,0.0,0.0
 2026-12-01,RAG & knowledge,0.0,0.0,0.0
 2026-12-01,Generative media,0.0,0.0,0.0
-2026-12-01,Frontend & UI,0.0,0.0,0.0
 2026-12-01,Offensive security,0.0,0.0,0.0
 2026-12-01,Unclassified,0.0,0.0,0.0
 2026-12-01,Finance & trading,0.0,0.0,0.0
@@ -8721,9 +8721,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-02,Other AI apps,0.0,0.0,0.0
 2026-12-02,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-02,"Media, music & creative",0.0,0.0,0.0
+2026-12-02,Frontend & UI,0.0,0.0,0.0
 2026-12-02,RAG & knowledge,0.0,0.0,0.0
 2026-12-02,Generative media,0.0,0.0,0.0
-2026-12-02,Frontend & UI,0.0,0.0,0.0
 2026-12-02,Offensive security,0.0,0.0,0.0
 2026-12-02,Unclassified,0.0,0.0,0.0
 2026-12-02,Finance & trading,0.0,0.0,0.0
@@ -8747,9 +8747,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-03,Other AI apps,0.0,0.0,0.0
 2026-12-03,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-03,"Media, music & creative",0.0,0.0,0.0
+2026-12-03,Frontend & UI,0.0,0.0,0.0
 2026-12-03,RAG & knowledge,0.0,0.0,0.0
 2026-12-03,Generative media,0.0,0.0,0.0
-2026-12-03,Frontend & UI,0.0,0.0,0.0
 2026-12-03,Offensive security,0.0,0.0,0.0
 2026-12-03,Unclassified,0.0,0.0,0.0
 2026-12-03,Finance & trading,0.0,0.0,0.0
@@ -8773,9 +8773,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-04,Other AI apps,0.0,0.0,0.0
 2026-12-04,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-04,"Media, music & creative",0.0,0.0,0.0
+2026-12-04,Frontend & UI,0.0,0.0,0.0
 2026-12-04,RAG & knowledge,0.0,0.0,0.0
 2026-12-04,Generative media,0.0,0.0,0.0
-2026-12-04,Frontend & UI,0.0,0.0,0.0
 2026-12-04,Offensive security,0.0,0.0,0.0
 2026-12-04,Unclassified,0.0,0.0,0.0
 2026-12-04,Finance & trading,0.0,0.0,0.0
@@ -8799,9 +8799,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-05,Other AI apps,0.0,0.0,0.0
 2026-12-05,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-05,"Media, music & creative",0.0,0.0,0.0
+2026-12-05,Frontend & UI,8.0,1.14286,0.02078
 2026-12-05,RAG & knowledge,0.0,0.0,0.0
 2026-12-05,Generative media,0.0,0.0,0.0
-2026-12-05,Frontend & UI,8.0,1.14286,0.02078
 2026-12-05,Offensive security,0.0,0.0,0.0
 2026-12-05,Unclassified,7.0,1.0,0.01818
 2026-12-05,Finance & trading,9.0,1.28571,0.02338
@@ -8825,9 +8825,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-06,Other AI apps,0.0,0.0,0.0
 2026-12-06,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-06,"Media, music & creative",0.0,0.0,0.0
+2026-12-06,Frontend & UI,2.0,1.42857,0.02597
 2026-12-06,RAG & knowledge,0.0,0.0,0.0
 2026-12-06,Generative media,8.0,1.14286,0.02078
-2026-12-06,Frontend & UI,2.0,1.42857,0.02597
 2026-12-06,Offensive security,0.0,0.0,0.0
 2026-12-06,Unclassified,0.0,1.0,0.01818
 2026-12-06,Finance & trading,6.0,2.14286,0.03896
@@ -8851,9 +8851,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-07,Other AI apps,0.0,0.0,0.0
 2026-12-07,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-07,"Media, music & creative",0.0,0.0,0.0
+2026-12-07,Frontend & UI,1.0,1.57143,0.02857
 2026-12-07,RAG & knowledge,0.0,0.0,0.0
 2026-12-07,Generative media,2.0,1.42857,0.02597
-2026-12-07,Frontend & UI,1.0,1.57143,0.02857
 2026-12-07,Offensive security,0.0,0.0,0.0
 2026-12-07,Unclassified,8.0,2.14286,0.03896
 2026-12-07,Finance & trading,9.0,3.42857,0.06234
@@ -8877,9 +8877,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-08,Other AI apps,0.0,0.0,0.0
 2026-12-08,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-08,"Media, music & creative",0.0,0.0,0.0
+2026-12-08,Frontend & UI,7.0,2.57143,0.04675
 2026-12-08,RAG & knowledge,0.0,0.0,0.0
 2026-12-08,Generative media,3.0,1.85714,0.03377
-2026-12-08,Frontend & UI,7.0,2.57143,0.04675
 2026-12-08,Offensive security,0.0,0.0,0.0
 2026-12-08,Unclassified,0.0,2.14286,0.03896
 2026-12-08,Finance & trading,8.0,4.57143,0.08312
@@ -8903,9 +8903,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-09,Other AI apps,0.0,0.0,0.0
 2026-12-09,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-09,"Media, music & creative",0.0,0.0,0.0
+2026-12-09,Frontend & UI,3.0,3.0,0.05455
 2026-12-09,RAG & knowledge,0.0,0.0,0.0
 2026-12-09,Generative media,0.0,1.85714,0.03377
-2026-12-09,Frontend & UI,3.0,3.0,0.05455
 2026-12-09,Offensive security,0.0,0.0,0.0
 2026-12-09,Unclassified,0.0,2.14286,0.03896
 2026-12-09,Finance & trading,0.0,4.57143,0.08312
@@ -8929,9 +8929,9 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-10,Other AI apps,0.0,0.0,0.0
 2026-12-10,Mobile & desktop apps,0.0,0.0,0.0
 2026-12-10,"Media, music & creative",0.0,0.0,0.0
+2026-12-10,Frontend & UI,0.0,3.0,0.05455
 2026-12-10,RAG & knowledge,0.0,0.0,0.0
 2026-12-10,Generative media,8.0,3.0,0.05455
-2026-12-10,Frontend & UI,0.0,3.0,0.05455
 2026-12-10,Offensive security,0.0,0.0,0.0
 2026-12-10,Unclassified,0.0,2.14286,0.03896
 2026-12-10,Finance & trading,0.0,4.57143,0.08312
@@ -8943,3 +8943,29 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-10,Backend & web platforms,0.0,0.0,0.0
 2026-12-10,Science & research,0.0,0.0,0.0
 2026-12-10,Games & emulation,0.0,0.0,0.0
+2026-12-11,Agent skills & prompts,7.0,6.42857,0.11688
+2026-12-11,Agents & orchestration,21.0,9.71429,0.17662
+2026-12-11,AI coding tools,8.0,5.14286,0.09351
+2026-12-11,LLMs & inference,9.0,11.71429,0.21299
+2026-12-11,MCP & tool use,0.0,2.14286,0.03896
+2026-12-11,"CLI, editors & dev workflow",0.0,0.14286,0.0026
+2026-12-11,"Infra, cloud & self-hosting",0.0,0.85714,0.01558
+2026-12-11,"Courses, books & guides",4.0,2.0,0.03636
+2026-12-11,"Systems, networking & hardware",0.0,0.0,0.0
+2026-12-11,Other AI apps,1.0,0.14286,0.0026
+2026-12-11,Mobile & desktop apps,0.0,0.0,0.0
+2026-12-11,"Media, music & creative",0.0,0.0,0.0
+2026-12-11,Frontend & UI,5.0,3.71429,0.06753
+2026-12-11,RAG & knowledge,0.0,0.0,0.0
+2026-12-11,Generative media,0.0,3.0,0.05455
+2026-12-11,Offensive security,0.0,0.0,0.0
+2026-12-11,Unclassified,0.0,2.14286,0.03896
+2026-12-11,Finance & trading,0.0,4.57143,0.08312
+2026-12-11,ML research & training,0.0,0.0,0.0
+2026-12-11,Data & databases,0.0,0.28571,0.00519
+2026-12-11,Productivity & communication,0.0,0.0,0.0
+2026-12-11,Privacy & defensive security,0.0,0.0,0.0
+2026-12-11,Package & build tools,0.0,3.0,0.05455
+2026-12-11,Backend & web platforms,0.0,0.0,0.0
+2026-12-11,Science & research,0.0,0.0,0.0
+2026-12-11,Games & emulation,0.0,0.0,0.0
