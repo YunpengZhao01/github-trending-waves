@@ -1,9 +1,9 @@
 {
   "trendwaves_version": "0.1.0",
   "source": "https://github.com/antonkomarev/github-trending-archive",
-  "generated_at": "2026-12-13T21:42:15+00:00",
+  "generated_at": "2026-12-15T01:50:45+00:00",
   "start": "2026-01-01",
-  "end": "2026-12-12",
+  "end": "2026-12-14",
   "top_n": 10,
   "scoring": "linear",
   "smooth_days": 7,
@@ -11,21 +11,21 @@
   "wave_min_days": 5,
   "momentum_recent_days": 14,
   "momentum_prior_days": 56,
-  "requested_dates": 346,
-  "found_dates": 346,
+  "requested_dates": 348,
+  "found_dates": 348,
   "missing_dates": [],
   "request_errors": {},
-  "ranking_records": 3371,
-  "unique_repositories": 930,
-  "repositories_with_metadata": 925,
+  "ranking_records": 3391,
+  "unique_repositories": 933,
+  "repositories_with_metadata": 928,
   "classification_methods": {
     "override": 19,
-    "metadata": 869,
+    "metadata": 871,
     "name_only": 4,
-    "unclassified": 38
+    "unclassified": 39
   },
-  "unclassified_repositories": 38,
-  "unclassified_point_share": 0.0162,
+  "unclassified_repositories": 39,
+  "unclassified_point_share": 0.0164,
   "waves_detected": {
     "topic": 44,
     "subtopic": 113
