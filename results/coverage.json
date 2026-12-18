@@ -1,9 +1,9 @@
 {
   "trendwaves_version": "0.1.0",
   "source": "https://github.com/antonkomarev/github-trending-archive",
-  "generated_at": "2026-12-17T13:09:45+00:00",
+  "generated_at": "2026-12-18T12:50:07+00:00",
   "start": "2026-01-01",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "top_n": 10,
   "scoring": "linear",
   "smooth_days": 7,
@@ -11,23 +11,23 @@
   "wave_min_days": 5,
   "momentum_recent_days": 14,
   "momentum_prior_days": 56,
-  "requested_dates": 350,
-  "found_dates": 350,
+  "requested_dates": 351,
+  "found_dates": 351,
   "missing_dates": [],
   "request_errors": {},
-  "ranking_records": 3411,
-  "unique_repositories": 936,
-  "repositories_with_metadata": 931,
+  "ranking_records": 3421,
+  "unique_repositories": 938,
+  "repositories_with_metadata": 933,
   "classification_methods": {
     "override": 19,
-    "metadata": 874,
+    "metadata": 876,
     "name_only": 4,
     "unclassified": 39
   },
   "unclassified_repositories": 39,
   "unclassified_point_share": 0.0163,
   "waves_detected": {
-    "topic": 44,
+    "topic": 45,
     "subtopic": 114
   },
   "caution": "Labels use each repository's current GitHub metadata, not a point-in-time snapshot."
