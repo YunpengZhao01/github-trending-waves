@@ -9255,3 +9255,29 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-22,Backend & web platforms,0.0,1.71429,0.03117
 2026-12-22,Science & research,0.0,0.42857,0.00779
 2026-12-22,Games & emulation,0.0,1.42857,0.02597
+2026-12-23,Agent skills & prompts,6.0,11.42857,0.20779
+2026-12-23,Agents & orchestration,7.0,3.71429,0.06753
+2026-12-23,AI coding tools,7.0,10.42857,0.18961
+2026-12-23,LLMs & inference,12.0,7.28571,0.13247
+2026-12-23,MCP & tool use,10.0,3.85714,0.07013
+2026-12-23,"CLI, editors & dev workflow",0.0,1.14286,0.02078
+2026-12-23,"Infra, cloud & self-hosting",0.0,0.42857,0.00779
+2026-12-23,"Systems, networking & hardware",0.0,0.0,0.0
+2026-12-23,"Courses, books & guides",0.0,0.0,0.0
+2026-12-23,Other AI apps,0.0,0.28571,0.00519
+2026-12-23,Mobile & desktop apps,0.0,0.0,0.0
+2026-12-23,Frontend & UI,0.0,0.0,0.0
+2026-12-23,"Media, music & creative",0.0,0.0,0.0
+2026-12-23,Generative media,0.0,0.85714,0.01558
+2026-12-23,RAG & knowledge,0.0,0.0,0.0
+2026-12-23,Offensive security,1.0,1.57143,0.02857
+2026-12-23,Unclassified,9.0,5.28571,0.0961
+2026-12-23,Finance & trading,0.0,0.0,0.0
+2026-12-23,ML research & training,0.0,2.0,0.03636
+2026-12-23,Data & databases,0.0,1.57143,0.02857
+2026-12-23,Productivity & communication,0.0,2.14286,0.03896
+2026-12-23,Privacy & defensive security,0.0,0.0,0.0
+2026-12-23,Package & build tools,0.0,0.0,0.0
+2026-12-23,Backend & web platforms,0.0,1.71429,0.03117
+2026-12-23,Science & research,3.0,0.85714,0.01558
+2026-12-23,Games & emulation,0.0,0.42857,0.00779
