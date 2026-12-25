@@ -14,8 +14,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-01,"Media, music & creative",10.0,10.0,0.18182
 2026-01-01,Generative media,2.0,2.0,0.03636
 2026-01-01,RAG & knowledge,0.0,0.0,0.0
-2026-01-01,Offensive security,0.0,0.0,0.0
 2026-01-01,Unclassified,0.0,0.0,0.0
+2026-01-01,Offensive security,0.0,0.0,0.0
 2026-01-01,Finance & trading,0.0,0.0,0.0
 2026-01-01,ML research & training,0.0,0.0,0.0
 2026-01-01,Data & databases,0.0,0.0,0.0
@@ -40,8 +40,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-02,"Media, music & creative",6.0,8.0,0.14545
 2026-01-02,Generative media,0.0,1.0,0.01818
 2026-01-02,RAG & knowledge,1.0,0.5,0.00909
-2026-01-02,Offensive security,0.0,0.0,0.0
 2026-01-02,Unclassified,0.0,0.0,0.0
+2026-01-02,Offensive security,0.0,0.0,0.0
 2026-01-02,Finance & trading,0.0,0.0,0.0
 2026-01-02,ML research & training,0.0,0.0,0.0
 2026-01-02,Data & databases,0.0,0.0,0.0
@@ -66,8 +66,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-03,"Media, music & creative",0.0,5.33333,0.09756
 2026-01-03,Generative media,3.0,1.66667,0.03049
 2026-01-03,RAG & knowledge,0.0,0.33333,0.0061
-2026-01-03,Offensive security,0.0,0.0,0.0
 2026-01-03,Unclassified,0.0,0.0,0.0
+2026-01-03,Offensive security,0.0,0.0,0.0
 2026-01-03,Finance & trading,0.0,0.0,0.0
 2026-01-03,ML research & training,0.0,0.0,0.0
 2026-01-03,Data & databases,0.0,0.0,0.0
@@ -92,8 +92,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-04,"Media, music & creative",3.0,4.75,0.08796
 2026-01-04,Generative media,0.0,1.25,0.02315
 2026-01-04,RAG & knowledge,8.0,2.25,0.04167
-2026-01-04,Offensive security,0.0,0.0,0.0
 2026-01-04,Unclassified,0.0,0.0,0.0
+2026-01-04,Offensive security,0.0,0.0,0.0
 2026-01-04,Finance & trading,5.0,1.25,0.02315
 2026-01-04,ML research & training,0.0,0.0,0.0
 2026-01-04,Data & databases,0.0,0.0,0.0
@@ -118,8 +118,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-05,"Media, music & creative",0.0,3.8,0.07011
 2026-01-05,Generative media,0.0,1.0,0.01845
 2026-01-05,RAG & knowledge,0.0,1.8,0.03321
-2026-01-05,Offensive security,0.0,0.0,0.0
 2026-01-05,Unclassified,1.0,0.2,0.00369
+2026-01-05,Offensive security,0.0,0.0,0.0
 2026-01-05,Finance & trading,0.0,1.0,0.01845
 2026-01-05,ML research & training,0.0,0.0,0.0
 2026-01-05,Data & databases,0.0,0.0,0.0
@@ -144,8 +144,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-06,"Media, music & creative",0.0,3.16667,0.05828
 2026-01-06,Generative media,0.0,0.83333,0.01534
 2026-01-06,RAG & knowledge,0.0,1.5,0.02761
-2026-01-06,Offensive security,0.0,0.0,0.0
 2026-01-06,Unclassified,5.0,1.0,0.0184
+2026-01-06,Offensive security,0.0,0.0,0.0
 2026-01-06,Finance & trading,0.0,0.83333,0.01534
 2026-01-06,ML research & training,0.0,0.0,0.0
 2026-01-06,Data & databases,0.0,0.0,0.0
@@ -170,8 +170,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-07,"Media, music & creative",0.0,2.71429,0.04987
 2026-01-07,Generative media,0.0,0.71429,0.01312
 2026-01-07,RAG & knowledge,2.0,1.57143,0.02887
-2026-01-07,Offensive security,9.0,1.28571,0.02362
 2026-01-07,Unclassified,0.0,0.85714,0.01575
+2026-01-07,Offensive security,9.0,1.28571,0.02362
 2026-01-07,Finance & trading,0.0,0.71429,0.01312
 2026-01-07,ML research & training,0.0,0.0,0.0
 2026-01-07,Data & databases,0.0,0.0,0.0
@@ -196,8 +196,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-08,"Media, music & creative",0.0,1.28571,0.02362
 2026-01-08,Generative media,2.0,0.71429,0.01312
 2026-01-08,RAG & knowledge,0.0,1.57143,0.02887
-2026-01-08,Offensive security,8.0,2.42857,0.04462
 2026-01-08,Unclassified,0.0,0.85714,0.01575
+2026-01-08,Offensive security,8.0,2.42857,0.04462
 2026-01-08,Finance & trading,0.0,0.71429,0.01312
 2026-01-08,ML research & training,0.0,0.0,0.0
 2026-01-08,Data & databases,0.0,0.0,0.0
@@ -222,8 +222,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-09,"Media, music & creative",0.0,0.42857,0.00787
 2026-01-09,Generative media,0.0,0.71429,0.01312
 2026-01-09,RAG & knowledge,0.0,1.42857,0.02625
-2026-01-09,Offensive security,2.0,2.71429,0.04987
 2026-01-09,Unclassified,0.0,0.85714,0.01575
+2026-01-09,Offensive security,2.0,2.71429,0.04987
 2026-01-09,Finance & trading,0.0,0.71429,0.01312
 2026-01-09,ML research & training,0.0,0.0,0.0
 2026-01-09,Data & databases,0.0,0.0,0.0
@@ -248,8 +248,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-10,"Media, music & creative",0.0,0.42857,0.00785
 2026-01-10,Generative media,0.0,0.28571,0.00524
 2026-01-10,RAG & knowledge,0.0,1.42857,0.02618
-2026-01-10,Offensive security,0.0,2.71429,0.04974
 2026-01-10,Unclassified,0.0,0.85714,0.01571
+2026-01-10,Offensive security,0.0,2.71429,0.04974
 2026-01-10,Finance & trading,0.0,0.71429,0.01309
 2026-01-10,ML research & training,0.0,0.0,0.0
 2026-01-10,Data & databases,0.0,0.0,0.0
@@ -274,8 +274,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-11,"Media, music & creative",0.0,0.0,0.0
 2026-01-11,Generative media,0.0,0.28571,0.00519
 2026-01-11,RAG & knowledge,0.0,0.28571,0.00519
-2026-01-11,Offensive security,0.0,2.71429,0.04935
 2026-01-11,Unclassified,0.0,0.85714,0.01558
+2026-01-11,Offensive security,0.0,2.71429,0.04935
 2026-01-11,Finance & trading,0.0,0.0,0.0
 2026-01-11,ML research & training,0.0,0.0,0.0
 2026-01-11,Data & databases,0.0,0.0,0.0
@@ -300,8 +300,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-12,"Media, music & creative",0.0,0.0,0.0
 2026-01-12,Generative media,0.0,0.28571,0.00519
 2026-01-12,RAG & knowledge,0.0,0.28571,0.00519
-2026-01-12,Offensive security,0.0,2.71429,0.04935
 2026-01-12,Unclassified,0.0,0.71429,0.01299
+2026-01-12,Offensive security,0.0,2.71429,0.04935
 2026-01-12,Finance & trading,0.0,0.0,0.0
 2026-01-12,ML research & training,0.0,0.0,0.0
 2026-01-12,Data & databases,0.0,0.0,0.0
@@ -326,8 +326,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-13,"Media, music & creative",6.0,0.85714,0.01558
 2026-01-13,Generative media,0.0,0.28571,0.00519
 2026-01-13,RAG & knowledge,0.0,0.28571,0.00519
-2026-01-13,Offensive security,0.0,2.71429,0.04935
 2026-01-13,Unclassified,0.0,0.0,0.0
+2026-01-13,Offensive security,0.0,2.71429,0.04935
 2026-01-13,Finance & trading,0.0,0.0,0.0
 2026-01-13,ML research & training,0.0,0.0,0.0
 2026-01-13,Data & databases,9.0,1.28571,0.02338
@@ -352,8 +352,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-14,"Media, music & creative",0.0,0.85714,0.01562
 2026-01-14,Generative media,5.0,1.0,0.01823
 2026-01-14,RAG & knowledge,0.0,0.0,0.0
-2026-01-14,Offensive security,0.0,1.42857,0.02604
 2026-01-14,Unclassified,0.0,0.0,0.0
+2026-01-14,Offensive security,0.0,1.42857,0.02604
 2026-01-14,Finance & trading,0.0,0.0,0.0
 2026-01-14,ML research & training,8.0,1.14286,0.02083
 2026-01-14,Data & databases,0.0,1.28571,0.02344
@@ -378,8 +378,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-15,"Media, music & creative",0.0,0.85714,0.01587
 2026-01-15,Generative media,0.0,0.71429,0.01323
 2026-01-15,RAG & knowledge,0.0,0.0,0.0
-2026-01-15,Offensive security,0.0,0.28571,0.00529
 2026-01-15,Unclassified,0.0,0.0,0.0
+2026-01-15,Offensive security,0.0,0.28571,0.00529
 2026-01-15,Finance & trading,0.0,0.0,0.0
 2026-01-15,ML research & training,0.0,1.14286,0.02116
 2026-01-15,Data & databases,0.0,1.28571,0.02381
@@ -404,8 +404,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-16,"Media, music & creative",3.0,1.28571,0.02381
 2026-01-16,Generative media,0.0,0.71429,0.01323
 2026-01-16,RAG & knowledge,0.0,0.0,0.0
-2026-01-16,Offensive security,0.0,0.0,0.0
 2026-01-16,Unclassified,0.0,0.0,0.0
+2026-01-16,Offensive security,0.0,0.0,0.0
 2026-01-16,Finance & trading,0.0,0.0,0.0
 2026-01-16,ML research & training,14.0,3.14286,0.0582
 2026-01-16,Data & databases,0.0,1.28571,0.02381
@@ -430,8 +430,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-17,"Media, music & creative",0.0,1.28571,0.02387
 2026-01-17,Generative media,7.0,1.71429,0.03183
 2026-01-17,RAG & knowledge,0.0,0.0,0.0
-2026-01-17,Offensive security,0.0,0.0,0.0
 2026-01-17,Unclassified,0.0,0.0,0.0
+2026-01-17,Offensive security,0.0,0.0,0.0
 2026-01-17,Finance & trading,0.0,0.0,0.0
 2026-01-17,ML research & training,5.0,3.85714,0.07162
 2026-01-17,Data & databases,0.0,1.28571,0.02387
@@ -456,8 +456,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-18,"Media, music & creative",0.0,1.28571,0.02486
 2026-01-18,Generative media,0.0,1.71429,0.03315
 2026-01-18,RAG & knowledge,0.0,0.0,0.0
-2026-01-18,Offensive security,0.0,0.0,0.0
 2026-01-18,Unclassified,0.0,0.0,0.0
+2026-01-18,Offensive security,0.0,0.0,0.0
 2026-01-18,Finance & trading,0.0,0.0,0.0
 2026-01-18,ML research & training,0.0,3.85714,0.07459
 2026-01-18,Data & databases,0.0,1.28571,0.02486
@@ -482,8 +482,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-19,"Media, music & creative",4.0,1.85714,0.03601
 2026-01-19,Generative media,6.0,2.57143,0.04986
 2026-01-19,RAG & knowledge,5.0,0.71429,0.01385
-2026-01-19,Offensive security,0.0,0.0,0.0
 2026-01-19,Unclassified,3.0,0.42857,0.00831
+2026-01-19,Offensive security,0.0,0.0,0.0
 2026-01-19,Finance & trading,8.0,1.14286,0.02216
 2026-01-19,ML research & training,0.0,3.85714,0.07479
 2026-01-19,Data & databases,0.0,1.28571,0.02493
@@ -508,8 +508,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-20,"Media, music & creative",0.0,1.0,0.01955
 2026-01-20,Generative media,10.0,4.0,0.07821
 2026-01-20,RAG & knowledge,4.0,1.28571,0.02514
-2026-01-20,Offensive security,0.0,0.0,0.0
 2026-01-20,Unclassified,0.0,0.42857,0.00838
+2026-01-20,Offensive security,0.0,0.0,0.0
 2026-01-20,Finance & trading,6.0,2.0,0.03911
 2026-01-20,ML research & training,0.0,3.85714,0.07542
 2026-01-20,Data & databases,0.0,0.0,0.0
@@ -534,8 +534,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-21,"Media, music & creative",7.0,2.0,0.03966
 2026-01-21,Generative media,0.0,3.28571,0.06516
 2026-01-21,RAG & knowledge,0.0,1.28571,0.0255
-2026-01-21,Offensive security,0.0,0.0,0.0
 2026-01-21,Unclassified,5.0,1.14286,0.02266
+2026-01-21,Offensive security,0.0,0.0,0.0
 2026-01-21,Finance & trading,0.0,2.0,0.03966
 2026-01-21,ML research & training,0.0,2.71429,0.05382
 2026-01-21,Data & databases,0.0,0.0,0.0
@@ -560,8 +560,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-22,"Media, music & creative",0.0,2.0,0.03933
 2026-01-22,Generative media,0.0,3.28571,0.06461
 2026-01-22,RAG & knowledge,5.0,2.0,0.03933
-2026-01-22,Offensive security,0.0,0.0,0.0
 2026-01-22,Unclassified,3.0,1.57143,0.0309
+2026-01-22,Offensive security,0.0,0.0,0.0
 2026-01-22,Finance & trading,0.0,2.0,0.03933
 2026-01-22,ML research & training,0.0,2.71429,0.05337
 2026-01-22,Data & databases,0.0,0.0,0.0
@@ -586,8 +586,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-23,"Media, music & creative",1.0,1.71429,0.03371
 2026-01-23,Generative media,0.0,3.28571,0.06461
 2026-01-23,RAG & knowledge,0.0,2.0,0.03933
-2026-01-23,Offensive security,0.0,0.0,0.0
 2026-01-23,Unclassified,0.0,1.57143,0.0309
+2026-01-23,Offensive security,0.0,0.0,0.0
 2026-01-23,Finance & trading,0.0,2.0,0.03933
 2026-01-23,ML research & training,0.0,0.71429,0.01404
 2026-01-23,Data & databases,0.0,0.0,0.0
@@ -612,8 +612,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-24,"Media, music & creative",0.0,1.71429,0.03361
 2026-01-24,Generative media,0.0,2.28571,0.04482
 2026-01-24,RAG & knowledge,0.0,2.0,0.03922
-2026-01-24,Offensive security,0.0,0.0,0.0
 2026-01-24,Unclassified,0.0,1.57143,0.03081
+2026-01-24,Offensive security,0.0,0.0,0.0
 2026-01-24,Finance & trading,0.0,2.0,0.03922
 2026-01-24,ML research & training,0.0,0.0,0.0
 2026-01-24,Data & databases,0.0,0.0,0.0
@@ -638,8 +638,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-25,"Media, music & creative",2.0,2.0,0.03763
 2026-01-25,Generative media,5.0,3.0,0.05645
 2026-01-25,RAG & knowledge,9.0,3.28571,0.06183
-2026-01-25,Offensive security,0.0,0.0,0.0
 2026-01-25,Unclassified,0.0,1.57143,0.02957
+2026-01-25,Offensive security,0.0,0.0,0.0
 2026-01-25,Finance & trading,0.0,2.0,0.03763
 2026-01-25,ML research & training,0.0,0.0,0.0
 2026-01-25,Data & databases,0.0,0.0,0.0
@@ -664,8 +664,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-26,"Media, music & creative",7.0,2.42857,0.0457
 2026-01-26,Generative media,10.0,3.57143,0.0672
 2026-01-26,RAG & knowledge,9.0,3.85714,0.07258
-2026-01-26,Offensive security,0.0,0.0,0.0
 2026-01-26,Unclassified,2.0,1.42857,0.02688
+2026-01-26,Offensive security,0.0,0.0,0.0
 2026-01-26,Finance & trading,0.0,0.85714,0.01613
 2026-01-26,ML research & training,0.0,0.0,0.0
 2026-01-26,Data & databases,0.0,0.0,0.0
@@ -690,8 +690,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-27,"Media, music & creative",0.0,2.42857,0.0457
 2026-01-27,Generative media,10.0,3.57143,0.0672
 2026-01-27,RAG & knowledge,9.0,4.57143,0.08602
-2026-01-27,Offensive security,0.0,0.0,0.0
 2026-01-27,Unclassified,0.0,1.42857,0.02688
+2026-01-27,Offensive security,0.0,0.0,0.0
 2026-01-27,Finance & trading,0.0,0.0,0.0
 2026-01-27,ML research & training,4.0,0.57143,0.01075
 2026-01-27,Data & databases,0.0,0.0,0.0
@@ -716,8 +716,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-28,"Media, music & creative",0.0,1.42857,0.02717
 2026-01-28,Generative media,8.0,4.71429,0.08967
 2026-01-28,RAG & knowledge,0.0,4.57143,0.08696
-2026-01-28,Offensive security,0.0,0.0,0.0
 2026-01-28,Unclassified,0.0,0.71429,0.01359
+2026-01-28,Offensive security,0.0,0.0,0.0
 2026-01-28,Finance & trading,0.0,0.0,0.0
 2026-01-28,ML research & training,0.0,0.57143,0.01087
 2026-01-28,Data & databases,0.0,0.0,0.0
@@ -742,8 +742,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-29,"Media, music & creative",0.0,1.42857,0.02695
 2026-01-29,Generative media,0.0,4.71429,0.08895
 2026-01-29,RAG & knowledge,0.0,3.85714,0.07278
-2026-01-29,Offensive security,0.0,0.0,0.0
 2026-01-29,Unclassified,0.0,0.28571,0.00539
+2026-01-29,Offensive security,0.0,0.0,0.0
 2026-01-29,Finance & trading,0.0,0.0,0.0
 2026-01-29,ML research & training,0.0,0.57143,0.01078
 2026-01-29,Data & databases,0.0,0.0,0.0
@@ -768,8 +768,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-30,"Media, music & creative",0.0,1.28571,0.02426
 2026-01-30,Generative media,0.0,4.71429,0.08895
 2026-01-30,RAG & knowledge,0.0,3.85714,0.07278
-2026-01-30,Offensive security,0.0,0.0,0.0
 2026-01-30,Unclassified,0.0,0.28571,0.00539
+2026-01-30,Offensive security,0.0,0.0,0.0
 2026-01-30,Finance & trading,0.0,0.0,0.0
 2026-01-30,ML research & training,0.0,0.57143,0.01078
 2026-01-30,Data & databases,0.0,0.0,0.0
@@ -794,8 +794,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-01-31,"Media, music & creative",0.0,1.28571,0.02426
 2026-01-31,Generative media,0.0,4.71429,0.08895
 2026-01-31,RAG & knowledge,0.0,3.85714,0.07278
-2026-01-31,Offensive security,0.0,0.0,0.0
 2026-01-31,Unclassified,0.0,0.28571,0.00539
+2026-01-31,Offensive security,0.0,0.0,0.0
 2026-01-31,Finance & trading,0.0,0.0,0.0
 2026-01-31,ML research & training,0.0,0.57143,0.01078
 2026-01-31,Data & databases,0.0,0.0,0.0
@@ -820,8 +820,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-01,"Media, music & creative",0.0,1.0,0.01887
 2026-02-01,Generative media,0.0,4.0,0.07547
 2026-02-01,RAG & knowledge,7.0,3.57143,0.06739
-2026-02-01,Offensive security,0.0,0.0,0.0
 2026-02-01,Unclassified,0.0,0.28571,0.00539
+2026-02-01,Offensive security,0.0,0.0,0.0
 2026-02-01,Finance & trading,0.0,0.0,0.0
 2026-02-01,ML research & training,0.0,0.57143,0.01078
 2026-02-01,Data & databases,0.0,0.0,0.0
@@ -846,8 +846,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-02,"Media, music & creative",0.0,0.0,0.0
 2026-02-02,Generative media,0.0,2.57143,0.04839
 2026-02-02,RAG & knowledge,0.0,2.28571,0.04301
-2026-02-02,Offensive security,0.0,0.0,0.0
 2026-02-02,Unclassified,0.0,0.0,0.0
+2026-02-02,Offensive security,0.0,0.0,0.0
 2026-02-02,Finance & trading,0.0,0.0,0.0
 2026-02-02,ML research & training,0.0,0.57143,0.01075
 2026-02-02,Data & databases,0.0,0.0,0.0
@@ -872,8 +872,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-03,"Media, music & creative",0.0,0.0,0.0
 2026-02-03,Generative media,0.0,1.14286,0.02133
 2026-02-03,RAG & knowledge,2.0,1.28571,0.024
-2026-02-03,Offensive security,0.0,0.0,0.0
 2026-02-03,Unclassified,0.0,0.0,0.0
+2026-02-03,Offensive security,0.0,0.0,0.0
 2026-02-03,Finance & trading,0.0,0.0,0.0
 2026-02-03,ML research & training,0.0,0.0,0.0
 2026-02-03,Data & databases,0.0,0.0,0.0
@@ -898,8 +898,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-04,"Media, music & creative",0.0,0.0,0.0
 2026-02-04,Generative media,0.0,0.0,0.0
 2026-02-04,RAG & knowledge,0.0,1.28571,0.02338
-2026-02-04,Offensive security,0.0,0.0,0.0
 2026-02-04,Unclassified,0.0,0.0,0.0
+2026-02-04,Offensive security,0.0,0.0,0.0
 2026-02-04,Finance & trading,0.0,0.0,0.0
 2026-02-04,ML research & training,0.0,0.0,0.0
 2026-02-04,Data & databases,0.0,0.0,0.0
@@ -924,8 +924,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-05,"Media, music & creative",0.0,0.0,0.0
 2026-02-05,Generative media,0.0,0.0,0.0
 2026-02-05,RAG & knowledge,0.0,1.28571,0.02338
-2026-02-05,Offensive security,0.0,0.0,0.0
 2026-02-05,Unclassified,5.0,0.71429,0.01299
+2026-02-05,Offensive security,0.0,0.0,0.0
 2026-02-05,Finance & trading,0.0,0.0,0.0
 2026-02-05,ML research & training,0.0,0.0,0.0
 2026-02-05,Data & databases,0.0,0.0,0.0
@@ -950,8 +950,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-06,"Media, music & creative",0.0,0.0,0.0
 2026-02-06,Generative media,0.0,0.0,0.0
 2026-02-06,RAG & knowledge,0.0,1.28571,0.02338
-2026-02-06,Offensive security,4.0,0.57143,0.01039
 2026-02-06,Unclassified,0.0,0.71429,0.01299
+2026-02-06,Offensive security,4.0,0.57143,0.01039
 2026-02-06,Finance & trading,0.0,0.0,0.0
 2026-02-06,ML research & training,0.0,0.0,0.0
 2026-02-06,Data & databases,0.0,0.0,0.0
@@ -976,8 +976,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-07,"Media, music & creative",4.0,0.57143,0.01047
 2026-02-07,Generative media,0.0,0.0,0.0
 2026-02-07,RAG & knowledge,0.0,1.28571,0.02356
-2026-02-07,Offensive security,6.0,1.42857,0.02618
 2026-02-07,Unclassified,7.0,1.71429,0.03141
+2026-02-07,Offensive security,6.0,1.42857,0.02618
 2026-02-07,Finance & trading,0.0,0.0,0.0
 2026-02-07,ML research & training,0.0,0.0,0.0
 2026-02-07,Data & databases,3.0,0.42857,0.00785
@@ -1002,8 +1002,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-08,"Media, music & creative",0.0,0.57143,0.01047
 2026-02-08,Generative media,0.0,0.0,0.0
 2026-02-08,RAG & knowledge,0.0,0.28571,0.00524
-2026-02-08,Offensive security,14.0,3.42857,0.06283
 2026-02-08,Unclassified,5.0,2.42857,0.0445
+2026-02-08,Offensive security,14.0,3.42857,0.06283
 2026-02-08,Finance & trading,0.0,0.0,0.0
 2026-02-08,ML research & training,0.0,0.0,0.0
 2026-02-08,Data & databases,0.0,0.42857,0.00785
@@ -1028,8 +1028,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-09,"Media, music & creative",0.0,0.57143,0.01047
 2026-02-09,Generative media,0.0,0.0,0.0
 2026-02-09,RAG & knowledge,0.0,0.28571,0.00524
-2026-02-09,Offensive security,10.0,4.85714,0.08901
 2026-02-09,Unclassified,5.0,3.14286,0.05759
+2026-02-09,Offensive security,10.0,4.85714,0.08901
 2026-02-09,Finance & trading,0.0,0.0,0.0
 2026-02-09,ML research & training,0.0,0.0,0.0
 2026-02-09,Data & databases,0.0,0.42857,0.00785
@@ -1054,8 +1054,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-10,"Media, music & creative",0.0,0.57143,0.01047
 2026-02-10,Generative media,0.0,0.0,0.0
 2026-02-10,RAG & knowledge,0.0,0.0,0.0
-2026-02-10,Offensive security,10.0,6.28571,0.11518
 2026-02-10,Unclassified,0.0,3.14286,0.05759
+2026-02-10,Offensive security,10.0,6.28571,0.11518
 2026-02-10,Finance & trading,0.0,0.0,0.0
 2026-02-10,ML research & training,0.0,0.0,0.0
 2026-02-10,Data & databases,0.0,0.42857,0.00785
@@ -1080,8 +1080,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-11,"Media, music & creative",0.0,0.57143,0.01047
 2026-02-11,Generative media,0.0,0.0,0.0
 2026-02-11,RAG & knowledge,0.0,0.0,0.0
-2026-02-11,Offensive security,8.0,7.42857,0.13613
 2026-02-11,Unclassified,0.0,3.14286,0.05759
+2026-02-11,Offensive security,8.0,7.42857,0.13613
 2026-02-11,Finance & trading,0.0,0.0,0.0
 2026-02-11,ML research & training,0.0,0.0,0.0
 2026-02-11,Data & databases,1.0,0.57143,0.01047
@@ -1106,8 +1106,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-12,"Media, music & creative",0.0,0.57143,0.01064
 2026-02-12,Generative media,0.0,0.0,0.0
 2026-02-12,RAG & knowledge,0.0,0.0,0.0
-2026-02-12,Offensive security,0.0,7.42857,0.1383
 2026-02-12,Unclassified,0.0,2.42857,0.04521
+2026-02-12,Offensive security,0.0,7.42857,0.1383
 2026-02-12,Finance & trading,0.0,0.0,0.0
 2026-02-12,ML research & training,0.0,0.0,0.0
 2026-02-12,Data & databases,0.0,0.57143,0.01064
@@ -1132,8 +1132,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-13,"Media, music & creative",0.0,0.57143,0.01064
 2026-02-13,Generative media,1.0,0.14286,0.00266
 2026-02-13,RAG & knowledge,0.0,0.0,0.0
-2026-02-13,Offensive security,0.0,6.85714,0.12766
 2026-02-13,Unclassified,0.0,2.42857,0.04521
+2026-02-13,Offensive security,0.0,6.85714,0.12766
 2026-02-13,Finance & trading,0.0,0.0,0.0
 2026-02-13,ML research & training,0.0,0.0,0.0
 2026-02-13,Data & databases,0.0,0.57143,0.01064
@@ -1158,8 +1158,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-14,"Media, music & creative",0.0,0.0,0.0
 2026-02-14,Generative media,0.0,0.14286,0.00264
 2026-02-14,RAG & knowledge,0.0,0.0,0.0
-2026-02-14,Offensive security,0.0,6.0,0.11082
 2026-02-14,Unclassified,5.0,2.14286,0.03958
+2026-02-14,Offensive security,0.0,6.0,0.11082
 2026-02-14,Finance & trading,0.0,0.0,0.0
 2026-02-14,ML research & training,0.0,0.0,0.0
 2026-02-14,Data & databases,0.0,0.14286,0.00264
@@ -1184,8 +1184,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-15,"Media, music & creative",0.0,0.0,0.0
 2026-02-15,Generative media,0.0,0.14286,0.00264
 2026-02-15,RAG & knowledge,5.0,0.71429,0.01319
-2026-02-15,Offensive security,0.0,4.0,0.07388
 2026-02-15,Unclassified,0.0,1.42857,0.02639
+2026-02-15,Offensive security,0.0,4.0,0.07388
 2026-02-15,Finance & trading,0.0,0.0,0.0
 2026-02-15,ML research & training,0.0,0.0,0.0
 2026-02-15,Data & databases,0.0,0.14286,0.00264
@@ -1210,8 +1210,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-16,"Media, music & creative",0.0,0.0,0.0
 2026-02-16,Generative media,0.0,0.14286,0.00264
 2026-02-16,RAG & knowledge,5.0,1.42857,0.02639
-2026-02-16,Offensive security,0.0,2.57143,0.04749
 2026-02-16,Unclassified,0.0,0.71429,0.01319
+2026-02-16,Offensive security,0.0,2.57143,0.04749
 2026-02-16,Finance & trading,10.0,1.42857,0.02639
 2026-02-16,ML research & training,0.0,0.0,0.0
 2026-02-16,Data & databases,0.0,0.14286,0.00264
@@ -1236,8 +1236,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-17,"Media, music & creative",0.0,0.0,0.0
 2026-02-17,Generative media,0.0,0.14286,0.00264
 2026-02-17,RAG & knowledge,10.0,2.85714,0.05277
-2026-02-17,Offensive security,0.0,1.14286,0.02111
 2026-02-17,Unclassified,0.0,0.71429,0.01319
+2026-02-17,Offensive security,0.0,1.14286,0.02111
 2026-02-17,Finance & trading,9.0,2.71429,0.05013
 2026-02-17,ML research & training,0.0,0.0,0.0
 2026-02-17,Data & databases,0.0,0.14286,0.00264
@@ -1262,8 +1262,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-18,"Media, music & creative",0.0,0.0,0.0
 2026-02-18,Generative media,0.0,0.14286,0.00264
 2026-02-18,RAG & knowledge,6.0,3.71429,0.0686
-2026-02-18,Offensive security,0.0,0.0,0.0
 2026-02-18,Unclassified,0.0,0.71429,0.01319
+2026-02-18,Offensive security,0.0,0.0,0.0
 2026-02-18,Finance & trading,0.0,2.71429,0.05013
 2026-02-18,ML research & training,0.0,0.0,0.0
 2026-02-18,Data & databases,0.0,0.0,0.0
@@ -1288,8 +1288,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-19,"Media, music & creative",0.0,0.0,0.0
 2026-02-19,Generative media,0.0,0.14286,0.0026
 2026-02-19,RAG & knowledge,16.0,6.0,0.10909
-2026-02-19,Offensive security,8.0,1.14286,0.02078
 2026-02-19,Unclassified,1.0,0.85714,0.01558
+2026-02-19,Offensive security,8.0,1.14286,0.02078
 2026-02-19,Finance & trading,0.0,2.71429,0.04935
 2026-02-19,ML research & training,0.0,0.0,0.0
 2026-02-19,Data & databases,0.0,0.0,0.0
@@ -1314,8 +1314,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-20,"Media, music & creative",0.0,0.0,0.0
 2026-02-20,Generative media,0.0,0.0,0.0
 2026-02-20,RAG & knowledge,0.0,6.0,0.10995
-2026-02-20,Offensive security,0.0,1.14286,0.02094
 2026-02-20,Unclassified,4.0,1.42857,0.02618
+2026-02-20,Offensive security,0.0,1.14286,0.02094
 2026-02-20,Finance & trading,0.0,2.71429,0.04974
 2026-02-20,ML research & training,0.0,0.0,0.0
 2026-02-20,Data & databases,0.0,0.0,0.0
@@ -1340,8 +1340,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-21,"Media, music & creative",0.0,0.0,0.0
 2026-02-21,Generative media,0.0,0.0,0.0
 2026-02-21,RAG & knowledge,0.0,6.0,0.10995
-2026-02-21,Offensive security,6.0,2.0,0.03665
 2026-02-21,Unclassified,2.0,1.0,0.01832
+2026-02-21,Offensive security,6.0,2.0,0.03665
 2026-02-21,Finance & trading,0.0,2.71429,0.04974
 2026-02-21,ML research & training,1.0,0.14286,0.00262
 2026-02-21,Data & databases,0.0,0.0,0.0
@@ -1366,8 +1366,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-22,"Media, music & creative",0.0,0.0,0.0
 2026-02-22,Generative media,0.0,0.0,0.0
 2026-02-22,RAG & knowledge,0.0,5.28571,0.09686
-2026-02-22,Offensive security,0.0,2.0,0.03665
 2026-02-22,Unclassified,6.0,1.85714,0.03403
+2026-02-22,Offensive security,0.0,2.0,0.03665
 2026-02-22,Finance & trading,0.0,2.71429,0.04974
 2026-02-22,ML research & training,3.0,0.57143,0.01047
 2026-02-22,Data & databases,0.0,0.0,0.0
@@ -1392,8 +1392,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-23,"Media, music & creative",0.0,0.0,0.0
 2026-02-23,Generative media,0.0,0.0,0.0
 2026-02-23,RAG & knowledge,0.0,4.57143,0.08399
-2026-02-23,Offensive security,0.0,2.0,0.03675
 2026-02-23,Unclassified,8.0,3.0,0.05512
+2026-02-23,Offensive security,0.0,2.0,0.03675
 2026-02-23,Finance & trading,0.0,1.28571,0.02362
 2026-02-23,ML research & training,0.0,0.57143,0.0105
 2026-02-23,Data & databases,0.0,0.0,0.0
@@ -1418,8 +1418,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-24,"Media, music & creative",0.0,0.0,0.0
 2026-02-24,Generative media,5.0,0.71429,0.01312
 2026-02-24,RAG & knowledge,1.0,3.28571,0.06037
-2026-02-24,Offensive security,0.0,2.0,0.03675
 2026-02-24,Unclassified,5.0,3.71429,0.06824
+2026-02-24,Offensive security,0.0,2.0,0.03675
 2026-02-24,Finance & trading,0.0,0.0,0.0
 2026-02-24,ML research & training,0.0,0.57143,0.0105
 2026-02-24,Data & databases,0.0,0.0,0.0
@@ -1444,8 +1444,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-25,"Media, music & creative",2.0,0.28571,0.00525
 2026-02-25,Generative media,0.0,0.71429,0.01312
 2026-02-25,RAG & knowledge,0.0,2.42857,0.04462
-2026-02-25,Offensive security,1.0,2.14286,0.03937
 2026-02-25,Unclassified,0.0,3.71429,0.06824
+2026-02-25,Offensive security,1.0,2.14286,0.03937
 2026-02-25,Finance & trading,0.0,0.0,0.0
 2026-02-25,ML research & training,0.0,0.57143,0.0105
 2026-02-25,Data & databases,3.0,0.42857,0.00787
@@ -1470,8 +1470,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-26,"Media, music & creative",0.0,0.28571,0.00525
 2026-02-26,Generative media,0.0,0.71429,0.01312
 2026-02-26,RAG & knowledge,3.0,0.57143,0.0105
-2026-02-26,Offensive security,0.0,1.0,0.01837
 2026-02-26,Unclassified,0.0,3.57143,0.06562
+2026-02-26,Offensive security,0.0,1.0,0.01837
 2026-02-26,Finance & trading,0.0,0.0,0.0
 2026-02-26,ML research & training,0.0,0.57143,0.0105
 2026-02-26,Data & databases,10.0,1.85714,0.03412
@@ -1496,8 +1496,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-27,"Media, music & creative",0.0,0.28571,0.00521
 2026-02-27,Generative media,0.0,0.71429,0.01302
 2026-02-27,RAG & knowledge,0.0,0.57143,0.01042
-2026-02-27,Offensive security,0.0,1.0,0.01823
 2026-02-27,Unclassified,0.0,3.0,0.05469
+2026-02-27,Offensive security,0.0,1.0,0.01823
 2026-02-27,Finance & trading,0.0,0.0,0.0
 2026-02-27,ML research & training,0.0,0.57143,0.01042
 2026-02-27,Data & databases,4.0,2.42857,0.04427
@@ -1522,8 +1522,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-02-28,"Media, music & creative",0.0,0.28571,0.00521
 2026-02-28,Generative media,0.0,0.71429,0.01302
 2026-02-28,RAG & knowledge,0.0,0.57143,0.01042
-2026-02-28,Offensive security,0.0,0.14286,0.0026
 2026-02-28,Unclassified,0.0,2.71429,0.04948
+2026-02-28,Offensive security,0.0,0.14286,0.0026
 2026-02-28,Finance & trading,0.0,0.0,0.0
 2026-02-28,ML research & training,0.0,0.42857,0.00781
 2026-02-28,Data & databases,0.0,2.42857,0.04427
@@ -1548,8 +1548,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-01,"Media, music & creative",0.0,0.28571,0.00521
 2026-03-01,Generative media,0.0,0.71429,0.01302
 2026-03-01,RAG & knowledge,0.0,0.57143,0.01042
-2026-03-01,Offensive security,0.0,0.14286,0.0026
 2026-03-01,Unclassified,0.0,1.85714,0.03385
+2026-03-01,Offensive security,0.0,0.14286,0.0026
 2026-03-01,Finance & trading,0.0,0.0,0.0
 2026-03-01,ML research & training,0.0,0.0,0.0
 2026-03-01,Data & databases,0.0,2.42857,0.04427
@@ -1574,8 +1574,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-02,"Media, music & creative",0.0,0.28571,0.00519
 2026-03-02,Generative media,0.0,0.71429,0.01299
 2026-03-02,RAG & knowledge,7.0,1.57143,0.02857
-2026-03-02,Offensive security,0.0,0.14286,0.0026
 2026-03-02,Unclassified,2.0,1.0,0.01818
+2026-03-02,Offensive security,0.0,0.14286,0.0026
 2026-03-02,Finance & trading,0.0,0.0,0.0
 2026-03-02,ML research & training,0.0,0.0,0.0
 2026-03-02,Data & databases,0.0,2.42857,0.04416
@@ -1600,8 +1600,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-03,"Media, music & creative",0.0,0.28571,0.00521
 2026-03-03,Generative media,0.0,0.0,0.0
 2026-03-03,RAG & knowledge,7.0,2.42857,0.04427
-2026-03-03,Offensive security,0.0,0.14286,0.0026
 2026-03-03,Unclassified,0.0,0.28571,0.00521
+2026-03-03,Offensive security,0.0,0.14286,0.0026
 2026-03-03,Finance & trading,0.0,0.0,0.0
 2026-03-03,ML research & training,0.0,0.0,0.0
 2026-03-03,Data & databases,0.0,2.42857,0.04427
@@ -1626,8 +1626,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-04,"Media, music & creative",0.0,0.0,0.0
 2026-03-04,Generative media,0.0,0.0,0.0
 2026-03-04,RAG & knowledge,0.0,2.42857,0.04427
-2026-03-04,Offensive security,2.0,0.28571,0.00521
 2026-03-04,Unclassified,0.0,0.28571,0.00521
+2026-03-04,Offensive security,2.0,0.28571,0.00521
 2026-03-04,Finance & trading,0.0,0.0,0.0
 2026-03-04,ML research & training,0.0,0.0,0.0
 2026-03-04,Data & databases,0.0,2.0,0.03646
@@ -1652,8 +1652,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-05,"Media, music & creative",0.0,0.0,0.0
 2026-03-05,Generative media,0.0,0.0,0.0
 2026-03-05,RAG & knowledge,0.0,2.0,0.03646
-2026-03-05,Offensive security,18.0,2.85714,0.05208
 2026-03-05,Unclassified,0.0,0.28571,0.00521
+2026-03-05,Offensive security,18.0,2.85714,0.05208
 2026-03-05,Finance & trading,0.0,0.0,0.0
 2026-03-05,ML research & training,0.0,0.0,0.0
 2026-03-05,Data & databases,0.0,0.57143,0.01042
@@ -1678,8 +1678,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-06,"Media, music & creative",0.0,0.0,0.0
 2026-03-06,Generative media,0.0,0.0,0.0
 2026-03-06,RAG & knowledge,0.0,2.0,0.03646
-2026-03-06,Offensive security,15.0,5.0,0.09115
 2026-03-06,Unclassified,0.0,0.28571,0.00521
+2026-03-06,Offensive security,15.0,5.0,0.09115
 2026-03-06,Finance & trading,0.0,0.0,0.0
 2026-03-06,ML research & training,0.0,0.0,0.0
 2026-03-06,Data & databases,0.0,0.0,0.0
@@ -1704,8 +1704,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-07,"Media, music & creative",0.0,0.0,0.0
 2026-03-07,Generative media,0.0,0.0,0.0
 2026-03-07,RAG & knowledge,0.0,2.0,0.03646
-2026-03-07,Offensive security,0.0,5.0,0.09115
 2026-03-07,Unclassified,0.0,0.28571,0.00521
+2026-03-07,Offensive security,0.0,5.0,0.09115
 2026-03-07,Finance & trading,0.0,0.0,0.0
 2026-03-07,ML research & training,0.0,0.0,0.0
 2026-03-07,Data & databases,0.0,0.0,0.0
@@ -1730,8 +1730,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-08,"Media, music & creative",0.0,0.0,0.0
 2026-03-08,Generative media,0.0,0.0,0.0
 2026-03-08,RAG & knowledge,2.0,2.28571,0.04167
-2026-03-08,Offensive security,0.0,5.0,0.09115
 2026-03-08,Unclassified,0.0,0.28571,0.00521
+2026-03-08,Offensive security,0.0,5.0,0.09115
 2026-03-08,Finance & trading,0.0,0.0,0.0
 2026-03-08,ML research & training,0.0,0.0,0.0
 2026-03-08,Data & databases,0.0,0.0,0.0
@@ -1756,8 +1756,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-09,"Media, music & creative",0.0,0.0,0.0
 2026-03-09,Generative media,0.0,0.0,0.0
 2026-03-09,RAG & knowledge,6.0,2.14286,0.03906
-2026-03-09,Offensive security,0.0,5.0,0.09115
 2026-03-09,Unclassified,0.0,0.0,0.0
+2026-03-09,Offensive security,0.0,5.0,0.09115
 2026-03-09,Finance & trading,0.0,0.0,0.0
 2026-03-09,ML research & training,0.0,0.0,0.0
 2026-03-09,Data & databases,0.0,0.0,0.0
@@ -1782,8 +1782,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-10,"Media, music & creative",0.0,0.0,0.0
 2026-03-10,Generative media,0.0,0.0,0.0
 2026-03-10,RAG & knowledge,0.0,1.14286,0.02078
-2026-03-10,Offensive security,0.0,5.0,0.09091
 2026-03-10,Unclassified,0.0,0.0,0.0
+2026-03-10,Offensive security,0.0,5.0,0.09091
 2026-03-10,Finance & trading,0.0,0.0,0.0
 2026-03-10,ML research & training,0.0,0.0,0.0
 2026-03-10,Data & databases,0.0,0.0,0.0
@@ -1808,8 +1808,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-11,"Media, music & creative",0.0,0.0,0.0
 2026-03-11,Generative media,0.0,0.0,0.0
 2026-03-11,RAG & knowledge,0.0,1.14286,0.02078
-2026-03-11,Offensive security,0.0,4.71429,0.08571
 2026-03-11,Unclassified,0.0,0.0,0.0
+2026-03-11,Offensive security,0.0,4.71429,0.08571
 2026-03-11,Finance & trading,1.0,0.14286,0.0026
 2026-03-11,ML research & training,0.0,0.0,0.0
 2026-03-11,Data & databases,0.0,0.0,0.0
@@ -1834,8 +1834,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-12,"Media, music & creative",0.0,0.0,0.0
 2026-03-12,Generative media,6.0,0.85714,0.01562
 2026-03-12,RAG & knowledge,0.0,1.14286,0.02083
-2026-03-12,Offensive security,0.0,2.14286,0.03906
 2026-03-12,Unclassified,0.0,0.0,0.0
+2026-03-12,Offensive security,0.0,2.14286,0.03906
 2026-03-12,Finance & trading,0.0,0.14286,0.0026
 2026-03-12,ML research & training,0.0,0.0,0.0
 2026-03-12,Data & databases,0.0,0.0,0.0
@@ -1860,8 +1860,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-13,"Media, music & creative",0.0,0.0,0.0
 2026-03-13,Generative media,9.0,2.14286,0.03906
 2026-03-13,RAG & knowledge,8.0,2.28571,0.04167
-2026-03-13,Offensive security,0.0,0.0,0.0
 2026-03-13,Unclassified,0.0,0.0,0.0
+2026-03-13,Offensive security,0.0,0.0,0.0
 2026-03-13,Finance & trading,0.0,0.14286,0.0026
 2026-03-13,ML research & training,0.0,0.0,0.0
 2026-03-13,Data & databases,0.0,0.0,0.0
@@ -1886,8 +1886,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-14,"Media, music & creative",0.0,0.0,0.0
 2026-03-14,Generative media,1.0,2.28571,0.04167
 2026-03-14,RAG & knowledge,9.0,3.57143,0.0651
-2026-03-14,Offensive security,0.0,0.0,0.0
 2026-03-14,Unclassified,0.0,0.0,0.0
+2026-03-14,Offensive security,0.0,0.0,0.0
 2026-03-14,Finance & trading,0.0,0.14286,0.0026
 2026-03-14,ML research & training,0.0,0.0,0.0
 2026-03-14,Data & databases,0.0,0.0,0.0
@@ -1912,8 +1912,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-15,"Media, music & creative",0.0,0.0,0.0
 2026-03-15,Generative media,3.0,2.71429,0.04948
 2026-03-15,RAG & knowledge,6.0,4.14286,0.07552
-2026-03-15,Offensive security,0.0,0.0,0.0
 2026-03-15,Unclassified,0.0,0.0,0.0
+2026-03-15,Offensive security,0.0,0.0,0.0
 2026-03-15,Finance & trading,0.0,0.14286,0.0026
 2026-03-15,ML research & training,0.0,0.0,0.0
 2026-03-15,Data & databases,0.0,0.0,0.0
@@ -1938,8 +1938,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-16,"Media, music & creative",0.0,0.0,0.0
 2026-03-16,Generative media,0.0,2.71429,0.04948
 2026-03-16,RAG & knowledge,0.0,3.28571,0.0599
-2026-03-16,Offensive security,0.0,0.0,0.0
 2026-03-16,Unclassified,0.0,0.0,0.0
+2026-03-16,Offensive security,0.0,0.0,0.0
 2026-03-16,Finance & trading,0.0,0.14286,0.0026
 2026-03-16,ML research & training,0.0,0.0,0.0
 2026-03-16,Data & databases,0.0,0.0,0.0
@@ -1964,8 +1964,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-17,"Media, music & creative",0.0,0.0,0.0
 2026-03-17,Generative media,0.0,2.71429,0.04948
 2026-03-17,RAG & knowledge,0.0,3.28571,0.0599
-2026-03-17,Offensive security,0.0,0.0,0.0
 2026-03-17,Unclassified,0.0,0.0,0.0
+2026-03-17,Offensive security,0.0,0.0,0.0
 2026-03-17,Finance & trading,0.0,0.14286,0.0026
 2026-03-17,ML research & training,0.0,0.0,0.0
 2026-03-17,Data & databases,0.0,0.0,0.0
@@ -1990,8 +1990,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-18,"Media, music & creative",0.0,0.0,0.0
 2026-03-18,Generative media,0.0,2.71429,0.0508
 2026-03-18,RAG & knowledge,0.0,3.28571,0.0615
-2026-03-18,Offensive security,0.0,0.0,0.0
 2026-03-18,Unclassified,0.0,0.0,0.0
+2026-03-18,Offensive security,0.0,0.0,0.0
 2026-03-18,Finance & trading,0.0,0.0,0.0
 2026-03-18,ML research & training,0.0,0.0,0.0
 2026-03-18,Data & databases,0.0,0.0,0.0
@@ -2016,8 +2016,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-19,"Media, music & creative",0.0,0.0,0.0
 2026-03-19,Generative media,8.0,3.0,0.05753
 2026-03-19,RAG & knowledge,0.0,3.28571,0.06301
-2026-03-19,Offensive security,0.0,0.0,0.0
 2026-03-19,Unclassified,0.0,0.0,0.0
+2026-03-19,Offensive security,0.0,0.0,0.0
 2026-03-19,Finance & trading,0.0,0.0,0.0
 2026-03-19,ML research & training,7.0,1.0,0.01918
 2026-03-19,Data & databases,0.0,0.0,0.0
@@ -2042,8 +2042,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-20,"Media, music & creative",0.0,0.0,0.0
 2026-03-20,Generative media,6.0,2.57143,0.04932
 2026-03-20,RAG & knowledge,10.0,3.57143,0.06849
-2026-03-20,Offensive security,0.0,0.0,0.0
 2026-03-20,Unclassified,0.0,0.0,0.0
+2026-03-20,Offensive security,0.0,0.0,0.0
 2026-03-20,Finance & trading,0.0,0.0,0.0
 2026-03-20,ML research & training,3.0,1.42857,0.0274
 2026-03-20,Data & databases,0.0,0.0,0.0
@@ -2068,8 +2068,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-21,"Media, music & creative",0.0,0.0,0.0
 2026-03-21,Generative media,0.0,2.42857,0.0467
 2026-03-21,RAG & knowledge,7.0,3.28571,0.06319
-2026-03-21,Offensive security,0.0,0.0,0.0
 2026-03-21,Unclassified,0.0,0.0,0.0
+2026-03-21,Offensive security,0.0,0.0,0.0
 2026-03-21,Finance & trading,0.0,0.0,0.0
 2026-03-21,ML research & training,5.0,2.14286,0.04121
 2026-03-21,Data & databases,0.0,0.0,0.0
@@ -2094,8 +2094,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-22,"Media, music & creative",0.0,0.0,0.0
 2026-03-22,Generative media,0.0,2.0,0.03857
 2026-03-22,RAG & knowledge,6.0,3.28571,0.06336
-2026-03-22,Offensive security,8.0,1.14286,0.02204
 2026-03-22,Unclassified,0.0,0.0,0.0
+2026-03-22,Offensive security,8.0,1.14286,0.02204
 2026-03-22,Finance & trading,0.0,0.0,0.0
 2026-03-22,ML research & training,0.0,2.14286,0.04132
 2026-03-22,Data & databases,0.0,0.0,0.0
@@ -2120,8 +2120,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-23,"Media, music & creative",0.0,0.0,0.0
 2026-03-23,Generative media,0.0,2.0,0.03857
 2026-03-23,RAG & knowledge,1.0,3.42857,0.06612
-2026-03-23,Offensive security,0.0,1.14286,0.02204
 2026-03-23,Unclassified,0.0,0.0,0.0
+2026-03-23,Offensive security,0.0,1.14286,0.02204
 2026-03-23,Finance & trading,0.0,0.0,0.0
 2026-03-23,ML research & training,0.0,2.14286,0.04132
 2026-03-23,Data & databases,0.0,0.0,0.0
@@ -2146,8 +2146,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-24,"Media, music & creative",0.0,0.0,0.0
 2026-03-24,Generative media,0.0,2.0,0.03857
 2026-03-24,RAG & knowledge,0.0,3.42857,0.06612
-2026-03-24,Offensive security,0.0,1.14286,0.02204
 2026-03-24,Unclassified,0.0,0.0,0.0
+2026-03-24,Offensive security,0.0,1.14286,0.02204
 2026-03-24,Finance & trading,0.0,0.0,0.0
 2026-03-24,ML research & training,4.0,2.71429,0.05234
 2026-03-24,Data & databases,0.0,0.0,0.0
@@ -2172,8 +2172,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-25,"Media, music & creative",6.0,0.85714,0.01609
 2026-03-25,Generative media,0.0,2.0,0.03753
 2026-03-25,RAG & knowledge,0.0,3.42857,0.06434
-2026-03-25,Offensive security,0.0,1.14286,0.02145
 2026-03-25,Unclassified,0.0,0.0,0.0
+2026-03-25,Offensive security,0.0,1.14286,0.02145
 2026-03-25,Finance & trading,0.0,0.0,0.0
 2026-03-25,ML research & training,0.0,2.71429,0.05094
 2026-03-25,Data & databases,0.0,0.0,0.0
@@ -2198,8 +2198,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-26,"Media, music & creative",0.0,0.85714,0.01567
 2026-03-26,Generative media,0.0,0.85714,0.01567
 2026-03-26,RAG & knowledge,0.0,3.42857,0.06266
-2026-03-26,Offensive security,0.0,1.14286,0.02089
 2026-03-26,Unclassified,0.0,0.0,0.0
+2026-03-26,Offensive security,0.0,1.14286,0.02089
 2026-03-26,Finance & trading,0.0,0.0,0.0
 2026-03-26,ML research & training,0.0,1.71429,0.03133
 2026-03-26,Data & databases,0.0,0.0,0.0
@@ -2224,8 +2224,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-27,"Media, music & creative",0.0,0.85714,0.01571
 2026-03-27,Generative media,5.0,0.71429,0.01309
 2026-03-27,RAG & knowledge,2.0,2.28571,0.04188
-2026-03-27,Offensive security,0.0,1.14286,0.02094
 2026-03-27,Unclassified,0.0,0.0,0.0
+2026-03-27,Offensive security,0.0,1.14286,0.02094
 2026-03-27,Finance & trading,0.0,0.0,0.0
 2026-03-27,ML research & training,0.0,1.28571,0.02356
 2026-03-27,Data & databases,0.0,0.0,0.0
@@ -2250,8 +2250,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-28,"Media, music & creative",10.0,2.28571,0.04178
 2026-03-28,Generative media,0.0,0.71429,0.01305
 2026-03-28,RAG & knowledge,5.0,2.0,0.03655
-2026-03-28,Offensive security,0.0,1.14286,0.02089
 2026-03-28,Unclassified,0.0,0.0,0.0
+2026-03-28,Offensive security,0.0,1.14286,0.02089
 2026-03-28,Finance & trading,0.0,0.0,0.0
 2026-03-28,ML research & training,0.0,0.57143,0.01044
 2026-03-28,Data & databases,0.0,0.0,0.0
@@ -2276,8 +2276,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-29,"Media, music & creative",10.0,3.71429,0.06789
 2026-03-29,Generative media,0.0,0.71429,0.01305
 2026-03-29,RAG & knowledge,4.0,1.71429,0.03133
-2026-03-29,Offensive security,0.0,0.0,0.0
 2026-03-29,Unclassified,0.0,0.0,0.0
+2026-03-29,Offensive security,0.0,0.0,0.0
 2026-03-29,Finance & trading,0.0,0.0,0.0
 2026-03-29,ML research & training,0.0,0.57143,0.01044
 2026-03-29,Data & databases,2.0,0.28571,0.00522
@@ -2302,8 +2302,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-30,"Media, music & creative",4.0,4.28571,0.07833
 2026-03-30,Generative media,0.0,0.71429,0.01305
 2026-03-30,RAG & knowledge,0.0,1.57143,0.02872
-2026-03-30,Offensive security,0.0,0.0,0.0
 2026-03-30,Unclassified,0.0,0.0,0.0
+2026-03-30,Offensive security,0.0,0.0,0.0
 2026-03-30,Finance & trading,0.0,0.0,0.0
 2026-03-30,ML research & training,0.0,0.57143,0.01044
 2026-03-30,Data & databases,0.0,0.28571,0.00522
@@ -2328,8 +2328,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-03-31,"Media, music & creative",7.0,5.28571,0.09661
 2026-03-31,Generative media,0.0,0.71429,0.01305
 2026-03-31,RAG & knowledge,0.0,1.57143,0.02872
-2026-03-31,Offensive security,0.0,0.0,0.0
 2026-03-31,Unclassified,0.0,0.0,0.0
+2026-03-31,Offensive security,0.0,0.0,0.0
 2026-03-31,Finance & trading,0.0,0.0,0.0
 2026-03-31,ML research & training,0.0,0.0,0.0
 2026-03-31,Data & databases,3.0,0.71429,0.01305
@@ -2354,8 +2354,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-01,"Media, music & creative",0.0,4.42857,0.08094
 2026-04-01,Generative media,0.0,0.71429,0.01305
 2026-04-01,RAG & knowledge,3.0,2.0,0.03655
-2026-04-01,Offensive security,0.0,0.0,0.0
 2026-04-01,Unclassified,0.0,0.0,0.0
+2026-04-01,Offensive security,0.0,0.0,0.0
 2026-04-01,Finance & trading,0.0,0.0,0.0
 2026-04-01,ML research & training,0.0,0.0,0.0
 2026-04-01,Data & databases,0.0,0.71429,0.01305
@@ -2380,8 +2380,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-02,"Media, music & creative",0.0,4.42857,0.08223
 2026-04-02,Generative media,0.0,0.71429,0.01326
 2026-04-02,RAG & knowledge,0.0,2.0,0.03714
-2026-04-02,Offensive security,0.0,0.0,0.0
 2026-04-02,Unclassified,0.0,0.0,0.0
+2026-04-02,Offensive security,0.0,0.0,0.0
 2026-04-02,Finance & trading,0.0,0.0,0.0
 2026-04-02,ML research & training,8.0,1.14286,0.02122
 2026-04-02,Data & databases,0.0,0.71429,0.01326
@@ -2406,8 +2406,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-03,"Media, music & creative",0.0,4.42857,0.08683
 2026-04-03,Generative media,0.0,0.0,0.0
 2026-04-03,RAG & knowledge,0.0,1.71429,0.03361
-2026-04-03,Offensive security,0.0,0.0,0.0
 2026-04-03,Unclassified,0.0,0.0,0.0
+2026-04-03,Offensive security,0.0,0.0,0.0
 2026-04-03,Finance & trading,0.0,0.0,0.0
 2026-04-03,ML research & training,0.0,1.14286,0.02241
 2026-04-03,Data & databases,0.0,0.71429,0.01401
@@ -2432,8 +2432,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-04,"Media, music & creative",0.0,3.0,0.05983
 2026-04-04,Generative media,0.0,0.0,0.0
 2026-04-04,RAG & knowledge,0.0,1.0,0.01994
-2026-04-04,Offensive security,0.0,0.0,0.0
 2026-04-04,Unclassified,0.0,0.0,0.0
+2026-04-04,Offensive security,0.0,0.0,0.0
 2026-04-04,Finance & trading,0.0,0.0,0.0
 2026-04-04,ML research & training,8.0,2.28571,0.04558
 2026-04-04,Data & databases,0.0,0.71429,0.01425
@@ -2458,8 +2458,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-05,"Media, music & creative",0.0,1.57143,0.03152
 2026-04-05,Generative media,0.0,0.0,0.0
 2026-04-05,RAG & knowledge,0.0,0.42857,0.0086
-2026-04-05,Offensive security,0.0,0.0,0.0
 2026-04-05,Unclassified,0.0,0.0,0.0
+2026-04-05,Offensive security,0.0,0.0,0.0
 2026-04-05,Finance & trading,0.0,0.0,0.0
 2026-04-05,ML research & training,0.0,2.28571,0.04585
 2026-04-05,Data & databases,0.0,0.42857,0.0086
@@ -2484,8 +2484,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-06,"Media, music & creative",0.0,1.0,0.02006
 2026-04-06,Generative media,0.0,0.0,0.0
 2026-04-06,RAG & knowledge,0.0,0.42857,0.0086
-2026-04-06,Offensive security,0.0,0.0,0.0
 2026-04-06,Unclassified,0.0,0.0,0.0
+2026-04-06,Offensive security,0.0,0.0,0.0
 2026-04-06,Finance & trading,0.0,0.0,0.0
 2026-04-06,ML research & training,0.0,2.28571,0.04585
 2026-04-06,Data & databases,0.0,0.42857,0.0086
@@ -2510,8 +2510,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-07,"Media, music & creative",0.0,0.0,0.0
 2026-04-07,Generative media,0.0,0.0,0.0
 2026-04-07,RAG & knowledge,4.0,1.0,0.02006
-2026-04-07,Offensive security,6.0,0.85714,0.01719
 2026-04-07,Unclassified,0.0,0.0,0.0
+2026-04-07,Offensive security,6.0,0.85714,0.01719
 2026-04-07,Finance & trading,0.0,0.0,0.0
 2026-04-07,ML research & training,0.0,2.28571,0.04585
 2026-04-07,Data & databases,0.0,0.0,0.0
@@ -2536,8 +2536,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-08,"Media, music & creative",4.0,0.57143,0.01149
 2026-04-08,Generative media,0.0,0.0,0.0
 2026-04-08,RAG & knowledge,6.0,1.42857,0.02874
-2026-04-08,Offensive security,0.0,0.85714,0.01724
 2026-04-08,Unclassified,8.0,1.14286,0.02299
+2026-04-08,Offensive security,0.0,0.85714,0.01724
 2026-04-08,Finance & trading,0.0,0.0,0.0
 2026-04-08,ML research & training,0.0,2.28571,0.04598
 2026-04-08,Data & databases,0.0,0.0,0.0
@@ -2562,8 +2562,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-09,"Media, music & creative",5.0,1.28571,0.02542
 2026-04-09,Generative media,0.0,0.0,0.0
 2026-04-09,RAG & knowledge,0.0,1.42857,0.02825
-2026-04-09,Offensive security,0.0,0.85714,0.01695
 2026-04-09,Unclassified,7.0,2.14286,0.04237
+2026-04-09,Offensive security,0.0,0.85714,0.01695
 2026-04-09,Finance & trading,0.0,0.0,0.0
 2026-04-09,ML research & training,3.0,1.57143,0.03107
 2026-04-09,Data & databases,0.0,0.0,0.0
@@ -2588,8 +2588,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-10,"Media, music & creative",0.0,1.28571,0.024
 2026-04-10,Generative media,7.0,1.0,0.01867
 2026-04-10,RAG & knowledge,6.0,2.28571,0.04267
-2026-04-10,Offensive security,0.0,0.85714,0.016
 2026-04-10,Unclassified,0.0,2.14286,0.04
+2026-04-10,Offensive security,0.0,0.85714,0.016
 2026-04-10,Finance & trading,2.0,0.28571,0.00533
 2026-04-10,ML research & training,0.0,1.57143,0.02933
 2026-04-10,Data & databases,0.0,0.0,0.0
@@ -2614,8 +2614,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-11,"Media, music & creative",0.0,1.28571,0.02362
 2026-04-11,Generative media,0.0,1.0,0.01837
 2026-04-11,RAG & knowledge,12.0,4.0,0.07349
-2026-04-11,Offensive security,0.0,0.85714,0.01575
 2026-04-11,Unclassified,0.0,2.14286,0.03937
+2026-04-11,Offensive security,0.0,0.85714,0.01575
 2026-04-11,Finance & trading,4.0,0.85714,0.01575
 2026-04-11,ML research & training,0.0,0.42857,0.00787
 2026-04-11,Data & databases,0.0,0.0,0.0
@@ -2640,8 +2640,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-12,"Media, music & creative",0.0,1.28571,0.02344
 2026-04-12,Generative media,3.0,1.42857,0.02604
 2026-04-12,RAG & knowledge,10.0,5.42857,0.09896
-2026-04-12,Offensive security,0.0,0.85714,0.01562
 2026-04-12,Unclassified,0.0,2.14286,0.03906
+2026-04-12,Offensive security,0.0,0.85714,0.01562
 2026-04-12,Finance & trading,2.0,1.14286,0.02083
 2026-04-12,ML research & training,0.0,0.42857,0.00781
 2026-04-12,Data & databases,0.0,0.0,0.0
@@ -2666,8 +2666,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-13,"Media, music & creative",0.0,1.28571,0.02344
 2026-04-13,Generative media,3.0,1.85714,0.03385
 2026-04-13,RAG & knowledge,7.0,6.42857,0.11719
-2026-04-13,Offensive security,0.0,0.85714,0.01562
 2026-04-13,Unclassified,0.0,2.14286,0.03906
+2026-04-13,Offensive security,0.0,0.85714,0.01562
 2026-04-13,Finance & trading,9.0,2.42857,0.04427
 2026-04-13,ML research & training,0.0,0.42857,0.00781
 2026-04-13,Data & databases,0.0,0.0,0.0
@@ -2692,8 +2692,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-14,"Media, music & creative",0.0,1.28571,0.02344
 2026-04-14,Generative media,0.0,1.85714,0.03385
 2026-04-14,RAG & knowledge,6.0,6.71429,0.1224
-2026-04-14,Offensive security,0.0,0.0,0.0
 2026-04-14,Unclassified,0.0,2.14286,0.03906
+2026-04-14,Offensive security,0.0,0.0,0.0
 2026-04-14,Finance & trading,8.0,3.57143,0.0651
 2026-04-14,ML research & training,0.0,0.42857,0.00781
 2026-04-14,Data & databases,0.0,0.0,0.0
@@ -2718,8 +2718,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-15,"Media, music & creative",0.0,0.71429,0.01299
 2026-04-15,Generative media,0.0,1.85714,0.03377
 2026-04-15,RAG & knowledge,6.0,6.71429,0.12208
-2026-04-15,Offensive security,0.0,0.0,0.0
 2026-04-15,Unclassified,0.0,1.0,0.01818
+2026-04-15,Offensive security,0.0,0.0,0.0
 2026-04-15,Finance & trading,2.0,3.85714,0.07013
 2026-04-15,ML research & training,0.0,0.42857,0.00779
 2026-04-15,Data & databases,0.0,0.0,0.0
@@ -2744,8 +2744,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-16,"Media, music & creative",0.0,0.0,0.0
 2026-04-16,Generative media,0.0,1.85714,0.03377
 2026-04-16,RAG & knowledge,0.0,6.71429,0.12208
-2026-04-16,Offensive security,0.0,0.0,0.0
 2026-04-16,Unclassified,0.0,0.0,0.0
+2026-04-16,Offensive security,0.0,0.0,0.0
 2026-04-16,Finance & trading,0.0,3.85714,0.07013
 2026-04-16,ML research & training,0.0,0.0,0.0
 2026-04-16,Data & databases,0.0,0.0,0.0
@@ -2770,8 +2770,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-17,"Media, music & creative",0.0,0.0,0.0
 2026-04-17,Generative media,2.0,1.14286,0.02078
 2026-04-17,RAG & knowledge,0.0,5.85714,0.10649
-2026-04-17,Offensive security,0.0,0.0,0.0
 2026-04-17,Unclassified,0.0,0.0,0.0
+2026-04-17,Offensive security,0.0,0.0,0.0
 2026-04-17,Finance & trading,0.0,3.57143,0.06494
 2026-04-17,ML research & training,0.0,0.0,0.0
 2026-04-17,Data & databases,0.0,0.0,0.0
@@ -2796,8 +2796,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-18,"Media, music & creative",0.0,0.0,0.0
 2026-04-18,Generative media,0.0,1.14286,0.02078
 2026-04-18,RAG & knowledge,0.0,4.14286,0.07532
-2026-04-18,Offensive security,0.0,0.0,0.0
 2026-04-18,Unclassified,0.0,0.0,0.0
+2026-04-18,Offensive security,0.0,0.0,0.0
 2026-04-18,Finance & trading,0.0,3.0,0.05455
 2026-04-18,ML research & training,0.0,0.0,0.0
 2026-04-18,Data & databases,0.0,0.0,0.0
@@ -2822,8 +2822,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-19,"Media, music & creative",0.0,0.0,0.0
 2026-04-19,Generative media,0.0,0.71429,0.01299
 2026-04-19,RAG & knowledge,0.0,2.71429,0.04935
-2026-04-19,Offensive security,0.0,0.0,0.0
 2026-04-19,Unclassified,0.0,0.0,0.0
+2026-04-19,Offensive security,0.0,0.0,0.0
 2026-04-19,Finance & trading,0.0,2.71429,0.04935
 2026-04-19,ML research & training,0.0,0.0,0.0
 2026-04-19,Data & databases,0.0,0.0,0.0
@@ -2848,8 +2848,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-20,"Media, music & creative",0.0,0.0,0.0
 2026-04-20,Generative media,0.0,0.28571,0.00519
 2026-04-20,RAG & knowledge,0.0,1.71429,0.03117
-2026-04-20,Offensive security,0.0,0.0,0.0
 2026-04-20,Unclassified,0.0,0.0,0.0
+2026-04-20,Offensive security,0.0,0.0,0.0
 2026-04-20,Finance & trading,0.0,1.42857,0.02597
 2026-04-20,ML research & training,0.0,0.0,0.0
 2026-04-20,Data & databases,10.0,1.42857,0.02597
@@ -2874,8 +2874,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-21,"Media, music & creative",0.0,0.0,0.0
 2026-04-21,Generative media,0.0,0.28571,0.00519
 2026-04-21,RAG & knowledge,0.0,0.85714,0.01558
-2026-04-21,Offensive security,0.0,0.0,0.0
 2026-04-21,Unclassified,0.0,0.0,0.0
+2026-04-21,Offensive security,0.0,0.0,0.0
 2026-04-21,Finance & trading,0.0,0.28571,0.00519
 2026-04-21,ML research & training,0.0,0.0,0.0
 2026-04-21,Data & databases,10.0,2.85714,0.05195
@@ -2900,8 +2900,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-22,"Media, music & creative",0.0,0.0,0.0
 2026-04-22,Generative media,0.0,0.28571,0.00521
 2026-04-22,RAG & knowledge,4.0,0.57143,0.01042
-2026-04-22,Offensive security,0.0,0.0,0.0
 2026-04-22,Unclassified,0.0,0.0,0.0
+2026-04-22,Offensive security,0.0,0.0,0.0
 2026-04-22,Finance & trading,0.0,0.0,0.0
 2026-04-22,ML research & training,0.0,0.0,0.0
 2026-04-22,Data & databases,10.0,4.28571,0.07812
@@ -2926,8 +2926,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-23,"Media, music & creative",1.0,0.14286,0.0026
 2026-04-23,Generative media,0.0,0.28571,0.00521
 2026-04-23,RAG & knowledge,3.0,1.0,0.01823
-2026-04-23,Offensive security,6.0,0.85714,0.01562
 2026-04-23,Unclassified,0.0,0.0,0.0
+2026-04-23,Offensive security,6.0,0.85714,0.01562
 2026-04-23,Finance & trading,0.0,0.0,0.0
 2026-04-23,ML research & training,0.0,0.0,0.0
 2026-04-23,Data & databases,9.0,5.57143,0.10156
@@ -2952,8 +2952,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-24,"Media, music & creative",0.0,0.14286,0.0026
 2026-04-24,Generative media,5.0,0.71429,0.01302
 2026-04-24,RAG & knowledge,8.0,2.14286,0.03906
-2026-04-24,Offensive security,7.0,1.85714,0.03385
 2026-04-24,Unclassified,0.0,0.0,0.0
+2026-04-24,Offensive security,7.0,1.85714,0.03385
 2026-04-24,Finance & trading,0.0,0.0,0.0
 2026-04-24,ML research & training,0.0,0.0,0.0
 2026-04-24,Data & databases,0.0,5.57143,0.10156
@@ -2978,8 +2978,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-25,"Media, music & creative",0.0,0.14286,0.0026
 2026-04-25,Generative media,2.0,1.0,0.01823
 2026-04-25,RAG & knowledge,0.0,2.14286,0.03906
-2026-04-25,Offensive security,15.0,4.0,0.07292
 2026-04-25,Unclassified,0.0,0.0,0.0
+2026-04-25,Offensive security,15.0,4.0,0.07292
 2026-04-25,Finance & trading,0.0,0.0,0.0
 2026-04-25,ML research & training,0.0,0.0,0.0
 2026-04-25,Data & databases,0.0,5.57143,0.10156
@@ -3004,8 +3004,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-26,"Media, music & creative",0.0,0.14286,0.0026
 2026-04-26,Generative media,0.0,1.0,0.01823
 2026-04-26,RAG & knowledge,0.0,2.14286,0.03906
-2026-04-26,Offensive security,8.0,5.14286,0.09375
 2026-04-26,Unclassified,0.0,0.0,0.0
+2026-04-26,Offensive security,8.0,5.14286,0.09375
 2026-04-26,Finance & trading,0.0,0.0,0.0
 2026-04-26,ML research & training,0.0,0.0,0.0
 2026-04-26,Data & databases,0.0,5.57143,0.10156
@@ -3030,8 +3030,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-27,"Media, music & creative",0.0,0.14286,0.0026
 2026-04-27,Generative media,0.0,1.0,0.01823
 2026-04-27,RAG & knowledge,0.0,2.14286,0.03906
-2026-04-27,Offensive security,8.0,6.28571,0.11458
 2026-04-27,Unclassified,0.0,0.0,0.0
+2026-04-27,Offensive security,8.0,6.28571,0.11458
 2026-04-27,Finance & trading,0.0,0.0,0.0
 2026-04-27,ML research & training,0.0,0.0,0.0
 2026-04-27,Data & databases,0.0,4.14286,0.07552
@@ -3056,8 +3056,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-28,"Media, music & creative",0.0,0.14286,0.0026
 2026-04-28,Generative media,0.0,1.0,0.01823
 2026-04-28,RAG & knowledge,0.0,2.14286,0.03906
-2026-04-28,Offensive security,2.0,6.57143,0.11979
 2026-04-28,Unclassified,0.0,0.0,0.0
+2026-04-28,Offensive security,2.0,6.57143,0.11979
 2026-04-28,Finance & trading,0.0,0.0,0.0
 2026-04-28,ML research & training,0.0,0.0,0.0
 2026-04-28,Data & databases,0.0,2.71429,0.04948
@@ -3082,8 +3082,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-29,"Media, music & creative",0.0,0.14286,0.0026
 2026-04-29,Generative media,4.0,1.57143,0.02857
 2026-04-29,RAG & knowledge,0.0,1.57143,0.02857
-2026-04-29,Offensive security,5.0,7.28571,0.13247
 2026-04-29,Unclassified,0.0,0.0,0.0
+2026-04-29,Offensive security,5.0,7.28571,0.13247
 2026-04-29,Finance & trading,0.0,0.0,0.0
 2026-04-29,ML research & training,0.0,0.0,0.0
 2026-04-29,Data & databases,0.0,1.28571,0.02338
@@ -3108,8 +3108,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-04-30,"Media, music & creative",0.0,0.0,0.0
 2026-04-30,Generative media,0.0,1.57143,0.02857
 2026-04-30,RAG & knowledge,0.0,1.14286,0.02078
-2026-04-30,Offensive security,8.0,7.57143,0.13766
 2026-04-30,Unclassified,0.0,0.0,0.0
+2026-04-30,Offensive security,8.0,7.57143,0.13766
 2026-04-30,Finance & trading,0.0,0.0,0.0
 2026-04-30,ML research & training,0.0,0.0,0.0
 2026-04-30,Data & databases,0.0,0.0,0.0
@@ -3134,8 +3134,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-01,"Media, music & creative",0.0,0.0,0.0
 2026-05-01,Generative media,0.0,0.85714,0.01558
 2026-05-01,RAG & knowledge,1.0,0.14286,0.0026
-2026-05-01,Offensive security,5.0,7.28571,0.13247
 2026-05-01,Unclassified,0.0,0.0,0.0
+2026-05-01,Offensive security,5.0,7.28571,0.13247
 2026-05-01,Finance & trading,0.0,0.0,0.0
 2026-05-01,ML research & training,0.0,0.0,0.0
 2026-05-01,Data & databases,0.0,0.0,0.0
@@ -3160,8 +3160,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-02,"Media, music & creative",2.0,0.28571,0.00521
 2026-05-02,Generative media,0.0,0.57143,0.01042
 2026-05-02,RAG & knowledge,0.0,0.14286,0.0026
-2026-05-02,Offensive security,9.0,6.42857,0.11719
 2026-05-02,Unclassified,0.0,0.0,0.0
+2026-05-02,Offensive security,9.0,6.42857,0.11719
 2026-05-02,Finance & trading,0.0,0.0,0.0
 2026-05-02,ML research & training,0.0,0.0,0.0
 2026-05-02,Data & databases,0.0,0.0,0.0
@@ -3186,8 +3186,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-03,"Media, music & creative",6.0,1.14286,0.021
 2026-05-03,Generative media,0.0,0.57143,0.0105
 2026-05-03,RAG & knowledge,4.0,0.71429,0.01312
-2026-05-03,Offensive security,7.0,6.28571,0.11549
 2026-05-03,Unclassified,0.0,0.0,0.0
+2026-05-03,Offensive security,7.0,6.28571,0.11549
 2026-05-03,Finance & trading,0.0,0.0,0.0
 2026-05-03,ML research & training,0.0,0.0,0.0
 2026-05-03,Data & databases,0.0,0.0,0.0
@@ -3212,8 +3212,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-04,"Media, music & creative",6.0,2.0,0.03684
 2026-05-04,Generative media,0.0,0.57143,0.01053
 2026-05-04,RAG & knowledge,0.0,0.71429,0.01316
-2026-05-04,Offensive security,8.0,6.28571,0.11579
 2026-05-04,Unclassified,0.0,0.0,0.0
+2026-05-04,Offensive security,8.0,6.28571,0.11579
 2026-05-04,Finance & trading,0.0,0.0,0.0
 2026-05-04,ML research & training,0.0,0.0,0.0
 2026-05-04,Data & databases,0.0,0.0,0.0
@@ -3238,8 +3238,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-05,"Media, music & creative",0.0,2.0,0.03684
 2026-05-05,Generative media,0.0,0.57143,0.01053
 2026-05-05,RAG & knowledge,0.0,0.71429,0.01316
-2026-05-05,Offensive security,6.0,6.85714,0.12632
 2026-05-05,Unclassified,5.0,0.71429,0.01316
+2026-05-05,Offensive security,6.0,6.85714,0.12632
 2026-05-05,Finance & trading,0.0,0.0,0.0
 2026-05-05,ML research & training,0.0,0.0,0.0
 2026-05-05,Data & databases,0.0,0.0,0.0
@@ -3264,8 +3264,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-06,"Media, music & creative",0.0,2.0,0.03684
 2026-05-06,Generative media,0.0,0.0,0.0
 2026-05-06,RAG & knowledge,0.0,0.71429,0.01316
-2026-05-06,Offensive security,0.0,6.14286,0.11316
 2026-05-06,Unclassified,0.0,0.71429,0.01316
+2026-05-06,Offensive security,0.0,6.14286,0.11316
 2026-05-06,Finance & trading,0.0,0.0,0.0
 2026-05-06,ML research & training,0.0,0.0,0.0
 2026-05-06,Data & databases,0.0,0.0,0.0
@@ -3290,8 +3290,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-07,"Media, music & creative",0.0,2.0,0.03684
 2026-05-07,Generative media,0.0,0.0,0.0
 2026-05-07,RAG & knowledge,0.0,0.71429,0.01316
-2026-05-07,Offensive security,0.0,5.0,0.09211
 2026-05-07,Unclassified,0.0,0.71429,0.01316
+2026-05-07,Offensive security,0.0,5.0,0.09211
 2026-05-07,Finance & trading,2.0,0.28571,0.00526
 2026-05-07,ML research & training,8.0,1.14286,0.02105
 2026-05-07,Data & databases,0.0,0.0,0.0
@@ -3316,8 +3316,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-08,"Media, music & creative",0.0,2.0,0.03684
 2026-05-08,Generative media,8.0,1.14286,0.02105
 2026-05-08,RAG & knowledge,4.0,1.14286,0.02105
-2026-05-08,Offensive security,0.0,4.28571,0.07895
 2026-05-08,Unclassified,0.0,0.71429,0.01316
+2026-05-08,Offensive security,0.0,4.28571,0.07895
 2026-05-08,Finance & trading,10.0,1.71429,0.03158
 2026-05-08,ML research & training,0.0,1.14286,0.02105
 2026-05-08,Data & databases,0.0,0.0,0.0
@@ -3342,8 +3342,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-09,"Media, music & creative",0.0,1.71429,0.0315
 2026-05-09,Generative media,7.0,2.14286,0.03937
 2026-05-09,RAG & knowledge,0.0,1.14286,0.021
-2026-05-09,Offensive security,0.0,3.0,0.05512
 2026-05-09,Unclassified,0.0,0.71429,0.01312
+2026-05-09,Offensive security,0.0,3.0,0.05512
 2026-05-09,Finance & trading,10.0,3.14286,0.05774
 2026-05-09,ML research & training,0.0,1.14286,0.021
 2026-05-09,Data & databases,0.0,0.0,0.0
@@ -3368,8 +3368,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-10,"Media, music & creative",0.0,0.85714,0.01562
 2026-05-10,Generative media,0.0,2.14286,0.03906
 2026-05-10,RAG & knowledge,0.0,0.57143,0.01042
-2026-05-10,Offensive security,0.0,2.0,0.03646
 2026-05-10,Unclassified,0.0,0.71429,0.01302
+2026-05-10,Offensive security,0.0,2.0,0.03646
 2026-05-10,Finance & trading,10.0,4.57143,0.08333
 2026-05-10,ML research & training,0.0,1.14286,0.02083
 2026-05-10,Data & databases,0.0,0.0,0.0
@@ -3394,8 +3394,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-11,"Media, music & creative",0.0,0.0,0.0
 2026-05-11,Generative media,0.0,2.14286,0.03896
 2026-05-11,RAG & knowledge,0.0,0.57143,0.01039
-2026-05-11,Offensive security,0.0,0.85714,0.01558
 2026-05-11,Unclassified,0.0,0.71429,0.01299
+2026-05-11,Offensive security,0.0,0.85714,0.01558
 2026-05-11,Finance & trading,9.0,5.85714,0.10649
 2026-05-11,ML research & training,0.0,1.14286,0.02078
 2026-05-11,Data & databases,0.0,0.0,0.0
@@ -3420,8 +3420,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-12,"Media, music & creative",0.0,0.0,0.0
 2026-05-12,Generative media,1.0,2.28571,0.04156
 2026-05-12,RAG & knowledge,0.0,0.57143,0.01039
-2026-05-12,Offensive security,0.0,0.0,0.0
 2026-05-12,Unclassified,0.0,0.0,0.0
+2026-05-12,Offensive security,0.0,0.0,0.0
 2026-05-12,Finance & trading,0.0,5.85714,0.10649
 2026-05-12,ML research & training,0.0,1.14286,0.02078
 2026-05-12,Data & databases,0.0,0.0,0.0
@@ -3446,8 +3446,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-13,"Media, music & creative",0.0,0.0,0.0
 2026-05-13,Generative media,0.0,2.28571,0.04156
 2026-05-13,RAG & knowledge,0.0,0.57143,0.01039
-2026-05-13,Offensive security,0.0,0.0,0.0
 2026-05-13,Unclassified,0.0,0.0,0.0
+2026-05-13,Offensive security,0.0,0.0,0.0
 2026-05-13,Finance & trading,0.0,5.85714,0.10649
 2026-05-13,ML research & training,0.0,1.14286,0.02078
 2026-05-13,Data & databases,0.0,0.0,0.0
@@ -3472,8 +3472,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-14,"Media, music & creative",0.0,0.0,0.0
 2026-05-14,Generative media,2.0,2.57143,0.04675
 2026-05-14,RAG & knowledge,0.0,0.57143,0.01039
-2026-05-14,Offensive security,0.0,0.0,0.0
 2026-05-14,Unclassified,0.0,0.0,0.0
+2026-05-14,Offensive security,0.0,0.0,0.0
 2026-05-14,Finance & trading,0.0,5.57143,0.1013
 2026-05-14,ML research & training,0.0,0.0,0.0
 2026-05-14,Data & databases,0.0,0.0,0.0
@@ -3498,8 +3498,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-15,"Media, music & creative",0.0,0.0,0.0
 2026-05-15,Generative media,2.0,1.71429,0.03117
 2026-05-15,RAG & knowledge,0.0,0.0,0.0
-2026-05-15,Offensive security,0.0,0.0,0.0
 2026-05-15,Unclassified,0.0,0.0,0.0
+2026-05-15,Offensive security,0.0,0.0,0.0
 2026-05-15,Finance & trading,5.0,4.85714,0.08831
 2026-05-15,ML research & training,4.0,0.57143,0.01039
 2026-05-15,Data & databases,0.0,0.0,0.0
@@ -3524,8 +3524,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-16,"Media, music & creative",0.0,0.0,0.0
 2026-05-16,Generative media,7.0,1.71429,0.03117
 2026-05-16,RAG & knowledge,0.0,0.0,0.0
-2026-05-16,Offensive security,0.0,0.0,0.0
 2026-05-16,Unclassified,0.0,0.0,0.0
+2026-05-16,Offensive security,0.0,0.0,0.0
 2026-05-16,Finance & trading,0.0,3.42857,0.06234
 2026-05-16,ML research & training,0.0,0.57143,0.01039
 2026-05-16,Data & databases,0.0,0.0,0.0
@@ -3550,8 +3550,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-17,"Media, music & creative",0.0,0.0,0.0
 2026-05-17,Generative media,13.0,3.57143,0.06545
 2026-05-17,RAG & knowledge,0.0,0.0,0.0
-2026-05-17,Offensive security,0.0,0.0,0.0
 2026-05-17,Unclassified,0.0,0.0,0.0
+2026-05-17,Offensive security,0.0,0.0,0.0
 2026-05-17,Finance & trading,0.0,2.0,0.03665
 2026-05-17,ML research & training,0.0,0.57143,0.01047
 2026-05-17,Data & databases,0.0,0.0,0.0
@@ -3576,8 +3576,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-18,"Media, music & creative",0.0,0.0,0.0
 2026-05-18,Generative media,6.0,4.42857,0.08115
 2026-05-18,RAG & knowledge,0.0,0.0,0.0
-2026-05-18,Offensive security,0.0,0.0,0.0
 2026-05-18,Unclassified,0.0,0.0,0.0
+2026-05-18,Offensive security,0.0,0.0,0.0
 2026-05-18,Finance & trading,0.0,0.71429,0.01309
 2026-05-18,ML research & training,0.0,0.57143,0.01047
 2026-05-18,Data & databases,0.0,0.0,0.0
@@ -3602,8 +3602,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-19,"Media, music & creative",0.0,0.0,0.0
 2026-05-19,Generative media,6.0,5.14286,0.09424
 2026-05-19,RAG & knowledge,0.0,0.0,0.0
-2026-05-19,Offensive security,0.0,0.0,0.0
 2026-05-19,Unclassified,0.0,0.0,0.0
+2026-05-19,Offensive security,0.0,0.0,0.0
 2026-05-19,Finance & trading,0.0,0.71429,0.01309
 2026-05-19,ML research & training,0.0,0.57143,0.01047
 2026-05-19,Data & databases,0.0,0.0,0.0
@@ -3628,8 +3628,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-20,"Media, music & creative",0.0,0.0,0.0
 2026-05-20,Generative media,0.0,5.14286,0.09424
 2026-05-20,RAG & knowledge,0.0,0.0,0.0
-2026-05-20,Offensive security,0.0,0.0,0.0
 2026-05-20,Unclassified,0.0,0.0,0.0
+2026-05-20,Offensive security,0.0,0.0,0.0
 2026-05-20,Finance & trading,0.0,0.71429,0.01309
 2026-05-20,ML research & training,0.0,0.57143,0.01047
 2026-05-20,Data & databases,0.0,0.0,0.0
@@ -3654,8 +3654,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-21,"Media, music & creative",0.0,0.0,0.0
 2026-05-21,Generative media,0.0,4.85714,0.08901
 2026-05-21,RAG & knowledge,0.0,0.0,0.0
-2026-05-21,Offensive security,0.0,0.0,0.0
 2026-05-21,Unclassified,0.0,0.0,0.0
+2026-05-21,Offensive security,0.0,0.0,0.0
 2026-05-21,Finance & trading,0.0,0.71429,0.01309
 2026-05-21,ML research & training,0.0,0.57143,0.01047
 2026-05-21,Data & databases,0.0,0.0,0.0
@@ -3680,8 +3680,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-22,"Media, music & creative",0.0,0.0,0.0
 2026-05-22,Generative media,0.0,4.57143,0.08377
 2026-05-22,RAG & knowledge,0.0,0.0,0.0
-2026-05-22,Offensive security,0.0,0.0,0.0
 2026-05-22,Unclassified,0.0,0.0,0.0
+2026-05-22,Offensive security,0.0,0.0,0.0
 2026-05-22,Finance & trading,0.0,0.0,0.0
 2026-05-22,ML research & training,0.0,0.0,0.0
 2026-05-22,Data & databases,0.0,0.0,0.0
@@ -3706,8 +3706,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-23,"Media, music & creative",0.0,0.0,0.0
 2026-05-23,Generative media,0.0,3.57143,0.06545
 2026-05-23,RAG & knowledge,0.0,0.0,0.0
-2026-05-23,Offensive security,0.0,0.0,0.0
 2026-05-23,Unclassified,5.0,0.71429,0.01309
+2026-05-23,Offensive security,0.0,0.0,0.0
 2026-05-23,Finance & trading,0.0,0.0,0.0
 2026-05-23,ML research & training,0.0,0.0,0.0
 2026-05-23,Data & databases,0.0,0.0,0.0
@@ -3732,8 +3732,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-24,"Media, music & creative",0.0,0.0,0.0
 2026-05-24,Generative media,0.0,1.71429,0.03117
 2026-05-24,RAG & knowledge,0.0,0.0,0.0
-2026-05-24,Offensive security,0.0,0.0,0.0
 2026-05-24,Unclassified,0.0,0.71429,0.01299
+2026-05-24,Offensive security,0.0,0.0,0.0
 2026-05-24,Finance & trading,0.0,0.0,0.0
 2026-05-24,ML research & training,0.0,0.0,0.0
 2026-05-24,Data & databases,6.0,0.85714,0.01558
@@ -3758,8 +3758,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-25,"Media, music & creative",0.0,0.0,0.0
 2026-05-25,Generative media,0.0,0.85714,0.01558
 2026-05-25,RAG & knowledge,0.0,0.0,0.0
-2026-05-25,Offensive security,0.0,0.0,0.0
 2026-05-25,Unclassified,0.0,0.71429,0.01299
+2026-05-25,Offensive security,0.0,0.0,0.0
 2026-05-25,Finance & trading,1.0,0.14286,0.0026
 2026-05-25,ML research & training,0.0,0.0,0.0
 2026-05-25,Data & databases,0.0,0.85714,0.01558
@@ -3784,8 +3784,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-26,"Media, music & creative",0.0,0.0,0.0
 2026-05-26,Generative media,0.0,0.0,0.0
 2026-05-26,RAG & knowledge,0.0,0.0,0.0
-2026-05-26,Offensive security,0.0,0.0,0.0
 2026-05-26,Unclassified,0.0,0.71429,0.01299
+2026-05-26,Offensive security,0.0,0.0,0.0
 2026-05-26,Finance & trading,0.0,0.14286,0.0026
 2026-05-26,ML research & training,0.0,0.0,0.0
 2026-05-26,Data & databases,2.0,1.14286,0.02078
@@ -3810,8 +3810,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-27,"Media, music & creative",0.0,0.0,0.0
 2026-05-27,Generative media,0.0,0.0,0.0
 2026-05-27,RAG & knowledge,0.0,0.0,0.0
-2026-05-27,Offensive security,0.0,0.0,0.0
 2026-05-27,Unclassified,0.0,0.71429,0.01299
+2026-05-27,Offensive security,0.0,0.0,0.0
 2026-05-27,Finance & trading,0.0,0.14286,0.0026
 2026-05-27,ML research & training,0.0,0.0,0.0
 2026-05-27,Data & databases,0.0,1.14286,0.02078
@@ -3836,8 +3836,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-28,"Media, music & creative",10.0,1.42857,0.02597
 2026-05-28,Generative media,0.0,0.0,0.0
 2026-05-28,RAG & knowledge,0.0,0.0,0.0
-2026-05-28,Offensive security,0.0,0.0,0.0
 2026-05-28,Unclassified,0.0,0.71429,0.01299
+2026-05-28,Offensive security,0.0,0.0,0.0
 2026-05-28,Finance & trading,3.0,0.57143,0.01039
 2026-05-28,ML research & training,0.0,0.0,0.0
 2026-05-28,Data & databases,0.0,1.14286,0.02078
@@ -3862,8 +3862,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-29,"Media, music & creative",10.0,2.85714,0.05195
 2026-05-29,Generative media,0.0,0.0,0.0
 2026-05-29,RAG & knowledge,3.0,0.42857,0.00779
-2026-05-29,Offensive security,0.0,0.0,0.0
 2026-05-29,Unclassified,0.0,0.71429,0.01299
+2026-05-29,Offensive security,0.0,0.0,0.0
 2026-05-29,Finance & trading,0.0,0.57143,0.01039
 2026-05-29,ML research & training,0.0,0.0,0.0
 2026-05-29,Data & databases,0.0,1.14286,0.02078
@@ -3888,8 +3888,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-30,"Media, music & creative",10.0,4.28571,0.07792
 2026-05-30,Generative media,0.0,0.0,0.0
 2026-05-30,RAG & knowledge,9.0,1.71429,0.03117
-2026-05-30,Offensive security,0.0,0.0,0.0
 2026-05-30,Unclassified,0.0,0.0,0.0
+2026-05-30,Offensive security,0.0,0.0,0.0
 2026-05-30,Finance & trading,0.0,0.57143,0.01039
 2026-05-30,ML research & training,0.0,0.0,0.0
 2026-05-30,Data & databases,0.0,1.14286,0.02078
@@ -3914,8 +3914,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-05-31,"Media, music & creative",9.0,5.57143,0.1013
 2026-05-31,Generative media,3.0,0.42857,0.00779
 2026-05-31,RAG & knowledge,10.0,3.14286,0.05714
-2026-05-31,Offensive security,0.0,0.0,0.0
 2026-05-31,Unclassified,0.0,0.0,0.0
+2026-05-31,Offensive security,0.0,0.0,0.0
 2026-05-31,Finance & trading,0.0,0.57143,0.01039
 2026-05-31,ML research & training,0.0,0.0,0.0
 2026-05-31,Data & databases,0.0,0.28571,0.00519
@@ -3940,8 +3940,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-01,"Media, music & creative",10.0,7.0,0.12727
 2026-06-01,Generative media,4.0,1.0,0.01818
 2026-06-01,RAG & knowledge,9.0,4.42857,0.08052
-2026-06-01,Offensive security,0.0,0.0,0.0
 2026-06-01,Unclassified,0.0,0.0,0.0
+2026-06-01,Offensive security,0.0,0.0,0.0
 2026-06-01,Finance & trading,0.0,0.42857,0.00779
 2026-06-01,ML research & training,0.0,0.0,0.0
 2026-06-01,Data & databases,8.0,1.42857,0.02597
@@ -3966,8 +3966,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-02,"Media, music & creative",7.0,8.0,0.14545
 2026-06-02,Generative media,0.0,1.0,0.01818
 2026-06-02,RAG & knowledge,10.0,5.85714,0.10649
-2026-06-02,Offensive security,0.0,0.0,0.0
 2026-06-02,Unclassified,0.0,0.0,0.0
+2026-06-02,Offensive security,0.0,0.0,0.0
 2026-06-02,Finance & trading,0.0,0.42857,0.00779
 2026-06-02,ML research & training,0.0,0.0,0.0
 2026-06-02,Data & databases,6.0,2.0,0.03636
@@ -3992,8 +3992,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-03,"Media, music & creative",0.0,8.0,0.14545
 2026-06-03,Generative media,4.0,1.57143,0.02857
 2026-06-03,RAG & knowledge,9.0,7.14286,0.12987
-2026-06-03,Offensive security,5.0,0.71429,0.01299
 2026-06-03,Unclassified,0.0,0.0,0.0
+2026-06-03,Offensive security,5.0,0.71429,0.01299
 2026-06-03,Finance & trading,0.0,0.42857,0.00779
 2026-06-03,ML research & training,3.0,0.42857,0.00779
 2026-06-03,Data & databases,7.0,3.0,0.05455
@@ -4018,8 +4018,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-04,"Media, music & creative",0.0,6.57143,0.11948
 2026-06-04,Generative media,0.0,1.57143,0.02857
 2026-06-04,RAG & knowledge,9.0,8.42857,0.15325
-2026-06-04,Offensive security,8.0,1.85714,0.03377
 2026-06-04,Unclassified,2.0,0.28571,0.00519
+2026-06-04,Offensive security,8.0,1.85714,0.03377
 2026-06-04,Finance & trading,0.0,0.0,0.0
 2026-06-04,ML research & training,0.0,0.42857,0.00779
 2026-06-04,Data & databases,4.0,3.57143,0.06494
@@ -4044,8 +4044,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-05,"Media, music & creative",0.0,5.14286,0.09351
 2026-06-05,Generative media,0.0,1.57143,0.02857
 2026-06-05,RAG & knowledge,7.0,9.0,0.16364
-2026-06-05,Offensive security,1.0,2.0,0.03636
 2026-06-05,Unclassified,0.0,0.28571,0.00519
+2026-06-05,Offensive security,1.0,2.0,0.03636
 2026-06-05,Finance & trading,0.0,0.0,0.0
 2026-06-05,ML research & training,0.0,0.42857,0.00779
 2026-06-05,Data & databases,0.0,3.57143,0.06494
@@ -4070,8 +4070,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-06,"Media, music & creative",0.0,3.71429,0.06753
 2026-06-06,Generative media,0.0,1.57143,0.02857
 2026-06-06,RAG & knowledge,1.0,7.85714,0.14286
-2026-06-06,Offensive security,0.0,2.0,0.03636
 2026-06-06,Unclassified,0.0,0.28571,0.00519
+2026-06-06,Offensive security,0.0,2.0,0.03636
 2026-06-06,Finance & trading,0.0,0.0,0.0
 2026-06-06,ML research & training,0.0,0.42857,0.00779
 2026-06-06,Data & databases,0.0,3.57143,0.06494
@@ -4096,8 +4096,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-07,"Media, music & creative",0.0,2.42857,0.04416
 2026-06-07,Generative media,0.0,1.14286,0.02078
 2026-06-07,RAG & knowledge,0.0,6.42857,0.11688
-2026-06-07,Offensive security,2.0,2.28571,0.04156
 2026-06-07,Unclassified,1.0,0.42857,0.00779
+2026-06-07,Offensive security,2.0,2.28571,0.04156
 2026-06-07,Finance & trading,0.0,0.0,0.0
 2026-06-07,ML research & training,0.0,0.42857,0.00779
 2026-06-07,Data & databases,0.0,3.57143,0.06494
@@ -4122,8 +4122,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-08,"Media, music & creative",0.0,1.0,0.01818
 2026-06-08,Generative media,0.0,0.57143,0.01039
 2026-06-08,RAG & knowledge,0.0,5.14286,0.09351
-2026-06-08,Offensive security,0.0,2.28571,0.04156
 2026-06-08,Unclassified,0.0,0.42857,0.00779
+2026-06-08,Offensive security,0.0,2.28571,0.04156
 2026-06-08,Finance & trading,1.0,0.14286,0.0026
 2026-06-08,ML research & training,9.0,1.71429,0.03117
 2026-06-08,Data & databases,0.0,2.42857,0.04416
@@ -4148,8 +4148,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-09,"Media, music & creative",0.0,0.0,0.0
 2026-06-09,Generative media,0.0,0.57143,0.01039
 2026-06-09,RAG & knowledge,7.0,4.71429,0.08571
-2026-06-09,Offensive security,0.0,2.28571,0.04156
 2026-06-09,Unclassified,0.0,0.42857,0.00779
+2026-06-09,Offensive security,0.0,2.28571,0.04156
 2026-06-09,Finance & trading,9.0,1.42857,0.02597
 2026-06-09,ML research & training,0.0,1.71429,0.03117
 2026-06-09,Data & databases,0.0,1.57143,0.02857
@@ -4174,8 +4174,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-10,"Media, music & creative",0.0,0.0,0.0
 2026-06-10,Generative media,0.0,0.0,0.0
 2026-06-10,RAG & knowledge,6.0,4.28571,0.07792
-2026-06-10,Offensive security,0.0,1.57143,0.02857
 2026-06-10,Unclassified,0.0,0.42857,0.00779
+2026-06-10,Offensive security,0.0,1.57143,0.02857
 2026-06-10,Finance & trading,9.0,2.71429,0.04935
 2026-06-10,ML research & training,15.0,3.42857,0.06234
 2026-06-10,Data & databases,0.0,0.57143,0.01039
@@ -4200,8 +4200,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-11,"Media, music & creative",2.0,0.28571,0.00519
 2026-06-11,Generative media,0.0,0.0,0.0
 2026-06-11,RAG & knowledge,8.0,4.14286,0.07532
-2026-06-11,Offensive security,6.0,1.28571,0.02338
 2026-06-11,Unclassified,0.0,0.14286,0.0026
+2026-06-11,Offensive security,6.0,1.28571,0.02338
 2026-06-11,Finance & trading,0.0,2.71429,0.04935
 2026-06-11,ML research & training,0.0,3.42857,0.06234
 2026-06-11,Data & databases,0.0,0.0,0.0
@@ -4226,8 +4226,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-12,"Media, music & creative",0.0,0.28571,0.00519
 2026-06-12,Generative media,0.0,0.0,0.0
 2026-06-12,RAG & knowledge,3.0,3.57143,0.06494
-2026-06-12,Offensive security,5.0,1.85714,0.03377
 2026-06-12,Unclassified,1.0,0.28571,0.00519
+2026-06-12,Offensive security,5.0,1.85714,0.03377
 2026-06-12,Finance & trading,0.0,2.71429,0.04935
 2026-06-12,ML research & training,0.0,3.42857,0.06234
 2026-06-12,Data & databases,0.0,0.0,0.0
@@ -4252,8 +4252,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-13,"Media, music & creative",0.0,0.28571,0.00519
 2026-06-13,Generative media,0.0,0.0,0.0
 2026-06-13,RAG & knowledge,4.0,4.0,0.07273
-2026-06-13,Offensive security,0.0,1.85714,0.03377
 2026-06-13,Unclassified,0.0,0.28571,0.00519
+2026-06-13,Offensive security,0.0,1.85714,0.03377
 2026-06-13,Finance & trading,0.0,2.71429,0.04935
 2026-06-13,ML research & training,0.0,3.42857,0.06234
 2026-06-13,Data & databases,0.0,0.0,0.0
@@ -4278,8 +4278,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-14,"Media, music & creative",0.0,0.28571,0.00519
 2026-06-14,Generative media,0.0,0.0,0.0
 2026-06-14,RAG & knowledge,0.0,4.0,0.07273
-2026-06-14,Offensive security,0.0,1.57143,0.02857
 2026-06-14,Unclassified,0.0,0.14286,0.0026
+2026-06-14,Offensive security,0.0,1.57143,0.02857
 2026-06-14,Finance & trading,0.0,2.71429,0.04935
 2026-06-14,ML research & training,0.0,3.42857,0.06234
 2026-06-14,Data & databases,0.0,0.0,0.0
@@ -4304,8 +4304,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-15,"Media, music & creative",0.0,0.28571,0.00519
 2026-06-15,Generative media,0.0,0.0,0.0
 2026-06-15,RAG & knowledge,0.0,4.0,0.07273
-2026-06-15,Offensive security,0.0,1.57143,0.02857
 2026-06-15,Unclassified,0.0,0.14286,0.0026
+2026-06-15,Offensive security,0.0,1.57143,0.02857
 2026-06-15,Finance & trading,0.0,2.57143,0.04675
 2026-06-15,ML research & training,0.0,2.14286,0.03896
 2026-06-15,Data & databases,0.0,0.0,0.0
@@ -4330,8 +4330,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-16,"Media, music & creative",0.0,0.28571,0.00519
 2026-06-16,Generative media,0.0,0.0,0.0
 2026-06-16,RAG & knowledge,0.0,3.0,0.05455
-2026-06-16,Offensive security,0.0,1.57143,0.02857
 2026-06-16,Unclassified,0.0,0.14286,0.0026
+2026-06-16,Offensive security,0.0,1.57143,0.02857
 2026-06-16,Finance & trading,0.0,1.28571,0.02338
 2026-06-16,ML research & training,0.0,2.14286,0.03896
 2026-06-16,Data & databases,0.0,0.0,0.0
@@ -4356,8 +4356,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-17,"Media, music & creative",0.0,0.28571,0.00519
 2026-06-17,Generative media,1.0,0.14286,0.0026
 2026-06-17,RAG & knowledge,0.0,2.14286,0.03896
-2026-06-17,Offensive security,0.0,1.57143,0.02857
 2026-06-17,Unclassified,0.0,0.14286,0.0026
+2026-06-17,Offensive security,0.0,1.57143,0.02857
 2026-06-17,Finance & trading,0.0,0.0,0.0
 2026-06-17,ML research & training,0.0,0.0,0.0
 2026-06-17,Data & databases,0.0,0.0,0.0
@@ -4382,8 +4382,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-18,"Media, music & creative",4.0,0.57143,0.01039
 2026-06-18,Generative media,0.0,0.14286,0.0026
 2026-06-18,RAG & knowledge,0.0,1.0,0.01818
-2026-06-18,Offensive security,0.0,0.71429,0.01299
 2026-06-18,Unclassified,0.0,0.14286,0.0026
+2026-06-18,Offensive security,0.0,0.71429,0.01299
 2026-06-18,Finance & trading,0.0,0.0,0.0
 2026-06-18,ML research & training,5.0,0.71429,0.01299
 2026-06-18,Data & databases,0.0,0.0,0.0
@@ -4408,8 +4408,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-19,"Media, music & creative",0.0,0.57143,0.01039
 2026-06-19,Generative media,0.0,0.14286,0.0026
 2026-06-19,RAG & knowledge,3.0,1.0,0.01818
-2026-06-19,Offensive security,0.0,0.0,0.0
 2026-06-19,Unclassified,0.0,0.0,0.0
+2026-06-19,Offensive security,0.0,0.0,0.0
 2026-06-19,Finance & trading,0.0,0.0,0.0
 2026-06-19,ML research & training,10.0,2.14286,0.03896
 2026-06-19,Data & databases,0.0,0.0,0.0
@@ -4434,8 +4434,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-20,"Media, music & creative",0.0,0.57143,0.01039
 2026-06-20,Generative media,0.0,0.14286,0.0026
 2026-06-20,RAG & knowledge,0.0,0.42857,0.00779
-2026-06-20,Offensive security,0.0,0.0,0.0
 2026-06-20,Unclassified,0.0,0.0,0.0
+2026-06-20,Offensive security,0.0,0.0,0.0
 2026-06-20,Finance & trading,0.0,0.0,0.0
 2026-06-20,ML research & training,9.0,3.42857,0.06234
 2026-06-20,Data & databases,0.0,0.0,0.0
@@ -4460,8 +4460,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-21,"Media, music & creative",0.0,0.57143,0.01039
 2026-06-21,Generative media,0.0,0.14286,0.0026
 2026-06-21,RAG & knowledge,0.0,0.42857,0.00779
-2026-06-21,Offensive security,0.0,0.0,0.0
 2026-06-21,Unclassified,0.0,0.0,0.0
+2026-06-21,Offensive security,0.0,0.0,0.0
 2026-06-21,Finance & trading,0.0,0.0,0.0
 2026-06-21,ML research & training,5.0,4.14286,0.07532
 2026-06-21,Data & databases,7.0,1.0,0.01818
@@ -4486,8 +4486,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-22,"Media, music & creative",0.0,0.57143,0.01039
 2026-06-22,Generative media,0.0,0.14286,0.0026
 2026-06-22,RAG & knowledge,0.0,0.42857,0.00779
-2026-06-22,Offensive security,0.0,0.0,0.0
 2026-06-22,Unclassified,0.0,0.0,0.0
+2026-06-22,Offensive security,0.0,0.0,0.0
 2026-06-22,Finance & trading,0.0,0.0,0.0
 2026-06-22,ML research & training,0.0,4.14286,0.07532
 2026-06-22,Data & databases,7.0,2.0,0.03636
@@ -4512,8 +4512,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-23,"Media, music & creative",0.0,0.57143,0.01039
 2026-06-23,Generative media,0.0,0.14286,0.0026
 2026-06-23,RAG & knowledge,0.0,0.42857,0.00779
-2026-06-23,Offensive security,0.0,0.0,0.0
 2026-06-23,Unclassified,0.0,0.0,0.0
+2026-06-23,Offensive security,0.0,0.0,0.0
 2026-06-23,Finance & trading,0.0,0.0,0.0
 2026-06-23,ML research & training,0.0,4.14286,0.07532
 2026-06-23,Data & databases,2.0,2.28571,0.04156
@@ -4538,8 +4538,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-24,"Media, music & creative",0.0,0.57143,0.01039
 2026-06-24,Generative media,0.0,0.0,0.0
 2026-06-24,RAG & knowledge,0.0,0.42857,0.00779
-2026-06-24,Offensive security,0.0,0.0,0.0
 2026-06-24,Unclassified,0.0,0.0,0.0
+2026-06-24,Offensive security,0.0,0.0,0.0
 2026-06-24,Finance & trading,0.0,0.0,0.0
 2026-06-24,ML research & training,0.0,4.14286,0.07532
 2026-06-24,Data & databases,0.0,2.28571,0.04156
@@ -4564,8 +4564,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-25,"Media, music & creative",0.0,0.0,0.0
 2026-06-25,Generative media,0.0,0.0,0.0
 2026-06-25,RAG & knowledge,0.0,0.42857,0.00779
-2026-06-25,Offensive security,0.0,0.0,0.0
 2026-06-25,Unclassified,0.0,0.0,0.0
+2026-06-25,Offensive security,0.0,0.0,0.0
 2026-06-25,Finance & trading,0.0,0.0,0.0
 2026-06-25,ML research & training,0.0,3.42857,0.06234
 2026-06-25,Data & databases,0.0,2.28571,0.04156
@@ -4590,8 +4590,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-26,"Media, music & creative",0.0,0.0,0.0
 2026-06-26,Generative media,0.0,0.0,0.0
 2026-06-26,RAG & knowledge,0.0,0.0,0.0
-2026-06-26,Offensive security,0.0,0.0,0.0
 2026-06-26,Unclassified,0.0,0.0,0.0
+2026-06-26,Offensive security,0.0,0.0,0.0
 2026-06-26,Finance & trading,0.0,0.0,0.0
 2026-06-26,ML research & training,0.0,2.0,0.03636
 2026-06-26,Data & databases,0.0,2.28571,0.04156
@@ -4616,8 +4616,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-27,"Media, music & creative",0.0,0.0,0.0
 2026-06-27,Generative media,0.0,0.0,0.0
 2026-06-27,RAG & knowledge,0.0,0.0,0.0
-2026-06-27,Offensive security,0.0,0.0,0.0
 2026-06-27,Unclassified,0.0,0.0,0.0
+2026-06-27,Offensive security,0.0,0.0,0.0
 2026-06-27,Finance & trading,0.0,0.0,0.0
 2026-06-27,ML research & training,8.0,1.85714,0.03377
 2026-06-27,Data & databases,0.0,2.28571,0.04156
@@ -4642,8 +4642,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-28,"Media, music & creative",0.0,0.0,0.0
 2026-06-28,Generative media,0.0,0.0,0.0
 2026-06-28,RAG & knowledge,0.0,0.0,0.0
-2026-06-28,Offensive security,0.0,0.0,0.0
 2026-06-28,Unclassified,0.0,0.0,0.0
+2026-06-28,Offensive security,0.0,0.0,0.0
 2026-06-28,Finance & trading,0.0,0.0,0.0
 2026-06-28,ML research & training,8.0,2.28571,0.04156
 2026-06-28,Data & databases,0.0,1.28571,0.02338
@@ -4668,8 +4668,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-29,"Media, music & creative",0.0,0.0,0.0
 2026-06-29,Generative media,0.0,0.0,0.0
 2026-06-29,RAG & knowledge,0.0,0.0,0.0
-2026-06-29,Offensive security,0.0,0.0,0.0
 2026-06-29,Unclassified,0.0,0.0,0.0
+2026-06-29,Offensive security,0.0,0.0,0.0
 2026-06-29,Finance & trading,0.0,0.0,0.0
 2026-06-29,ML research & training,8.0,3.42857,0.06234
 2026-06-29,Data & databases,0.0,0.28571,0.00519
@@ -4694,8 +4694,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-06-30,"Media, music & creative",0.0,0.0,0.0
 2026-06-30,Generative media,0.0,0.0,0.0
 2026-06-30,RAG & knowledge,0.0,0.0,0.0
-2026-06-30,Offensive security,6.0,0.85714,0.01558
 2026-06-30,Unclassified,0.0,0.0,0.0
+2026-06-30,Offensive security,6.0,0.85714,0.01558
 2026-06-30,Finance & trading,0.0,0.0,0.0
 2026-06-30,ML research & training,5.0,4.14286,0.07532
 2026-06-30,Data & databases,0.0,0.0,0.0
@@ -4720,8 +4720,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-01,"Media, music & creative",10.0,1.42857,0.02597
 2026-07-01,Generative media,0.0,0.0,0.0
 2026-07-01,RAG & knowledge,0.0,0.0,0.0
-2026-07-01,Offensive security,9.0,2.14286,0.03896
 2026-07-01,Unclassified,0.0,0.0,0.0
+2026-07-01,Offensive security,9.0,2.14286,0.03896
 2026-07-01,Finance & trading,0.0,0.0,0.0
 2026-07-01,ML research & training,0.0,4.14286,0.07532
 2026-07-01,Data & databases,0.0,0.0,0.0
@@ -4746,8 +4746,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-02,"Media, music & creative",7.0,2.42857,0.04416
 2026-07-02,Generative media,0.0,0.0,0.0
 2026-07-02,RAG & knowledge,0.0,0.0,0.0
-2026-07-02,Offensive security,9.0,3.42857,0.06234
 2026-07-02,Unclassified,0.0,0.0,0.0
+2026-07-02,Offensive security,9.0,3.42857,0.06234
 2026-07-02,Finance & trading,0.0,0.0,0.0
 2026-07-02,ML research & training,0.0,4.14286,0.07532
 2026-07-02,Data & databases,0.0,0.0,0.0
@@ -4772,8 +4772,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-03,"Media, music & creative",7.0,3.42857,0.06234
 2026-07-03,Generative media,0.0,0.0,0.0
 2026-07-03,RAG & knowledge,0.0,0.0,0.0
-2026-07-03,Offensive security,10.0,4.85714,0.08831
 2026-07-03,Unclassified,2.0,0.28571,0.00519
+2026-07-03,Offensive security,10.0,4.85714,0.08831
 2026-07-03,Finance & trading,0.0,0.0,0.0
 2026-07-03,ML research & training,0.0,4.14286,0.07532
 2026-07-03,Data & databases,0.0,0.0,0.0
@@ -4798,8 +4798,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-04,"Media, music & creative",0.0,3.42857,0.06234
 2026-07-04,Generative media,0.0,0.0,0.0
 2026-07-04,RAG & knowledge,0.0,0.0,0.0
-2026-07-04,Offensive security,10.0,6.28571,0.11429
 2026-07-04,Unclassified,6.0,1.14286,0.02078
+2026-07-04,Offensive security,10.0,6.28571,0.11429
 2026-07-04,Finance & trading,0.0,0.0,0.0
 2026-07-04,ML research & training,0.0,3.0,0.05455
 2026-07-04,Data & databases,7.0,1.0,0.01818
@@ -4824,8 +4824,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-05,"Media, music & creative",0.0,3.42857,0.06234
 2026-07-05,Generative media,5.0,0.71429,0.01299
 2026-07-05,RAG & knowledge,0.0,0.0,0.0
-2026-07-05,Offensive security,7.0,7.28571,0.13247
 2026-07-05,Unclassified,0.0,1.14286,0.02078
+2026-07-05,Offensive security,7.0,7.28571,0.13247
 2026-07-05,Finance & trading,0.0,0.0,0.0
 2026-07-05,ML research & training,0.0,1.85714,0.03377
 2026-07-05,Data & databases,0.0,1.0,0.01818
@@ -4850,8 +4850,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-06,"Media, music & creative",0.0,3.42857,0.06234
 2026-07-06,Generative media,10.0,2.14286,0.03896
 2026-07-06,RAG & knowledge,0.0,0.0,0.0
-2026-07-06,Offensive security,1.0,7.42857,0.13506
 2026-07-06,Unclassified,0.0,1.14286,0.02078
+2026-07-06,Offensive security,1.0,7.42857,0.13506
 2026-07-06,Finance & trading,0.0,0.0,0.0
 2026-07-06,ML research & training,0.0,0.71429,0.01299
 2026-07-06,Data & databases,0.0,1.0,0.01818
@@ -4876,8 +4876,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-07,"Media, music & creative",0.0,3.42857,0.06234
 2026-07-07,Generative media,8.0,3.28571,0.05974
 2026-07-07,RAG & knowledge,0.0,0.0,0.0
-2026-07-07,Offensive security,0.0,6.57143,0.11948
 2026-07-07,Unclassified,0.0,1.14286,0.02078
+2026-07-07,Offensive security,0.0,6.57143,0.11948
 2026-07-07,Finance & trading,0.0,0.0,0.0
 2026-07-07,ML research & training,0.0,0.0,0.0
 2026-07-07,Data & databases,0.0,1.0,0.01818
@@ -4902,8 +4902,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-08,"Media, music & creative",0.0,2.0,0.03636
 2026-07-08,Generative media,9.0,4.57143,0.08312
 2026-07-08,RAG & knowledge,0.0,0.0,0.0
-2026-07-08,Offensive security,0.0,5.28571,0.0961
 2026-07-08,Unclassified,0.0,1.14286,0.02078
+2026-07-08,Offensive security,0.0,5.28571,0.0961
 2026-07-08,Finance & trading,0.0,0.0,0.0
 2026-07-08,ML research & training,0.0,0.0,0.0
 2026-07-08,Data & databases,0.0,1.0,0.01818
@@ -4928,8 +4928,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-09,"Media, music & creative",0.0,1.0,0.01818
 2026-07-09,Generative media,0.0,4.57143,0.08312
 2026-07-09,RAG & knowledge,0.0,0.0,0.0
-2026-07-09,Offensive security,0.0,4.0,0.07273
 2026-07-09,Unclassified,0.0,1.14286,0.02078
+2026-07-09,Offensive security,0.0,4.0,0.07273
 2026-07-09,Finance & trading,0.0,0.0,0.0
 2026-07-09,ML research & training,0.0,0.0,0.0
 2026-07-09,Data & databases,6.0,1.85714,0.03377
@@ -4954,8 +4954,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-10,"Media, music & creative",0.0,0.0,0.0
 2026-07-10,Generative media,0.0,4.57143,0.08312
 2026-07-10,RAG & knowledge,0.0,0.0,0.0
-2026-07-10,Offensive security,0.0,2.57143,0.04675
 2026-07-10,Unclassified,0.0,0.85714,0.01558
+2026-07-10,Offensive security,0.0,2.57143,0.04675
 2026-07-10,Finance & trading,0.0,0.0,0.0
 2026-07-10,ML research & training,0.0,0.0,0.0
 2026-07-10,Data & databases,0.0,1.85714,0.03377
@@ -4980,8 +4980,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-11,"Media, music & creative",0.0,0.0,0.0
 2026-07-11,Generative media,0.0,4.57143,0.08312
 2026-07-11,RAG & knowledge,0.0,0.0,0.0
-2026-07-11,Offensive security,0.0,1.14286,0.02078
 2026-07-11,Unclassified,0.0,0.0,0.0
+2026-07-11,Offensive security,0.0,1.14286,0.02078
 2026-07-11,Finance & trading,0.0,0.0,0.0
 2026-07-11,ML research & training,0.0,0.0,0.0
 2026-07-11,Data & databases,0.0,0.85714,0.01558
@@ -5006,8 +5006,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-12,"Media, music & creative",0.0,0.0,0.0
 2026-07-12,Generative media,0.0,3.85714,0.07013
 2026-07-12,RAG & knowledge,0.0,0.0,0.0
-2026-07-12,Offensive security,0.0,0.14286,0.0026
 2026-07-12,Unclassified,0.0,0.0,0.0
+2026-07-12,Offensive security,0.0,0.14286,0.0026
 2026-07-12,Finance & trading,0.0,0.0,0.0
 2026-07-12,ML research & training,0.0,0.0,0.0
 2026-07-12,Data & databases,0.0,0.85714,0.01558
@@ -5032,8 +5032,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-13,"Media, music & creative",0.0,0.0,0.0
 2026-07-13,Generative media,0.0,2.42857,0.04416
 2026-07-13,RAG & knowledge,0.0,0.0,0.0
-2026-07-13,Offensive security,0.0,0.0,0.0
 2026-07-13,Unclassified,0.0,0.0,0.0
+2026-07-13,Offensive security,0.0,0.0,0.0
 2026-07-13,Finance & trading,0.0,0.0,0.0
 2026-07-13,ML research & training,0.0,0.0,0.0
 2026-07-13,Data & databases,7.0,1.85714,0.03377
@@ -5058,8 +5058,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-14,"Media, music & creative",3.0,0.42857,0.00779
 2026-07-14,Generative media,0.0,1.28571,0.02338
 2026-07-14,RAG & knowledge,0.0,0.0,0.0
-2026-07-14,Offensive security,0.0,0.0,0.0
 2026-07-14,Unclassified,0.0,0.0,0.0
+2026-07-14,Offensive security,0.0,0.0,0.0
 2026-07-14,Finance & trading,0.0,0.0,0.0
 2026-07-14,ML research & training,0.0,0.0,0.0
 2026-07-14,Data & databases,0.0,1.85714,0.03377
@@ -5084,8 +5084,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-15,"Media, music & creative",2.0,0.71429,0.01299
 2026-07-15,Generative media,0.0,0.0,0.0
 2026-07-15,RAG & knowledge,0.0,0.0,0.0
-2026-07-15,Offensive security,0.0,0.0,0.0
 2026-07-15,Unclassified,0.0,0.0,0.0
+2026-07-15,Offensive security,0.0,0.0,0.0
 2026-07-15,Finance & trading,0.0,0.0,0.0
 2026-07-15,ML research & training,0.0,0.0,0.0
 2026-07-15,Data & databases,0.0,1.85714,0.03377
@@ -5110,8 +5110,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-16,"Media, music & creative",0.0,0.71429,0.01299
 2026-07-16,Generative media,0.0,0.0,0.0
 2026-07-16,RAG & knowledge,0.0,0.0,0.0
-2026-07-16,Offensive security,0.0,0.0,0.0
 2026-07-16,Unclassified,0.0,0.0,0.0
+2026-07-16,Offensive security,0.0,0.0,0.0
 2026-07-16,Finance & trading,0.0,0.0,0.0
 2026-07-16,ML research & training,0.0,0.0,0.0
 2026-07-16,Data & databases,0.0,1.0,0.01818
@@ -5136,8 +5136,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-17,"Media, music & creative",4.0,1.28571,0.02338
 2026-07-17,Generative media,0.0,0.0,0.0
 2026-07-17,RAG & knowledge,0.0,0.0,0.0
-2026-07-17,Offensive security,0.0,0.0,0.0
 2026-07-17,Unclassified,1.0,0.14286,0.0026
+2026-07-17,Offensive security,0.0,0.0,0.0
 2026-07-17,Finance & trading,0.0,0.0,0.0
 2026-07-17,ML research & training,0.0,0.0,0.0
 2026-07-17,Data & databases,10.0,2.42857,0.04416
@@ -5162,8 +5162,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-18,"Media, music & creative",0.0,1.28571,0.02338
 2026-07-18,Generative media,0.0,0.0,0.0
 2026-07-18,RAG & knowledge,0.0,0.0,0.0
-2026-07-18,Offensive security,0.0,0.0,0.0
 2026-07-18,Unclassified,5.0,0.85714,0.01558
+2026-07-18,Offensive security,0.0,0.0,0.0
 2026-07-18,Finance & trading,0.0,0.0,0.0
 2026-07-18,ML research & training,0.0,0.0,0.0
 2026-07-18,Data & databases,0.0,2.42857,0.04416
@@ -5188,8 +5188,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-19,"Media, music & creative",0.0,1.28571,0.02338
 2026-07-19,Generative media,0.0,0.0,0.0
 2026-07-19,RAG & knowledge,0.0,0.0,0.0
-2026-07-19,Offensive security,0.0,0.0,0.0
 2026-07-19,Unclassified,0.0,0.85714,0.01558
+2026-07-19,Offensive security,0.0,0.0,0.0
 2026-07-19,Finance & trading,0.0,0.0,0.0
 2026-07-19,ML research & training,0.0,0.0,0.0
 2026-07-19,Data & databases,9.0,3.71429,0.06753
@@ -5214,8 +5214,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-20,"Media, music & creative",0.0,1.28571,0.02338
 2026-07-20,Generative media,0.0,0.0,0.0
 2026-07-20,RAG & knowledge,0.0,0.0,0.0
-2026-07-20,Offensive security,0.0,0.0,0.0
 2026-07-20,Unclassified,4.0,1.42857,0.02597
+2026-07-20,Offensive security,0.0,0.0,0.0
 2026-07-20,Finance & trading,0.0,0.0,0.0
 2026-07-20,ML research & training,0.0,0.0,0.0
 2026-07-20,Data & databases,0.0,2.71429,0.04935
@@ -5240,8 +5240,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-21,"Media, music & creative",0.0,0.85714,0.01558
 2026-07-21,Generative media,0.0,0.0,0.0
 2026-07-21,RAG & knowledge,0.0,0.0,0.0
-2026-07-21,Offensive security,0.0,0.0,0.0
 2026-07-21,Unclassified,0.0,1.42857,0.02597
+2026-07-21,Offensive security,0.0,0.0,0.0
 2026-07-21,Finance & trading,0.0,0.0,0.0
 2026-07-21,ML research & training,0.0,0.0,0.0
 2026-07-21,Data & databases,0.0,2.71429,0.04935
@@ -5266,8 +5266,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-22,"Media, music & creative",0.0,0.57143,0.01039
 2026-07-22,Generative media,0.0,0.0,0.0
 2026-07-22,RAG & knowledge,0.0,0.0,0.0
-2026-07-22,Offensive security,0.0,0.0,0.0
 2026-07-22,Unclassified,0.0,1.42857,0.02597
+2026-07-22,Offensive security,0.0,0.0,0.0
 2026-07-22,Finance & trading,0.0,0.0,0.0
 2026-07-22,ML research & training,0.0,0.0,0.0
 2026-07-22,Data & databases,0.0,2.71429,0.04935
@@ -5292,8 +5292,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-23,"Media, music & creative",0.0,0.57143,0.01039
 2026-07-23,Generative media,0.0,0.0,0.0
 2026-07-23,RAG & knowledge,0.0,0.0,0.0
-2026-07-23,Offensive security,0.0,0.0,0.0
 2026-07-23,Unclassified,6.0,2.28571,0.04156
+2026-07-23,Offensive security,0.0,0.0,0.0
 2026-07-23,Finance & trading,2.0,0.28571,0.00519
 2026-07-23,ML research & training,0.0,0.0,0.0
 2026-07-23,Data & databases,0.0,2.71429,0.04935
@@ -5318,8 +5318,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-24,"Media, music & creative",0.0,0.0,0.0
 2026-07-24,Generative media,0.0,0.0,0.0
 2026-07-24,RAG & knowledge,0.0,0.0,0.0
-2026-07-24,Offensive security,0.0,0.0,0.0
 2026-07-24,Unclassified,10.0,3.57143,0.06494
+2026-07-24,Offensive security,0.0,0.0,0.0
 2026-07-24,Finance & trading,8.0,1.42857,0.02597
 2026-07-24,ML research & training,0.0,0.0,0.0
 2026-07-24,Data & databases,0.0,1.28571,0.02338
@@ -5344,8 +5344,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-25,"Media, music & creative",0.0,0.0,0.0
 2026-07-25,Generative media,0.0,0.0,0.0
 2026-07-25,RAG & knowledge,0.0,0.0,0.0
-2026-07-25,Offensive security,0.0,0.0,0.0
 2026-07-25,Unclassified,14.0,4.85714,0.08831
+2026-07-25,Offensive security,0.0,0.0,0.0
 2026-07-25,Finance & trading,6.0,2.28571,0.04156
 2026-07-25,ML research & training,0.0,0.0,0.0
 2026-07-25,Data & databases,0.0,1.28571,0.02338
@@ -5370,8 +5370,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-26,"Media, music & creative",0.0,0.0,0.0
 2026-07-26,Generative media,0.0,0.0,0.0
 2026-07-26,RAG & knowledge,0.0,0.0,0.0
-2026-07-26,Offensive security,0.0,0.0,0.0
 2026-07-26,Unclassified,10.0,6.28571,0.11429
+2026-07-26,Offensive security,0.0,0.0,0.0
 2026-07-26,Finance & trading,4.0,2.85714,0.05195
 2026-07-26,ML research & training,0.0,0.0,0.0
 2026-07-26,Data & databases,0.0,0.0,0.0
@@ -5396,8 +5396,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-27,"Media, music & creative",0.0,0.0,0.0
 2026-07-27,Generative media,0.0,0.0,0.0
 2026-07-27,RAG & knowledge,0.0,0.0,0.0
-2026-07-27,Offensive security,0.0,0.0,0.0
 2026-07-27,Unclassified,8.0,6.85714,0.12468
+2026-07-27,Offensive security,0.0,0.0,0.0
 2026-07-27,Finance & trading,1.0,3.0,0.05455
 2026-07-27,ML research & training,0.0,0.0,0.0
 2026-07-27,Data & databases,0.0,0.0,0.0
@@ -5422,8 +5422,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-28,"Media, music & creative",0.0,0.0,0.0
 2026-07-28,Generative media,0.0,0.0,0.0
 2026-07-28,RAG & knowledge,0.0,0.0,0.0
-2026-07-28,Offensive security,0.0,0.0,0.0
 2026-07-28,Unclassified,0.0,6.85714,0.12468
+2026-07-28,Offensive security,0.0,0.0,0.0
 2026-07-28,Finance & trading,3.0,3.42857,0.06234
 2026-07-28,ML research & training,0.0,0.0,0.0
 2026-07-28,Data & databases,5.0,0.71429,0.01299
@@ -5448,8 +5448,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-29,"Media, music & creative",0.0,0.0,0.0
 2026-07-29,Generative media,0.0,0.0,0.0
 2026-07-29,RAG & knowledge,0.0,0.0,0.0
-2026-07-29,Offensive security,0.0,0.0,0.0
 2026-07-29,Unclassified,0.0,6.85714,0.12468
+2026-07-29,Offensive security,0.0,0.0,0.0
 2026-07-29,Finance & trading,5.0,4.14286,0.07532
 2026-07-29,ML research & training,0.0,0.0,0.0
 2026-07-29,Data & databases,0.0,0.71429,0.01299
@@ -5474,8 +5474,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-30,"Media, music & creative",0.0,0.0,0.0
 2026-07-30,Generative media,0.0,0.0,0.0
 2026-07-30,RAG & knowledge,0.0,0.0,0.0
-2026-07-30,Offensive security,0.0,0.0,0.0
 2026-07-30,Unclassified,5.0,6.71429,0.12208
+2026-07-30,Offensive security,0.0,0.0,0.0
 2026-07-30,Finance & trading,0.0,3.85714,0.07013
 2026-07-30,ML research & training,4.0,0.57143,0.01039
 2026-07-30,Data & databases,0.0,0.71429,0.01299
@@ -5500,8 +5500,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-07-31,"Media, music & creative",0.0,0.0,0.0
 2026-07-31,Generative media,0.0,0.0,0.0
 2026-07-31,RAG & knowledge,0.0,0.0,0.0
-2026-07-31,Offensive security,6.0,0.85714,0.01558
 2026-07-31,Unclassified,0.0,5.28571,0.0961
+2026-07-31,Offensive security,6.0,0.85714,0.01558
 2026-07-31,Finance & trading,0.0,2.71429,0.04935
 2026-07-31,ML research & training,0.0,0.57143,0.01039
 2026-07-31,Data & databases,0.0,0.71429,0.01299
@@ -5526,8 +5526,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-01,"Media, music & creative",0.0,0.0,0.0
 2026-08-01,Generative media,0.0,0.0,0.0
 2026-08-01,RAG & knowledge,0.0,0.0,0.0
-2026-08-01,Offensive security,1.0,1.0,0.01818
 2026-08-01,Unclassified,0.0,3.28571,0.05974
+2026-08-01,Offensive security,1.0,1.0,0.01818
 2026-08-01,Finance & trading,0.0,1.85714,0.03377
 2026-08-01,ML research & training,0.0,0.57143,0.01039
 2026-08-01,Data & databases,0.0,0.71429,0.01299
@@ -5552,8 +5552,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-02,"Media, music & creative",0.0,0.0,0.0
 2026-08-02,Generative media,2.0,0.28571,0.00519
 2026-08-02,RAG & knowledge,0.0,0.0,0.0
-2026-08-02,Offensive security,0.0,1.0,0.01818
 2026-08-02,Unclassified,0.0,1.85714,0.03377
+2026-08-02,Offensive security,0.0,1.0,0.01818
 2026-08-02,Finance & trading,0.0,1.28571,0.02338
 2026-08-02,ML research & training,0.0,0.57143,0.01039
 2026-08-02,Data & databases,0.0,0.71429,0.01299
@@ -5578,8 +5578,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-03,"Media, music & creative",0.0,0.0,0.0
 2026-08-03,Generative media,0.0,0.28571,0.00519
 2026-08-03,RAG & knowledge,0.0,0.0,0.0
-2026-08-03,Offensive security,0.0,1.0,0.01818
 2026-08-03,Unclassified,0.0,0.71429,0.01299
+2026-08-03,Offensive security,0.0,1.0,0.01818
 2026-08-03,Finance & trading,0.0,1.14286,0.02078
 2026-08-03,ML research & training,0.0,0.57143,0.01039
 2026-08-03,Data & databases,0.0,0.71429,0.01299
@@ -5604,8 +5604,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-04,"Media, music & creative",0.0,0.0,0.0
 2026-08-04,Generative media,0.0,0.28571,0.00519
 2026-08-04,RAG & knowledge,0.0,0.0,0.0
-2026-08-04,Offensive security,0.0,1.0,0.01818
 2026-08-04,Unclassified,0.0,0.71429,0.01299
+2026-08-04,Offensive security,0.0,1.0,0.01818
 2026-08-04,Finance & trading,1.0,0.85714,0.01558
 2026-08-04,ML research & training,0.0,0.57143,0.01039
 2026-08-04,Data & databases,0.0,0.0,0.0
@@ -5630,8 +5630,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-05,"Media, music & creative",0.0,0.0,0.0
 2026-08-05,Generative media,0.0,0.28571,0.00519
 2026-08-05,RAG & knowledge,0.0,0.0,0.0
-2026-08-05,Offensive security,0.0,1.0,0.01818
 2026-08-05,Unclassified,0.0,0.71429,0.01299
+2026-08-05,Offensive security,0.0,1.0,0.01818
 2026-08-05,Finance & trading,0.0,0.14286,0.0026
 2026-08-05,ML research & training,0.0,0.57143,0.01039
 2026-08-05,Data & databases,0.0,0.0,0.0
@@ -5656,8 +5656,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-06,"Media, music & creative",0.0,0.0,0.0
 2026-08-06,Generative media,0.0,0.28571,0.00519
 2026-08-06,RAG & knowledge,0.0,0.0,0.0
-2026-08-06,Offensive security,0.0,1.0,0.01818
 2026-08-06,Unclassified,0.0,0.0,0.0
+2026-08-06,Offensive security,0.0,1.0,0.01818
 2026-08-06,Finance & trading,0.0,0.14286,0.0026
 2026-08-06,ML research & training,2.0,0.28571,0.00519
 2026-08-06,Data & databases,0.0,0.0,0.0
@@ -5682,8 +5682,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-07,"Media, music & creative",0.0,0.0,0.0
 2026-08-07,Generative media,0.0,0.28571,0.00519
 2026-08-07,RAG & knowledge,0.0,0.0,0.0
-2026-08-07,Offensive security,0.0,0.14286,0.0026
 2026-08-07,Unclassified,4.0,0.57143,0.01039
+2026-08-07,Offensive security,0.0,0.14286,0.0026
 2026-08-07,Finance & trading,0.0,0.14286,0.0026
 2026-08-07,ML research & training,0.0,0.28571,0.00519
 2026-08-07,Data & databases,0.0,0.0,0.0
@@ -5708,8 +5708,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-08,"Media, music & creative",0.0,0.0,0.0
 2026-08-08,Generative media,0.0,0.28571,0.00519
 2026-08-08,RAG & knowledge,0.0,0.0,0.0
-2026-08-08,Offensive security,0.0,0.0,0.0
 2026-08-08,Unclassified,1.0,0.71429,0.01299
+2026-08-08,Offensive security,0.0,0.0,0.0
 2026-08-08,Finance & trading,0.0,0.14286,0.0026
 2026-08-08,ML research & training,0.0,0.28571,0.00519
 2026-08-08,Data & databases,0.0,0.0,0.0
@@ -5734,8 +5734,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-09,"Media, music & creative",0.0,0.0,0.0
 2026-08-09,Generative media,0.0,0.0,0.0
 2026-08-09,RAG & knowledge,0.0,0.0,0.0
-2026-08-09,Offensive security,0.0,0.0,0.0
 2026-08-09,Unclassified,3.0,1.14286,0.02078
+2026-08-09,Offensive security,0.0,0.0,0.0
 2026-08-09,Finance & trading,0.0,0.14286,0.0026
 2026-08-09,ML research & training,0.0,0.28571,0.00519
 2026-08-09,Data & databases,0.0,0.0,0.0
@@ -5760,8 +5760,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-10,"Media, music & creative",0.0,0.0,0.0
 2026-08-10,Generative media,1.0,0.14286,0.0026
 2026-08-10,RAG & knowledge,9.0,1.28571,0.02338
-2026-08-10,Offensive security,0.0,0.0,0.0
 2026-08-10,Unclassified,6.0,2.0,0.03636
+2026-08-10,Offensive security,0.0,0.0,0.0
 2026-08-10,Finance & trading,0.0,0.14286,0.0026
 2026-08-10,ML research & training,0.0,0.28571,0.00519
 2026-08-10,Data & databases,0.0,0.0,0.0
@@ -5786,8 +5786,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-11,"Media, music & creative",0.0,0.0,0.0
 2026-08-11,Generative media,0.0,0.14286,0.0026
 2026-08-11,RAG & knowledge,0.0,1.28571,0.02338
-2026-08-11,Offensive security,0.0,0.0,0.0
 2026-08-11,Unclassified,0.0,2.0,0.03636
+2026-08-11,Offensive security,0.0,0.0,0.0
 2026-08-11,Finance & trading,0.0,0.0,0.0
 2026-08-11,ML research & training,0.0,0.28571,0.00519
 2026-08-11,Data & databases,8.0,1.14286,0.02078
@@ -5812,8 +5812,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-12,"Media, music & creative",0.0,0.0,0.0
 2026-08-12,Generative media,0.0,0.14286,0.0026
 2026-08-12,RAG & knowledge,5.0,2.0,0.03636
-2026-08-12,Offensive security,0.0,0.0,0.0
 2026-08-12,Unclassified,0.0,2.0,0.03636
+2026-08-12,Offensive security,0.0,0.0,0.0
 2026-08-12,Finance & trading,0.0,0.0,0.0
 2026-08-12,ML research & training,0.0,0.28571,0.00519
 2026-08-12,Data & databases,0.0,1.14286,0.02078
@@ -5838,8 +5838,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-13,"Media, music & creative",0.0,0.0,0.0
 2026-08-13,Generative media,0.0,0.14286,0.0026
 2026-08-13,RAG & knowledge,0.0,2.0,0.03636
-2026-08-13,Offensive security,0.0,0.0,0.0
 2026-08-13,Unclassified,0.0,2.0,0.03636
+2026-08-13,Offensive security,0.0,0.0,0.0
 2026-08-13,Finance & trading,5.0,0.71429,0.01299
 2026-08-13,ML research & training,0.0,0.0,0.0
 2026-08-13,Data & databases,4.0,1.71429,0.03117
@@ -5864,8 +5864,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-14,"Media, music & creative",0.0,0.0,0.0
 2026-08-14,Generative media,5.0,0.85714,0.01558
 2026-08-14,RAG & knowledge,0.0,2.0,0.03636
-2026-08-14,Offensive security,2.0,0.28571,0.00519
 2026-08-14,Unclassified,7.0,2.42857,0.04416
+2026-08-14,Offensive security,2.0,0.28571,0.00519
 2026-08-14,Finance & trading,0.0,0.71429,0.01299
 2026-08-14,ML research & training,0.0,0.0,0.0
 2026-08-14,Data & databases,0.0,1.71429,0.03117
@@ -5890,8 +5890,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-15,"Media, music & creative",0.0,0.0,0.0
 2026-08-15,Generative media,0.0,0.85714,0.01558
 2026-08-15,RAG & knowledge,0.0,2.0,0.03636
-2026-08-15,Offensive security,6.0,1.14286,0.02078
 2026-08-15,Unclassified,9.0,3.57143,0.06494
+2026-08-15,Offensive security,6.0,1.14286,0.02078
 2026-08-15,Finance & trading,0.0,0.71429,0.01299
 2026-08-15,ML research & training,0.0,0.0,0.0
 2026-08-15,Data & databases,0.0,1.71429,0.03117
@@ -5916,8 +5916,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-16,"Media, music & creative",0.0,0.0,0.0
 2026-08-16,Generative media,6.0,1.71429,0.03117
 2026-08-16,RAG & knowledge,0.0,2.0,0.03636
-2026-08-16,Offensive security,0.0,1.14286,0.02078
 2026-08-16,Unclassified,7.0,4.14286,0.07532
+2026-08-16,Offensive security,0.0,1.14286,0.02078
 2026-08-16,Finance & trading,0.0,0.71429,0.01299
 2026-08-16,ML research & training,0.0,0.0,0.0
 2026-08-16,Data & databases,0.0,1.71429,0.03117
@@ -5942,8 +5942,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-17,"Media, music & creative",0.0,0.0,0.0
 2026-08-17,Generative media,8.0,2.71429,0.05013
 2026-08-17,RAG & knowledge,0.0,0.71429,0.01319
-2026-08-17,Offensive security,0.0,1.14286,0.02111
 2026-08-17,Unclassified,13.0,5.14286,0.09499
+2026-08-17,Offensive security,0.0,1.14286,0.02111
 2026-08-17,Finance & trading,0.0,0.71429,0.01319
 2026-08-17,ML research & training,0.0,0.0,0.0
 2026-08-17,Data & databases,0.0,1.71429,0.03166
@@ -5968,8 +5968,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-18,"Media, music & creative",10.0,1.42857,0.02639
 2026-08-18,Generative media,0.0,2.71429,0.05013
 2026-08-18,RAG & knowledge,0.0,0.71429,0.01319
-2026-08-18,Offensive security,9.0,2.42857,0.04485
 2026-08-18,Unclassified,0.0,5.14286,0.09499
+2026-08-18,Offensive security,9.0,2.42857,0.04485
 2026-08-18,Finance & trading,8.0,1.85714,0.0343
 2026-08-18,ML research & training,0.0,0.0,0.0
 2026-08-18,Data & databases,0.0,0.57143,0.01055
@@ -5994,8 +5994,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-19,"Media, music & creative",13.0,3.28571,0.06069
 2026-08-19,Generative media,0.0,2.71429,0.05013
 2026-08-19,RAG & knowledge,0.0,0.0,0.0
-2026-08-19,Offensive security,0.0,2.42857,0.04485
 2026-08-19,Unclassified,4.0,5.71429,0.10554
+2026-08-19,Offensive security,0.0,2.42857,0.04485
 2026-08-19,Finance & trading,0.0,1.85714,0.0343
 2026-08-19,ML research & training,0.0,0.0,0.0
 2026-08-19,Data & databases,0.0,0.57143,0.01055
@@ -6020,8 +6020,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-20,"Media, music & creative",10.0,4.71429,0.08707
 2026-08-20,Generative media,0.0,2.71429,0.05013
 2026-08-20,RAG & knowledge,0.0,0.0,0.0
-2026-08-20,Offensive security,0.0,2.42857,0.04485
 2026-08-20,Unclassified,0.0,5.71429,0.10554
+2026-08-20,Offensive security,0.0,2.42857,0.04485
 2026-08-20,Finance & trading,6.0,2.0,0.03694
 2026-08-20,ML research & training,0.0,0.0,0.0
 2026-08-20,Data & databases,0.0,0.0,0.0
@@ -6046,8 +6046,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-21,"Media, music & creative",3.0,5.14286,0.09499
 2026-08-21,Generative media,0.0,2.0,0.03694
 2026-08-21,RAG & knowledge,0.0,0.0,0.0
-2026-08-21,Offensive security,0.0,2.14286,0.03958
 2026-08-21,Unclassified,0.0,4.71429,0.08707
+2026-08-21,Offensive security,0.0,2.14286,0.03958
 2026-08-21,Finance & trading,0.0,2.0,0.03694
 2026-08-21,ML research & training,10.0,1.42857,0.02639
 2026-08-21,Data & databases,0.0,0.0,0.0
@@ -6072,8 +6072,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-22,"Media, music & creative",8.0,6.28571,0.11609
 2026-08-22,Generative media,0.0,2.0,0.03694
 2026-08-22,RAG & knowledge,0.0,0.0,0.0
-2026-08-22,Offensive security,0.0,1.28571,0.02375
 2026-08-22,Unclassified,9.0,4.71429,0.08707
+2026-08-22,Offensive security,0.0,1.28571,0.02375
 2026-08-22,Finance & trading,0.0,2.0,0.03694
 2026-08-22,ML research & training,1.0,1.57143,0.02902
 2026-08-22,Data & databases,0.0,0.0,0.0
@@ -6098,8 +6098,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-23,"Media, music & creative",0.0,6.28571,0.11609
 2026-08-23,Generative media,0.0,1.14286,0.02111
 2026-08-23,RAG & knowledge,0.0,0.0,0.0
-2026-08-23,Offensive security,0.0,1.28571,0.02375
 2026-08-23,Unclassified,0.0,3.71429,0.0686
+2026-08-23,Offensive security,0.0,1.28571,0.02375
 2026-08-23,Finance & trading,0.0,2.0,0.03694
 2026-08-23,ML research & training,1.0,1.71429,0.03166
 2026-08-23,Data & databases,0.0,0.0,0.0
@@ -6124,8 +6124,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-24,"Media, music & creative",0.0,6.28571,0.11429
 2026-08-24,Generative media,0.0,0.0,0.0
 2026-08-24,RAG & knowledge,0.0,0.0,0.0
-2026-08-24,Offensive security,0.0,1.28571,0.02338
 2026-08-24,Unclassified,12.0,3.57143,0.06494
+2026-08-24,Offensive security,0.0,1.28571,0.02338
 2026-08-24,Finance & trading,0.0,2.0,0.03636
 2026-08-24,ML research & training,0.0,1.71429,0.03117
 2026-08-24,Data & databases,0.0,0.0,0.0
@@ -6150,8 +6150,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-25,"Media, music & creative",0.0,4.85714,0.08831
 2026-08-25,Generative media,0.0,0.0,0.0
 2026-08-25,RAG & knowledge,0.0,0.0,0.0
-2026-08-25,Offensive security,0.0,0.0,0.0
 2026-08-25,Unclassified,0.0,3.57143,0.06494
+2026-08-25,Offensive security,0.0,0.0,0.0
 2026-08-25,Finance & trading,0.0,0.85714,0.01558
 2026-08-25,ML research & training,0.0,1.71429,0.03117
 2026-08-25,Data & databases,0.0,0.0,0.0
@@ -6176,8 +6176,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-26,"Media, music & creative",0.0,3.0,0.05455
 2026-08-26,Generative media,0.0,0.0,0.0
 2026-08-26,RAG & knowledge,0.0,0.0,0.0
-2026-08-26,Offensive security,0.0,0.0,0.0
 2026-08-26,Unclassified,2.0,3.28571,0.05974
+2026-08-26,Offensive security,0.0,0.0,0.0
 2026-08-26,Finance & trading,0.0,0.85714,0.01558
 2026-08-26,ML research & training,0.0,1.71429,0.03117
 2026-08-26,Data & databases,0.0,0.0,0.0
@@ -6202,8 +6202,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-27,"Media, music & creative",0.0,1.57143,0.02857
 2026-08-27,Generative media,0.0,0.0,0.0
 2026-08-27,RAG & knowledge,0.0,0.0,0.0
-2026-08-27,Offensive security,0.0,0.0,0.0
 2026-08-27,Unclassified,4.0,3.85714,0.07013
+2026-08-27,Offensive security,0.0,0.0,0.0
 2026-08-27,Finance & trading,0.0,0.0,0.0
 2026-08-27,ML research & training,0.0,1.71429,0.03117
 2026-08-27,Data & databases,0.0,0.0,0.0
@@ -6228,8 +6228,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-28,"Media, music & creative",10.0,2.57143,0.04675
 2026-08-28,Generative media,0.0,0.0,0.0
 2026-08-28,RAG & knowledge,0.0,0.0,0.0
-2026-08-28,Offensive security,0.0,0.0,0.0
 2026-08-28,Unclassified,0.0,3.85714,0.07013
+2026-08-28,Offensive security,0.0,0.0,0.0
 2026-08-28,Finance & trading,0.0,0.0,0.0
 2026-08-28,ML research & training,0.0,0.28571,0.00519
 2026-08-28,Data & databases,0.0,0.0,0.0
@@ -6254,8 +6254,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-29,"Media, music & creative",7.0,2.42857,0.04416
 2026-08-29,Generative media,0.0,0.0,0.0
 2026-08-29,RAG & knowledge,0.0,0.0,0.0
-2026-08-29,Offensive security,0.0,0.0,0.0
 2026-08-29,Unclassified,0.0,2.57143,0.04675
+2026-08-29,Offensive security,0.0,0.0,0.0
 2026-08-29,Finance & trading,0.0,0.0,0.0
 2026-08-29,ML research & training,0.0,0.14286,0.0026
 2026-08-29,Data & databases,0.0,0.0,0.0
@@ -6280,8 +6280,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-30,"Media, music & creative",9.0,3.71429,0.06753
 2026-08-30,Generative media,0.0,0.0,0.0
 2026-08-30,RAG & knowledge,0.0,0.0,0.0
-2026-08-30,Offensive security,0.0,0.0,0.0
 2026-08-30,Unclassified,7.0,3.57143,0.06494
+2026-08-30,Offensive security,0.0,0.0,0.0
 2026-08-30,Finance & trading,0.0,0.0,0.0
 2026-08-30,ML research & training,0.0,0.0,0.0
 2026-08-30,Data & databases,0.0,0.0,0.0
@@ -6306,8 +6306,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-08-31,"Media, music & creative",0.0,3.71429,0.06753
 2026-08-31,Generative media,0.0,0.0,0.0
 2026-08-31,RAG & knowledge,0.0,0.0,0.0
-2026-08-31,Offensive security,0.0,0.0,0.0
 2026-08-31,Unclassified,0.0,1.85714,0.03377
+2026-08-31,Offensive security,0.0,0.0,0.0
 2026-08-31,Finance & trading,0.0,0.0,0.0
 2026-08-31,ML research & training,0.0,0.0,0.0
 2026-08-31,Data & databases,0.0,0.0,0.0
@@ -6332,8 +6332,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-01,"Media, music & creative",0.0,3.71429,0.06753
 2026-09-01,Generative media,0.0,0.0,0.0
 2026-09-01,RAG & knowledge,0.0,0.0,0.0
-2026-09-01,Offensive security,0.0,0.0,0.0
 2026-09-01,Unclassified,0.0,1.85714,0.03377
+2026-09-01,Offensive security,0.0,0.0,0.0
 2026-09-01,Finance & trading,0.0,0.0,0.0
 2026-09-01,ML research & training,0.0,0.0,0.0
 2026-09-01,Data & databases,0.0,0.0,0.0
@@ -6358,8 +6358,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-02,"Media, music & creative",0.0,3.71429,0.06753
 2026-09-02,Generative media,0.0,0.0,0.0
 2026-09-02,RAG & knowledge,0.0,0.0,0.0
-2026-09-02,Offensive security,0.0,0.0,0.0
 2026-09-02,Unclassified,0.0,1.57143,0.02857
+2026-09-02,Offensive security,0.0,0.0,0.0
 2026-09-02,Finance & trading,0.0,0.0,0.0
 2026-09-02,ML research & training,0.0,0.0,0.0
 2026-09-02,Data & databases,0.0,0.0,0.0
@@ -6384,8 +6384,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-03,"Media, music & creative",0.0,3.71429,0.06753
 2026-09-03,Generative media,7.0,1.0,0.01818
 2026-09-03,RAG & knowledge,0.0,0.0,0.0
-2026-09-03,Offensive security,0.0,0.0,0.0
 2026-09-03,Unclassified,0.0,1.0,0.01818
+2026-09-03,Offensive security,0.0,0.0,0.0
 2026-09-03,Finance & trading,6.0,0.85714,0.01558
 2026-09-03,ML research & training,9.0,1.28571,0.02338
 2026-09-03,Data & databases,0.0,0.0,0.0
@@ -6410,8 +6410,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-04,"Media, music & creative",0.0,2.28571,0.04156
 2026-09-04,Generative media,0.0,1.0,0.01818
 2026-09-04,RAG & knowledge,0.0,0.0,0.0
-2026-09-04,Offensive security,0.0,0.0,0.0
 2026-09-04,Unclassified,0.0,1.0,0.01818
+2026-09-04,Offensive security,0.0,0.0,0.0
 2026-09-04,Finance & trading,0.0,0.85714,0.01558
 2026-09-04,ML research & training,2.0,1.57143,0.02857
 2026-09-04,Data & databases,0.0,0.0,0.0
@@ -6436,8 +6436,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-05,"Media, music & creative",0.0,1.28571,0.02338
 2026-09-05,Generative media,0.0,1.0,0.01818
 2026-09-05,RAG & knowledge,0.0,0.0,0.0
-2026-09-05,Offensive security,1.0,0.14286,0.0026
 2026-09-05,Unclassified,0.0,1.0,0.01818
+2026-09-05,Offensive security,1.0,0.14286,0.0026
 2026-09-05,Finance & trading,0.0,0.85714,0.01558
 2026-09-05,ML research & training,0.0,1.57143,0.02857
 2026-09-05,Data & databases,0.0,0.0,0.0
@@ -6462,8 +6462,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-06,"Media, music & creative",0.0,0.0,0.0
 2026-09-06,Generative media,0.0,1.0,0.01818
 2026-09-06,RAG & knowledge,0.0,0.0,0.0
-2026-09-06,Offensive security,0.0,0.14286,0.0026
 2026-09-06,Unclassified,1.0,0.14286,0.0026
+2026-09-06,Offensive security,0.0,0.14286,0.0026
 2026-09-06,Finance & trading,0.0,0.85714,0.01558
 2026-09-06,ML research & training,0.0,1.57143,0.02857
 2026-09-06,Data & databases,0.0,0.0,0.0
@@ -6488,8 +6488,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-07,"Media, music & creative",0.0,0.0,0.0
 2026-09-07,Generative media,0.0,1.0,0.01818
 2026-09-07,RAG & knowledge,0.0,0.0,0.0
-2026-09-07,Offensive security,0.0,0.14286,0.0026
 2026-09-07,Unclassified,0.0,0.14286,0.0026
+2026-09-07,Offensive security,0.0,0.14286,0.0026
 2026-09-07,Finance & trading,0.0,0.85714,0.01558
 2026-09-07,ML research & training,0.0,1.57143,0.02857
 2026-09-07,Data & databases,0.0,0.0,0.0
@@ -6514,8 +6514,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-08,"Media, music & creative",0.0,0.0,0.0
 2026-09-08,Generative media,0.0,1.0,0.01818
 2026-09-08,RAG & knowledge,9.0,1.28571,0.02338
-2026-09-08,Offensive security,0.0,0.14286,0.0026
 2026-09-08,Unclassified,0.0,0.14286,0.0026
+2026-09-08,Offensive security,0.0,0.14286,0.0026
 2026-09-08,Finance & trading,0.0,0.85714,0.01558
 2026-09-08,ML research & training,0.0,1.57143,0.02857
 2026-09-08,Data & databases,0.0,0.0,0.0
@@ -6540,8 +6540,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-09,"Media, music & creative",0.0,0.0,0.0
 2026-09-09,Generative media,0.0,1.0,0.01818
 2026-09-09,RAG & knowledge,2.0,1.57143,0.02857
-2026-09-09,Offensive security,0.0,0.14286,0.0026
 2026-09-09,Unclassified,0.0,0.14286,0.0026
+2026-09-09,Offensive security,0.0,0.14286,0.0026
 2026-09-09,Finance & trading,0.0,0.85714,0.01558
 2026-09-09,ML research & training,0.0,1.57143,0.02857
 2026-09-09,Data & databases,0.0,0.0,0.0
@@ -6566,8 +6566,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-10,"Media, music & creative",0.0,0.0,0.0
 2026-09-10,Generative media,0.0,0.0,0.0
 2026-09-10,RAG & knowledge,0.0,1.57143,0.02857
-2026-09-10,Offensive security,0.0,0.14286,0.0026
 2026-09-10,Unclassified,0.0,0.14286,0.0026
+2026-09-10,Offensive security,0.0,0.14286,0.0026
 2026-09-10,Finance & trading,0.0,0.0,0.0
 2026-09-10,ML research & training,0.0,0.28571,0.00519
 2026-09-10,Data & databases,0.0,0.0,0.0
@@ -6592,8 +6592,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-11,"Media, music & creative",10.0,1.42857,0.02597
 2026-09-11,Generative media,0.0,0.0,0.0
 2026-09-11,RAG & knowledge,0.0,1.57143,0.02857
-2026-09-11,Offensive security,0.0,0.14286,0.0026
 2026-09-11,Unclassified,0.0,0.14286,0.0026
+2026-09-11,Offensive security,0.0,0.14286,0.0026
 2026-09-11,Finance & trading,0.0,0.0,0.0
 2026-09-11,ML research & training,0.0,0.0,0.0
 2026-09-11,Data & databases,0.0,0.0,0.0
@@ -6618,8 +6618,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-12,"Media, music & creative",14.0,3.42857,0.06234
 2026-09-12,Generative media,0.0,0.0,0.0
 2026-09-12,RAG & knowledge,3.0,2.0,0.03636
-2026-09-12,Offensive security,0.0,0.0,0.0
 2026-09-12,Unclassified,0.0,0.14286,0.0026
+2026-09-12,Offensive security,0.0,0.0,0.0
 2026-09-12,Finance & trading,0.0,0.0,0.0
 2026-09-12,ML research & training,0.0,0.0,0.0
 2026-09-12,Data & databases,0.0,0.0,0.0
@@ -6644,8 +6644,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-13,"Media, music & creative",16.0,5.71429,0.1039
 2026-09-13,Generative media,0.0,0.0,0.0
 2026-09-13,RAG & knowledge,0.0,2.0,0.03636
-2026-09-13,Offensive security,0.0,0.0,0.0
 2026-09-13,Unclassified,0.0,0.0,0.0
+2026-09-13,Offensive security,0.0,0.0,0.0
 2026-09-13,Finance & trading,0.0,0.0,0.0
 2026-09-13,ML research & training,0.0,0.0,0.0
 2026-09-13,Data & databases,0.0,0.0,0.0
@@ -6670,8 +6670,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-14,"Media, music & creative",8.0,6.85714,0.12468
 2026-09-14,Generative media,0.0,0.0,0.0
 2026-09-14,RAG & knowledge,0.0,2.0,0.03636
-2026-09-14,Offensive security,0.0,0.0,0.0
 2026-09-14,Unclassified,0.0,0.0,0.0
+2026-09-14,Offensive security,0.0,0.0,0.0
 2026-09-14,Finance & trading,0.0,0.0,0.0
 2026-09-14,ML research & training,0.0,0.0,0.0
 2026-09-14,Data & databases,0.0,0.0,0.0
@@ -6696,8 +6696,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-15,"Media, music & creative",0.0,6.85714,0.12468
 2026-09-15,Generative media,7.0,1.0,0.01818
 2026-09-15,RAG & knowledge,0.0,0.71429,0.01299
-2026-09-15,Offensive security,0.0,0.0,0.0
 2026-09-15,Unclassified,0.0,0.0,0.0
+2026-09-15,Offensive security,0.0,0.0,0.0
 2026-09-15,Finance & trading,0.0,0.0,0.0
 2026-09-15,ML research & training,0.0,0.0,0.0
 2026-09-15,Data & databases,0.0,0.0,0.0
@@ -6722,8 +6722,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-16,"Media, music & creative",0.0,6.85714,0.12468
 2026-09-16,Generative media,7.0,2.0,0.03636
 2026-09-16,RAG & knowledge,0.0,0.42857,0.00779
-2026-09-16,Offensive security,3.0,0.42857,0.00779
 2026-09-16,Unclassified,0.0,0.0,0.0
+2026-09-16,Offensive security,3.0,0.42857,0.00779
 2026-09-16,Finance & trading,0.0,0.0,0.0
 2026-09-16,ML research & training,0.0,0.0,0.0
 2026-09-16,Data & databases,0.0,0.0,0.0
@@ -6748,8 +6748,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-17,"Media, music & creative",0.0,6.85714,0.12468
 2026-09-17,Generative media,0.0,2.0,0.03636
 2026-09-17,RAG & knowledge,0.0,0.42857,0.00779
-2026-09-17,Offensive security,1.0,0.57143,0.01039
 2026-09-17,Unclassified,0.0,0.0,0.0
+2026-09-17,Offensive security,1.0,0.57143,0.01039
 2026-09-17,Finance & trading,0.0,0.0,0.0
 2026-09-17,ML research & training,0.0,0.0,0.0
 2026-09-17,Data & databases,0.0,0.0,0.0
@@ -6774,8 +6774,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-18,"Media, music & creative",0.0,5.42857,0.0987
 2026-09-18,Generative media,0.0,2.0,0.03636
 2026-09-18,RAG & knowledge,0.0,0.42857,0.00779
-2026-09-18,Offensive security,4.0,1.14286,0.02078
 2026-09-18,Unclassified,0.0,0.0,0.0
+2026-09-18,Offensive security,4.0,1.14286,0.02078
 2026-09-18,Finance & trading,0.0,0.0,0.0
 2026-09-18,ML research & training,0.0,0.0,0.0
 2026-09-18,Data & databases,0.0,0.0,0.0
@@ -6800,8 +6800,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-19,"Media, music & creative",0.0,3.42857,0.06234
 2026-09-19,Generative media,0.0,2.0,0.03636
 2026-09-19,RAG & knowledge,0.0,0.0,0.0
-2026-09-19,Offensive security,0.0,1.14286,0.02078
 2026-09-19,Unclassified,0.0,0.0,0.0
+2026-09-19,Offensive security,0.0,1.14286,0.02078
 2026-09-19,Finance & trading,0.0,0.0,0.0
 2026-09-19,ML research & training,0.0,0.0,0.0
 2026-09-19,Data & databases,0.0,0.0,0.0
@@ -6826,8 +6826,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-20,"Media, music & creative",0.0,1.14286,0.02078
 2026-09-20,Generative media,0.0,2.0,0.03636
 2026-09-20,RAG & knowledge,0.0,0.0,0.0
-2026-09-20,Offensive security,0.0,1.14286,0.02078
 2026-09-20,Unclassified,0.0,0.0,0.0
+2026-09-20,Offensive security,0.0,1.14286,0.02078
 2026-09-20,Finance & trading,5.0,0.71429,0.01299
 2026-09-20,ML research & training,4.0,0.57143,0.01039
 2026-09-20,Data & databases,1.0,0.14286,0.0026
@@ -6852,8 +6852,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-21,"Media, music & creative",0.0,0.0,0.0
 2026-09-21,Generative media,0.0,2.0,0.03636
 2026-09-21,RAG & knowledge,0.0,0.0,0.0
-2026-09-21,Offensive security,0.0,1.14286,0.02078
 2026-09-21,Unclassified,3.0,0.42857,0.00779
+2026-09-21,Offensive security,0.0,1.14286,0.02078
 2026-09-21,Finance & trading,7.0,1.71429,0.03117
 2026-09-21,ML research & training,2.0,0.85714,0.01558
 2026-09-21,Data & databases,0.0,0.14286,0.0026
@@ -6878,8 +6878,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-22,"Media, music & creative",2.0,0.28571,0.00519
 2026-09-22,Generative media,0.0,1.0,0.01818
 2026-09-22,RAG & knowledge,0.0,0.0,0.0
-2026-09-22,Offensive security,0.0,1.14286,0.02078
 2026-09-22,Unclassified,1.0,0.57143,0.01039
+2026-09-22,Offensive security,0.0,1.14286,0.02078
 2026-09-22,Finance & trading,13.0,3.57143,0.06494
 2026-09-22,ML research & training,0.0,0.85714,0.01558
 2026-09-22,Data & databases,0.0,0.14286,0.0026
@@ -6904,8 +6904,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-23,"Media, music & creative",0.0,0.28571,0.00524
 2026-09-23,Generative media,0.0,0.0,0.0
 2026-09-23,RAG & knowledge,0.0,0.0,0.0
-2026-09-23,Offensive security,0.0,0.71429,0.01309
 2026-09-23,Unclassified,0.0,0.57143,0.01047
+2026-09-23,Offensive security,0.0,0.71429,0.01309
 2026-09-23,Finance & trading,10.0,5.0,0.09162
 2026-09-23,ML research & training,0.0,0.85714,0.01571
 2026-09-23,Data & databases,0.0,0.14286,0.00262
@@ -6930,8 +6930,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-24,"Media, music & creative",0.0,0.28571,0.00524
 2026-09-24,Generative media,0.0,0.0,0.0
 2026-09-24,RAG & knowledge,0.0,0.0,0.0
-2026-09-24,Offensive security,0.0,0.57143,0.01047
 2026-09-24,Unclassified,0.0,0.57143,0.01047
+2026-09-24,Offensive security,0.0,0.57143,0.01047
 2026-09-24,Finance & trading,14.0,7.0,0.12827
 2026-09-24,ML research & training,0.0,0.85714,0.01571
 2026-09-24,Data & databases,0.0,0.14286,0.00262
@@ -6956,8 +6956,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-25,"Media, music & creative",5.0,1.0,0.01832
 2026-09-25,Generative media,0.0,0.0,0.0
 2026-09-25,RAG & knowledge,0.0,0.0,0.0
-2026-09-25,Offensive security,0.0,0.0,0.0
 2026-09-25,Unclassified,0.0,0.57143,0.01047
+2026-09-25,Offensive security,0.0,0.0,0.0
 2026-09-25,Finance & trading,4.0,7.57143,0.13874
 2026-09-25,ML research & training,0.0,0.85714,0.01571
 2026-09-25,Data & databases,0.0,0.14286,0.00262
@@ -6982,8 +6982,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-26,"Media, music & creative",0.0,1.0,0.01832
 2026-09-26,Generative media,0.0,0.0,0.0
 2026-09-26,RAG & knowledge,0.0,0.0,0.0
-2026-09-26,Offensive security,0.0,0.0,0.0
 2026-09-26,Unclassified,0.0,0.57143,0.01047
+2026-09-26,Offensive security,0.0,0.0,0.0
 2026-09-26,Finance & trading,0.0,7.57143,0.13874
 2026-09-26,ML research & training,0.0,0.85714,0.01571
 2026-09-26,Data & databases,0.0,0.14286,0.00262
@@ -7008,8 +7008,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-27,"Media, music & creative",0.0,1.0,0.01832
 2026-09-27,Generative media,0.0,0.0,0.0
 2026-09-27,RAG & knowledge,0.0,0.0,0.0
-2026-09-27,Offensive security,0.0,0.0,0.0
 2026-09-27,Unclassified,3.0,1.0,0.01832
+2026-09-27,Offensive security,0.0,0.0,0.0
 2026-09-27,Finance & trading,0.0,6.85714,0.12565
 2026-09-27,ML research & training,6.0,1.14286,0.02094
 2026-09-27,Data & databases,0.0,0.0,0.0
@@ -7034,8 +7034,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-28,"Media, music & creative",0.0,1.0,0.01837
 2026-09-28,Generative media,8.0,1.14286,0.021
 2026-09-28,RAG & knowledge,0.0,0.0,0.0
-2026-09-28,Offensive security,0.0,0.0,0.0
 2026-09-28,Unclassified,0.0,0.57143,0.0105
+2026-09-28,Offensive security,0.0,0.0,0.0
 2026-09-28,Finance & trading,0.0,5.85714,0.10761
 2026-09-28,ML research & training,0.0,0.85714,0.01575
 2026-09-28,Data & databases,0.0,0.0,0.0
@@ -7060,8 +7060,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-29,"Media, music & creative",0.0,0.71429,0.01323
 2026-09-29,Generative media,10.0,2.57143,0.04762
 2026-09-29,RAG & knowledge,0.0,0.0,0.0
-2026-09-29,Offensive security,0.0,0.0,0.0
 2026-09-29,Unclassified,0.0,0.42857,0.00794
+2026-09-29,Offensive security,0.0,0.0,0.0
 2026-09-29,Finance & trading,0.0,4.0,0.07407
 2026-09-29,ML research & training,0.0,0.85714,0.01587
 2026-09-29,Data & databases,0.0,0.0,0.0
@@ -7086,8 +7086,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-09-30,"Media, music & creative",0.0,0.71429,0.01312
 2026-09-30,Generative media,10.0,4.0,0.07349
 2026-09-30,RAG & knowledge,0.0,0.0,0.0
-2026-09-30,Offensive security,0.0,0.0,0.0
 2026-09-30,Unclassified,0.0,0.42857,0.00787
+2026-09-30,Offensive security,0.0,0.0,0.0
 2026-09-30,Finance & trading,0.0,2.57143,0.04724
 2026-09-30,ML research & training,0.0,0.85714,0.01575
 2026-09-30,Data & databases,0.0,0.0,0.0
@@ -7112,8 +7112,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-01,"Media, music & creative",5.0,1.42857,0.02625
 2026-10-01,Generative media,9.0,5.28571,0.09711
 2026-10-01,RAG & knowledge,0.0,0.0,0.0
-2026-10-01,Offensive security,0.0,0.0,0.0
 2026-10-01,Unclassified,0.0,0.42857,0.00787
+2026-10-01,Offensive security,0.0,0.0,0.0
 2026-10-01,Finance & trading,0.0,0.57143,0.0105
 2026-10-01,ML research & training,0.0,0.85714,0.01575
 2026-10-01,Data & databases,0.0,0.0,0.0
@@ -7138,8 +7138,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-02,"Media, music & creative",0.0,0.71429,0.01312
 2026-10-02,Generative media,0.0,5.28571,0.09711
 2026-10-02,RAG & knowledge,0.0,0.0,0.0
-2026-10-02,Offensive security,0.0,0.0,0.0
 2026-10-02,Unclassified,0.0,0.42857,0.00787
+2026-10-02,Offensive security,0.0,0.0,0.0
 2026-10-02,Finance & trading,0.0,0.0,0.0
 2026-10-02,ML research & training,0.0,0.85714,0.01575
 2026-10-02,Data & databases,0.0,0.0,0.0
@@ -7164,8 +7164,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-03,"Media, music & creative",0.0,0.71429,0.01312
 2026-10-03,Generative media,0.0,5.28571,0.09711
 2026-10-03,RAG & knowledge,0.0,0.0,0.0
-2026-10-03,Offensive security,0.0,0.0,0.0
 2026-10-03,Unclassified,0.0,0.42857,0.00787
+2026-10-03,Offensive security,0.0,0.0,0.0
 2026-10-03,Finance & trading,0.0,0.0,0.0
 2026-10-03,ML research & training,0.0,0.85714,0.01575
 2026-10-03,Data & databases,0.0,0.0,0.0
@@ -7190,8 +7190,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-04,"Media, music & creative",0.0,0.71429,0.01312
 2026-10-04,Generative media,0.0,5.28571,0.09711
 2026-10-04,RAG & knowledge,0.0,0.0,0.0
-2026-10-04,Offensive security,0.0,0.0,0.0
 2026-10-04,Unclassified,0.0,0.0,0.0
+2026-10-04,Offensive security,0.0,0.0,0.0
 2026-10-04,Finance & trading,0.0,0.0,0.0
 2026-10-04,ML research & training,0.0,0.0,0.0
 2026-10-04,Data & databases,0.0,0.0,0.0
@@ -7216,8 +7216,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-05,"Media, music & creative",0.0,0.71429,0.01309
 2026-10-05,Generative media,0.0,4.14286,0.07592
 2026-10-05,RAG & knowledge,0.0,0.0,0.0
-2026-10-05,Offensive security,0.0,0.0,0.0
 2026-10-05,Unclassified,0.0,0.0,0.0
+2026-10-05,Offensive security,0.0,0.0,0.0
 2026-10-05,Finance & trading,0.0,0.0,0.0
 2026-10-05,ML research & training,0.0,0.0,0.0
 2026-10-05,Data & databases,0.0,0.0,0.0
@@ -7242,8 +7242,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-06,"Media, music & creative",0.0,0.71429,0.01299
 2026-10-06,Generative media,0.0,2.71429,0.04935
 2026-10-06,RAG & knowledge,0.0,0.0,0.0
-2026-10-06,Offensive security,0.0,0.0,0.0
 2026-10-06,Unclassified,0.0,0.0,0.0
+2026-10-06,Offensive security,0.0,0.0,0.0
 2026-10-06,Finance & trading,0.0,0.0,0.0
 2026-10-06,ML research & training,0.0,0.0,0.0
 2026-10-06,Data & databases,0.0,0.0,0.0
@@ -7268,8 +7268,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-07,"Media, music & creative",0.0,0.71429,0.01299
 2026-10-07,Generative media,0.0,1.28571,0.02338
 2026-10-07,RAG & knowledge,0.0,0.0,0.0
-2026-10-07,Offensive security,0.0,0.0,0.0
 2026-10-07,Unclassified,0.0,0.0,0.0
+2026-10-07,Offensive security,0.0,0.0,0.0
 2026-10-07,Finance & trading,0.0,0.0,0.0
 2026-10-07,ML research & training,0.0,0.0,0.0
 2026-10-07,Data & databases,0.0,0.0,0.0
@@ -7294,8 +7294,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-08,"Media, music & creative",0.0,0.0,0.0
 2026-10-08,Generative media,0.0,0.0,0.0
 2026-10-08,RAG & knowledge,0.0,0.0,0.0
-2026-10-08,Offensive security,0.0,0.0,0.0
 2026-10-08,Unclassified,0.0,0.0,0.0
+2026-10-08,Offensive security,0.0,0.0,0.0
 2026-10-08,Finance & trading,0.0,0.0,0.0
 2026-10-08,ML research & training,0.0,0.0,0.0
 2026-10-08,Data & databases,0.0,0.0,0.0
@@ -7320,8 +7320,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-09,"Media, music & creative",3.0,0.42857,0.00781
 2026-10-09,Generative media,0.0,0.0,0.0
 2026-10-09,RAG & knowledge,0.0,0.0,0.0
-2026-10-09,Offensive security,0.0,0.0,0.0
 2026-10-09,Unclassified,0.0,0.0,0.0
+2026-10-09,Offensive security,0.0,0.0,0.0
 2026-10-09,Finance & trading,0.0,0.0,0.0
 2026-10-09,ML research & training,0.0,0.0,0.0
 2026-10-09,Data & databases,0.0,0.0,0.0
@@ -7346,8 +7346,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-10,"Media, music & creative",2.0,0.71429,0.01302
 2026-10-10,Generative media,0.0,0.0,0.0
 2026-10-10,RAG & knowledge,0.0,0.0,0.0
-2026-10-10,Offensive security,0.0,0.0,0.0
 2026-10-10,Unclassified,0.0,0.0,0.0
+2026-10-10,Offensive security,0.0,0.0,0.0
 2026-10-10,Finance & trading,0.0,0.0,0.0
 2026-10-10,ML research & training,0.0,0.0,0.0
 2026-10-10,Data & databases,0.0,0.0,0.0
@@ -7372,8 +7372,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-11,"Media, music & creative",8.0,1.85714,0.03385
 2026-10-11,Generative media,0.0,0.0,0.0
 2026-10-11,RAG & knowledge,0.0,0.0,0.0
-2026-10-11,Offensive security,0.0,0.0,0.0
 2026-10-11,Unclassified,0.0,0.0,0.0
+2026-10-11,Offensive security,0.0,0.0,0.0
 2026-10-11,Finance & trading,0.0,0.0,0.0
 2026-10-11,ML research & training,4.0,0.57143,0.01042
 2026-10-11,Data & databases,0.0,0.0,0.0
@@ -7398,8 +7398,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-12,"Media, music & creative",14.0,3.85714,0.07087
 2026-10-12,Generative media,0.0,0.0,0.0
 2026-10-12,RAG & knowledge,0.0,0.0,0.0
-2026-10-12,Offensive security,0.0,0.0,0.0
 2026-10-12,Unclassified,0.0,0.0,0.0
+2026-10-12,Offensive security,0.0,0.0,0.0
 2026-10-12,Finance & trading,0.0,0.0,0.0
 2026-10-12,ML research & training,5.0,1.28571,0.02362
 2026-10-12,Data & databases,0.0,0.0,0.0
@@ -7424,8 +7424,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-13,"Media, music & creative",16.0,6.14286,0.11316
 2026-10-13,Generative media,0.0,0.0,0.0
 2026-10-13,RAG & knowledge,0.0,0.0,0.0
-2026-10-13,Offensive security,0.0,0.0,0.0
 2026-10-13,Unclassified,0.0,0.0,0.0
+2026-10-13,Offensive security,0.0,0.0,0.0
 2026-10-13,Finance & trading,0.0,0.0,0.0
 2026-10-13,ML research & training,0.0,1.28571,0.02368
 2026-10-13,Data & databases,0.0,0.0,0.0
@@ -7450,8 +7450,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-14,"Media, music & creative",12.0,7.85714,0.14512
 2026-10-14,Generative media,8.0,1.14286,0.02111
 2026-10-14,RAG & knowledge,0.0,0.0,0.0
-2026-10-14,Offensive security,0.0,0.0,0.0
 2026-10-14,Unclassified,0.0,0.0,0.0
+2026-10-14,Offensive security,0.0,0.0,0.0
 2026-10-14,Finance & trading,0.0,0.0,0.0
 2026-10-14,ML research & training,0.0,1.28571,0.02375
 2026-10-14,Data & databases,0.0,0.0,0.0
@@ -7476,8 +7476,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-15,"Media, music & creative",0.0,7.85714,0.14512
 2026-10-15,Generative media,9.0,2.42857,0.04485
 2026-10-15,RAG & knowledge,0.0,0.0,0.0
-2026-10-15,Offensive security,0.0,0.0,0.0
 2026-10-15,Unclassified,0.0,0.0,0.0
+2026-10-15,Offensive security,0.0,0.0,0.0
 2026-10-15,Finance & trading,0.0,0.0,0.0
 2026-10-15,ML research & training,0.0,1.28571,0.02375
 2026-10-15,Data & databases,0.0,0.0,0.0
@@ -7502,8 +7502,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-16,"Media, music & creative",0.0,7.42857,0.13684
 2026-10-16,Generative media,6.0,3.28571,0.06053
 2026-10-16,RAG & knowledge,0.0,0.0,0.0
-2026-10-16,Offensive security,2.0,0.28571,0.00526
 2026-10-16,Unclassified,0.0,0.0,0.0
+2026-10-16,Offensive security,2.0,0.28571,0.00526
 2026-10-16,Finance & trading,0.0,0.0,0.0
 2026-10-16,ML research & training,0.0,1.28571,0.02368
 2026-10-16,Data & databases,0.0,0.0,0.0
@@ -7528,8 +7528,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-17,"Media, music & creative",0.0,7.14286,0.13158
 2026-10-17,Generative media,1.0,3.42857,0.06316
 2026-10-17,RAG & knowledge,0.0,0.0,0.0
-2026-10-17,Offensive security,0.0,0.28571,0.00526
 2026-10-17,Unclassified,0.0,0.0,0.0
+2026-10-17,Offensive security,0.0,0.28571,0.00526
 2026-10-17,Finance & trading,0.0,0.0,0.0
 2026-10-17,ML research & training,0.0,1.28571,0.02368
 2026-10-17,Data & databases,0.0,0.0,0.0
@@ -7554,8 +7554,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-18,"Media, music & creative",0.0,6.0,0.11053
 2026-10-18,Generative media,1.0,3.57143,0.06579
 2026-10-18,RAG & knowledge,0.0,0.0,0.0
-2026-10-18,Offensive security,0.0,0.28571,0.00526
 2026-10-18,Unclassified,0.0,0.0,0.0
+2026-10-18,Offensive security,0.0,0.28571,0.00526
 2026-10-18,Finance & trading,0.0,0.0,0.0
 2026-10-18,ML research & training,0.0,0.71429,0.01316
 2026-10-18,Data & databases,0.0,0.0,0.0
@@ -7580,8 +7580,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-19,"Media, music & creative",0.0,4.0,0.07311
 2026-10-19,Generative media,2.0,3.85714,0.0705
 2026-10-19,RAG & knowledge,0.0,0.0,0.0
-2026-10-19,Offensive security,0.0,0.28571,0.00522
 2026-10-19,Unclassified,0.0,0.0,0.0
+2026-10-19,Offensive security,0.0,0.28571,0.00522
 2026-10-19,Finance & trading,0.0,0.0,0.0
 2026-10-19,ML research & training,0.0,0.0,0.0
 2026-10-19,Data & databases,0.0,0.0,0.0
@@ -7606,8 +7606,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-20,"Media, music & creative",2.0,2.0,0.03646
 2026-10-20,Generative media,7.0,4.85714,0.08854
 2026-10-20,RAG & knowledge,0.0,0.0,0.0
-2026-10-20,Offensive security,0.0,0.28571,0.00521
 2026-10-20,Unclassified,3.0,0.42857,0.00781
+2026-10-20,Offensive security,0.0,0.28571,0.00521
 2026-10-20,Finance & trading,0.0,0.0,0.0
 2026-10-20,ML research & training,0.0,0.0,0.0
 2026-10-20,Data & databases,0.0,0.0,0.0
@@ -7632,8 +7632,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-21,"Media, music & creative",0.0,0.28571,0.00519
 2026-10-21,Generative media,6.0,4.57143,0.08312
 2026-10-21,RAG & knowledge,0.0,0.0,0.0
-2026-10-21,Offensive security,0.0,0.28571,0.00519
 2026-10-21,Unclassified,0.0,0.42857,0.00779
+2026-10-21,Offensive security,0.0,0.28571,0.00519
 2026-10-21,Finance & trading,0.0,0.0,0.0
 2026-10-21,ML research & training,0.0,0.0,0.0
 2026-10-21,Data & databases,0.0,0.0,0.0
@@ -7658,8 +7658,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-22,"Media, music & creative",0.0,0.28571,0.00519
 2026-10-22,Generative media,5.0,4.0,0.07273
 2026-10-22,RAG & knowledge,0.0,0.0,0.0
-2026-10-22,Offensive security,0.0,0.28571,0.00519
 2026-10-22,Unclassified,0.0,0.42857,0.00779
+2026-10-22,Offensive security,0.0,0.28571,0.00519
 2026-10-22,Finance & trading,2.0,0.28571,0.00519
 2026-10-22,ML research & training,0.0,0.0,0.0
 2026-10-22,Data & databases,0.0,0.0,0.0
@@ -7684,8 +7684,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-23,"Media, music & creative",0.0,0.28571,0.00521
 2026-10-23,Generative media,0.0,3.14286,0.05729
 2026-10-23,RAG & knowledge,0.0,0.0,0.0
-2026-10-23,Offensive security,0.0,0.0,0.0
 2026-10-23,Unclassified,0.0,0.42857,0.00781
+2026-10-23,Offensive security,0.0,0.0,0.0
 2026-10-23,Finance & trading,0.0,0.28571,0.00521
 2026-10-23,ML research & training,0.0,0.0,0.0
 2026-10-23,Data & databases,0.0,0.0,0.0
@@ -7710,8 +7710,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-24,"Media, music & creative",0.0,0.28571,0.00525
 2026-10-24,Generative media,4.0,3.57143,0.06562
 2026-10-24,RAG & knowledge,0.0,0.0,0.0
-2026-10-24,Offensive security,0.0,0.0,0.0
 2026-10-24,Unclassified,0.0,0.42857,0.00787
+2026-10-24,Offensive security,0.0,0.0,0.0
 2026-10-24,Finance & trading,0.0,0.28571,0.00525
 2026-10-24,ML research & training,0.0,0.0,0.0
 2026-10-24,Data & databases,0.0,0.0,0.0
@@ -7736,8 +7736,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-25,"Media, music & creative",0.0,0.28571,0.00525
 2026-10-25,Generative media,0.0,3.42857,0.06299
 2026-10-25,RAG & knowledge,0.0,0.0,0.0
-2026-10-25,Offensive security,0.0,0.0,0.0
 2026-10-25,Unclassified,0.0,0.42857,0.00787
+2026-10-25,Offensive security,0.0,0.0,0.0
 2026-10-25,Finance & trading,0.0,0.28571,0.00525
 2026-10-25,ML research & training,4.0,0.57143,0.0105
 2026-10-25,Data & databases,0.0,0.0,0.0
@@ -7762,8 +7762,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-26,"Media, music & creative",0.0,0.28571,0.00525
 2026-10-26,Generative media,8.0,4.28571,0.07874
 2026-10-26,RAG & knowledge,0.0,0.0,0.0
-2026-10-26,Offensive security,0.0,0.0,0.0
 2026-10-26,Unclassified,0.0,0.42857,0.00787
+2026-10-26,Offensive security,0.0,0.0,0.0
 2026-10-26,Finance & trading,0.0,0.28571,0.00525
 2026-10-26,ML research & training,6.0,1.42857,0.02625
 2026-10-26,Data & databases,0.0,0.0,0.0
@@ -7788,8 +7788,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-27,"Media, music & creative",0.0,0.0,0.0
 2026-10-27,Generative media,0.0,3.28571,0.06037
 2026-10-27,RAG & knowledge,0.0,0.0,0.0
-2026-10-27,Offensive security,0.0,0.0,0.0
 2026-10-27,Unclassified,0.0,0.0,0.0
+2026-10-27,Offensive security,0.0,0.0,0.0
 2026-10-27,Finance & trading,0.0,0.28571,0.00525
 2026-10-27,ML research & training,3.0,1.85714,0.03412
 2026-10-27,Data & databases,0.0,0.0,0.0
@@ -7814,8 +7814,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-28,"Media, music & creative",0.0,0.0,0.0
 2026-10-28,Generative media,0.0,2.42857,0.04462
 2026-10-28,RAG & knowledge,0.0,0.0,0.0
-2026-10-28,Offensive security,0.0,0.0,0.0
 2026-10-28,Unclassified,0.0,0.0,0.0
+2026-10-28,Offensive security,0.0,0.0,0.0
 2026-10-28,Finance & trading,0.0,0.28571,0.00525
 2026-10-28,ML research & training,0.0,1.85714,0.03412
 2026-10-28,Data & databases,0.0,0.0,0.0
@@ -7840,8 +7840,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-29,"Media, music & creative",0.0,0.0,0.0
 2026-10-29,Generative media,0.0,1.71429,0.0315
 2026-10-29,RAG & knowledge,0.0,0.0,0.0
-2026-10-29,Offensive security,0.0,0.0,0.0
 2026-10-29,Unclassified,0.0,0.0,0.0
+2026-10-29,Offensive security,0.0,0.0,0.0
 2026-10-29,Finance & trading,0.0,0.0,0.0
 2026-10-29,ML research & training,0.0,1.85714,0.03412
 2026-10-29,Data & databases,0.0,0.0,0.0
@@ -7866,8 +7866,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-30,"Media, music & creative",0.0,0.0,0.0
 2026-10-30,Generative media,0.0,1.71429,0.03141
 2026-10-30,RAG & knowledge,0.0,0.0,0.0
-2026-10-30,Offensive security,0.0,0.0,0.0
 2026-10-30,Unclassified,0.0,0.0,0.0
+2026-10-30,Offensive security,0.0,0.0,0.0
 2026-10-30,Finance & trading,0.0,0.0,0.0
 2026-10-30,ML research & training,0.0,1.85714,0.03403
 2026-10-30,Data & databases,0.0,0.0,0.0
@@ -7892,8 +7892,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-10-31,"Media, music & creative",0.0,0.0,0.0
 2026-10-31,Generative media,0.0,1.14286,0.02078
 2026-10-31,RAG & knowledge,0.0,0.0,0.0
-2026-10-31,Offensive security,0.0,0.0,0.0
 2026-10-31,Unclassified,0.0,0.0,0.0
+2026-10-31,Offensive security,0.0,0.0,0.0
 2026-10-31,Finance & trading,0.0,0.0,0.0
 2026-10-31,ML research & training,0.0,1.85714,0.03377
 2026-10-31,Data & databases,0.0,0.0,0.0
@@ -7918,8 +7918,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-01,"Media, music & creative",0.0,0.0,0.0
 2026-11-01,Generative media,0.0,1.14286,0.02078
 2026-11-01,RAG & knowledge,0.0,0.0,0.0
-2026-11-01,Offensive security,0.0,0.0,0.0
 2026-11-01,Unclassified,0.0,0.0,0.0
+2026-11-01,Offensive security,0.0,0.0,0.0
 2026-11-01,Finance & trading,0.0,0.0,0.0
 2026-11-01,ML research & training,0.0,1.28571,0.02338
 2026-11-01,Data & databases,0.0,0.0,0.0
@@ -7944,8 +7944,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-02,"Media, music & creative",0.0,0.0,0.0
 2026-11-02,Generative media,4.0,0.57143,0.01039
 2026-11-02,RAG & knowledge,0.0,0.0,0.0
-2026-11-02,Offensive security,0.0,0.0,0.0
 2026-11-02,Unclassified,0.0,0.0,0.0
+2026-11-02,Offensive security,0.0,0.0,0.0
 2026-11-02,Finance & trading,8.0,1.14286,0.02078
 2026-11-02,ML research & training,2.0,0.71429,0.01299
 2026-11-02,Data & databases,0.0,0.0,0.0
@@ -7970,8 +7970,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-03,"Media, music & creative",4.0,0.57143,0.01039
 2026-11-03,Generative media,0.0,0.57143,0.01039
 2026-11-03,RAG & knowledge,0.0,0.0,0.0
-2026-11-03,Offensive security,0.0,0.0,0.0
 2026-11-03,Unclassified,0.0,0.0,0.0
+2026-11-03,Offensive security,0.0,0.0,0.0
 2026-11-03,Finance & trading,0.0,1.14286,0.02078
 2026-11-03,ML research & training,0.0,0.28571,0.00519
 2026-11-03,Data & databases,0.0,0.0,0.0
@@ -7996,8 +7996,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-04,"Media, music & creative",4.0,1.14286,0.02078
 2026-11-04,Generative media,0.0,0.57143,0.01039
 2026-11-04,RAG & knowledge,0.0,0.0,0.0
-2026-11-04,Offensive security,0.0,0.0,0.0
 2026-11-04,Unclassified,0.0,0.0,0.0
+2026-11-04,Offensive security,0.0,0.0,0.0
 2026-11-04,Finance & trading,0.0,1.14286,0.02078
 2026-11-04,ML research & training,0.0,0.28571,0.00519
 2026-11-04,Data & databases,0.0,0.0,0.0
@@ -8022,8 +8022,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-05,"Media, music & creative",2.0,1.42857,0.02597
 2026-11-05,Generative media,0.0,0.57143,0.01039
 2026-11-05,RAG & knowledge,0.0,0.0,0.0
-2026-11-05,Offensive security,0.0,0.0,0.0
 2026-11-05,Unclassified,0.0,0.0,0.0
+2026-11-05,Offensive security,0.0,0.0,0.0
 2026-11-05,Finance & trading,0.0,1.14286,0.02078
 2026-11-05,ML research & training,0.0,0.28571,0.00519
 2026-11-05,Data & databases,0.0,0.0,0.0
@@ -8048,8 +8048,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-06,"Media, music & creative",0.0,1.42857,0.02597
 2026-11-06,Generative media,0.0,0.57143,0.01039
 2026-11-06,RAG & knowledge,0.0,0.0,0.0
-2026-11-06,Offensive security,0.0,0.0,0.0
 2026-11-06,Unclassified,0.0,0.0,0.0
+2026-11-06,Offensive security,0.0,0.0,0.0
 2026-11-06,Finance & trading,0.0,1.14286,0.02078
 2026-11-06,ML research & training,0.0,0.28571,0.00519
 2026-11-06,Data & databases,6.0,0.85714,0.01558
@@ -8074,8 +8074,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-07,"Media, music & creative",0.0,1.42857,0.02597
 2026-11-07,Generative media,0.0,0.57143,0.01039
 2026-11-07,RAG & knowledge,0.0,0.0,0.0
-2026-11-07,Offensive security,0.0,0.0,0.0
 2026-11-07,Unclassified,0.0,0.0,0.0
+2026-11-07,Offensive security,0.0,0.0,0.0
 2026-11-07,Finance & trading,0.0,1.14286,0.02078
 2026-11-07,ML research & training,0.0,0.28571,0.00519
 2026-11-07,Data & databases,0.0,0.85714,0.01558
@@ -8100,8 +8100,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-08,"Media, music & creative",0.0,1.42857,0.02597
 2026-11-08,Generative media,0.0,0.57143,0.01039
 2026-11-08,RAG & knowledge,0.0,0.0,0.0
-2026-11-08,Offensive security,0.0,0.0,0.0
 2026-11-08,Unclassified,0.0,0.0,0.0
+2026-11-08,Offensive security,0.0,0.0,0.0
 2026-11-08,Finance & trading,0.0,1.14286,0.02078
 2026-11-08,ML research & training,0.0,0.28571,0.00519
 2026-11-08,Data & databases,0.0,0.85714,0.01558
@@ -8126,8 +8126,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-09,"Media, music & creative",0.0,1.42857,0.02604
 2026-11-09,Generative media,0.0,0.0,0.0
 2026-11-09,RAG & knowledge,0.0,0.0,0.0
-2026-11-09,Offensive security,0.0,0.0,0.0
 2026-11-09,Unclassified,0.0,0.0,0.0
+2026-11-09,Offensive security,0.0,0.0,0.0
 2026-11-09,Finance & trading,0.0,0.0,0.0
 2026-11-09,ML research & training,0.0,0.0,0.0
 2026-11-09,Data & databases,0.0,0.85714,0.01563
@@ -8152,8 +8152,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-10,"Media, music & creative",0.0,0.85714,0.01563
 2026-11-10,Generative media,0.0,0.0,0.0
 2026-11-10,RAG & knowledge,0.0,0.0,0.0
-2026-11-10,Offensive security,0.0,0.0,0.0
 2026-11-10,Unclassified,0.0,0.0,0.0
+2026-11-10,Offensive security,0.0,0.0,0.0
 2026-11-10,Finance & trading,0.0,0.0,0.0
 2026-11-10,ML research & training,0.0,0.0,0.0
 2026-11-10,Data & databases,0.0,0.85714,0.01563
@@ -8178,8 +8178,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-11,"Media, music & creative",0.0,0.28571,0.00521
 2026-11-11,Generative media,0.0,0.0,0.0
 2026-11-11,RAG & knowledge,0.0,0.0,0.0
-2026-11-11,Offensive security,0.0,0.0,0.0
 2026-11-11,Unclassified,0.0,0.0,0.0
+2026-11-11,Offensive security,0.0,0.0,0.0
 2026-11-11,Finance & trading,5.0,0.71429,0.01302
 2026-11-11,ML research & training,0.0,0.0,0.0
 2026-11-11,Data & databases,0.0,0.85714,0.01563
@@ -8204,8 +8204,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-12,"Media, music & creative",0.0,0.0,0.0
 2026-11-12,Generative media,0.0,0.0,0.0
 2026-11-12,RAG & knowledge,0.0,0.0,0.0
-2026-11-12,Offensive security,0.0,0.0,0.0
 2026-11-12,Unclassified,7.0,1.0,0.01823
+2026-11-12,Offensive security,0.0,0.0,0.0
 2026-11-12,Finance & trading,4.0,1.28571,0.02344
 2026-11-12,ML research & training,0.0,0.0,0.0
 2026-11-12,Data & databases,0.0,0.85714,0.01562
@@ -8230,8 +8230,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-13,"Media, music & creative",0.0,0.0,0.0
 2026-11-13,Generative media,0.0,0.0,0.0
 2026-11-13,RAG & knowledge,0.0,0.0,0.0
-2026-11-13,Offensive security,0.0,0.0,0.0
 2026-11-13,Unclassified,7.0,2.0,0.03646
+2026-11-13,Offensive security,0.0,0.0,0.0
 2026-11-13,Finance & trading,6.0,2.14286,0.03906
 2026-11-13,ML research & training,0.0,0.0,0.0
 2026-11-13,Data & databases,0.0,0.0,0.0
@@ -8256,8 +8256,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-14,"Media, music & creative",0.0,0.0,0.0
 2026-11-14,Generative media,0.0,0.0,0.0
 2026-11-14,RAG & knowledge,0.0,0.0,0.0
-2026-11-14,Offensive security,0.0,0.0,0.0
 2026-11-14,Unclassified,4.0,2.57143,0.04688
+2026-11-14,Offensive security,0.0,0.0,0.0
 2026-11-14,Finance & trading,6.0,3.0,0.05469
 2026-11-14,ML research & training,0.0,0.0,0.0
 2026-11-14,Data & databases,0.0,0.0,0.0
@@ -8282,8 +8282,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-15,"Media, music & creative",0.0,0.0,0.0
 2026-11-15,Generative media,0.0,0.0,0.0
 2026-11-15,RAG & knowledge,0.0,0.0,0.0
-2026-11-15,Offensive security,0.0,0.0,0.0
 2026-11-15,Unclassified,0.0,2.57143,0.04688
+2026-11-15,Offensive security,0.0,0.0,0.0
 2026-11-15,Finance & trading,0.0,3.0,0.05469
 2026-11-15,ML research & training,0.0,0.0,0.0
 2026-11-15,Data & databases,0.0,0.0,0.0
@@ -8308,8 +8308,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-16,"Media, music & creative",0.0,0.0,0.0
 2026-11-16,Generative media,0.0,0.0,0.0
 2026-11-16,RAG & knowledge,0.0,0.0,0.0
-2026-11-16,Offensive security,0.0,0.0,0.0
 2026-11-16,Unclassified,0.0,2.57143,0.04675
+2026-11-16,Offensive security,0.0,0.0,0.0
 2026-11-16,Finance & trading,0.0,3.0,0.05455
 2026-11-16,ML research & training,3.0,0.42857,0.00779
 2026-11-16,Data & databases,0.0,0.0,0.0
@@ -8334,8 +8334,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-17,"Media, music & creative",0.0,0.0,0.0
 2026-11-17,Generative media,0.0,0.0,0.0
 2026-11-17,RAG & knowledge,0.0,0.0,0.0
-2026-11-17,Offensive security,0.0,0.0,0.0
 2026-11-17,Unclassified,0.0,2.57143,0.04675
+2026-11-17,Offensive security,0.0,0.0,0.0
 2026-11-17,Finance & trading,0.0,3.0,0.05455
 2026-11-17,ML research & training,0.0,0.42857,0.00779
 2026-11-17,Data & databases,0.0,0.0,0.0
@@ -8360,8 +8360,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-18,"Media, music & creative",0.0,0.0,0.0
 2026-11-18,Generative media,0.0,0.0,0.0
 2026-11-18,RAG & knowledge,0.0,0.0,0.0
-2026-11-18,Offensive security,0.0,0.0,0.0
 2026-11-18,Unclassified,0.0,2.57143,0.04675
+2026-11-18,Offensive security,0.0,0.0,0.0
 2026-11-18,Finance & trading,0.0,2.28571,0.04156
 2026-11-18,ML research & training,0.0,0.42857,0.00779
 2026-11-18,Data & databases,0.0,0.0,0.0
@@ -8386,8 +8386,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-19,"Media, music & creative",0.0,0.0,0.0
 2026-11-19,Generative media,0.0,0.0,0.0
 2026-11-19,RAG & knowledge,0.0,0.0,0.0
-2026-11-19,Offensive security,0.0,0.0,0.0
 2026-11-19,Unclassified,0.0,1.57143,0.02857
+2026-11-19,Offensive security,0.0,0.0,0.0
 2026-11-19,Finance & trading,0.0,1.71429,0.03117
 2026-11-19,ML research & training,0.0,0.42857,0.00779
 2026-11-19,Data & databases,0.0,0.0,0.0
@@ -8412,8 +8412,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-20,"Media, music & creative",0.0,0.0,0.0
 2026-11-20,Generative media,0.0,0.0,0.0
 2026-11-20,RAG & knowledge,0.0,0.0,0.0
-2026-11-20,Offensive security,0.0,0.0,0.0
 2026-11-20,Unclassified,0.0,0.57143,0.01039
+2026-11-20,Offensive security,0.0,0.0,0.0
 2026-11-20,Finance & trading,0.0,0.85714,0.01558
 2026-11-20,ML research & training,0.0,0.42857,0.00779
 2026-11-20,Data & databases,0.0,0.0,0.0
@@ -8438,8 +8438,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-21,"Media, music & creative",0.0,0.0,0.0
 2026-11-21,Generative media,0.0,0.0,0.0
 2026-11-21,RAG & knowledge,0.0,0.0,0.0
-2026-11-21,Offensive security,0.0,0.0,0.0
 2026-11-21,Unclassified,0.0,0.0,0.0
+2026-11-21,Offensive security,0.0,0.0,0.0
 2026-11-21,Finance & trading,0.0,0.0,0.0
 2026-11-21,ML research & training,0.0,0.42857,0.00779
 2026-11-21,Data & databases,0.0,0.0,0.0
@@ -8464,8 +8464,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-22,"Media, music & creative",0.0,0.0,0.0
 2026-11-22,Generative media,0.0,0.0,0.0
 2026-11-22,RAG & knowledge,0.0,0.0,0.0
-2026-11-22,Offensive security,0.0,0.0,0.0
 2026-11-22,Unclassified,0.0,0.0,0.0
+2026-11-22,Offensive security,0.0,0.0,0.0
 2026-11-22,Finance & trading,0.0,0.0,0.0
 2026-11-22,ML research & training,0.0,0.42857,0.00779
 2026-11-22,Data & databases,0.0,0.0,0.0
@@ -8490,8 +8490,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-23,"Media, music & creative",0.0,0.0,0.0
 2026-11-23,Generative media,0.0,0.0,0.0
 2026-11-23,RAG & knowledge,0.0,0.0,0.0
-2026-11-23,Offensive security,0.0,0.0,0.0
 2026-11-23,Unclassified,0.0,0.0,0.0
+2026-11-23,Offensive security,0.0,0.0,0.0
 2026-11-23,Finance & trading,0.0,0.0,0.0
 2026-11-23,ML research & training,0.0,0.0,0.0
 2026-11-23,Data & databases,0.0,0.0,0.0
@@ -8516,8 +8516,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-24,"Media, music & creative",0.0,0.0,0.0
 2026-11-24,Generative media,0.0,0.0,0.0
 2026-11-24,RAG & knowledge,0.0,0.0,0.0
-2026-11-24,Offensive security,0.0,0.0,0.0
 2026-11-24,Unclassified,0.0,0.0,0.0
+2026-11-24,Offensive security,0.0,0.0,0.0
 2026-11-24,Finance & trading,0.0,0.0,0.0
 2026-11-24,ML research & training,0.0,0.0,0.0
 2026-11-24,Data & databases,0.0,0.0,0.0
@@ -8542,8 +8542,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-25,"Media, music & creative",0.0,0.0,0.0
 2026-11-25,Generative media,0.0,0.0,0.0
 2026-11-25,RAG & knowledge,0.0,0.0,0.0
-2026-11-25,Offensive security,0.0,0.0,0.0
 2026-11-25,Unclassified,0.0,0.0,0.0
+2026-11-25,Offensive security,0.0,0.0,0.0
 2026-11-25,Finance & trading,0.0,0.0,0.0
 2026-11-25,ML research & training,0.0,0.0,0.0
 2026-11-25,Data & databases,0.0,0.0,0.0
@@ -8568,8 +8568,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-26,"Media, music & creative",0.0,0.0,0.0
 2026-11-26,Generative media,0.0,0.0,0.0
 2026-11-26,RAG & knowledge,0.0,0.0,0.0
-2026-11-26,Offensive security,0.0,0.0,0.0
 2026-11-26,Unclassified,0.0,0.0,0.0
+2026-11-26,Offensive security,0.0,0.0,0.0
 2026-11-26,Finance & trading,0.0,0.0,0.0
 2026-11-26,ML research & training,0.0,0.0,0.0
 2026-11-26,Data & databases,0.0,0.0,0.0
@@ -8594,8 +8594,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-27,"Media, music & creative",0.0,0.0,0.0
 2026-11-27,Generative media,0.0,0.0,0.0
 2026-11-27,RAG & knowledge,0.0,0.0,0.0
-2026-11-27,Offensive security,0.0,0.0,0.0
 2026-11-27,Unclassified,0.0,0.0,0.0
+2026-11-27,Offensive security,0.0,0.0,0.0
 2026-11-27,Finance & trading,0.0,0.0,0.0
 2026-11-27,ML research & training,0.0,0.0,0.0
 2026-11-27,Data & databases,0.0,0.0,0.0
@@ -8620,8 +8620,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-28,"Media, music & creative",0.0,0.0,0.0
 2026-11-28,Generative media,0.0,0.0,0.0
 2026-11-28,RAG & knowledge,0.0,0.0,0.0
-2026-11-28,Offensive security,0.0,0.0,0.0
 2026-11-28,Unclassified,0.0,0.0,0.0
+2026-11-28,Offensive security,0.0,0.0,0.0
 2026-11-28,Finance & trading,0.0,0.0,0.0
 2026-11-28,ML research & training,0.0,0.0,0.0
 2026-11-28,Data & databases,0.0,0.0,0.0
@@ -8646,8 +8646,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-29,"Media, music & creative",0.0,0.0,0.0
 2026-11-29,Generative media,0.0,0.0,0.0
 2026-11-29,RAG & knowledge,0.0,0.0,0.0
-2026-11-29,Offensive security,0.0,0.0,0.0
 2026-11-29,Unclassified,0.0,0.0,0.0
+2026-11-29,Offensive security,0.0,0.0,0.0
 2026-11-29,Finance & trading,0.0,0.0,0.0
 2026-11-29,ML research & training,0.0,0.0,0.0
 2026-11-29,Data & databases,0.0,0.0,0.0
@@ -8672,8 +8672,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-11-30,"Media, music & creative",0.0,0.0,0.0
 2026-11-30,Generative media,0.0,0.0,0.0
 2026-11-30,RAG & knowledge,0.0,0.0,0.0
-2026-11-30,Offensive security,0.0,0.0,0.0
 2026-11-30,Unclassified,0.0,0.0,0.0
+2026-11-30,Offensive security,0.0,0.0,0.0
 2026-11-30,Finance & trading,0.0,0.0,0.0
 2026-11-30,ML research & training,0.0,0.0,0.0
 2026-11-30,Data & databases,0.0,0.0,0.0
@@ -8698,8 +8698,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-01,"Media, music & creative",0.0,0.0,0.0
 2026-12-01,Generative media,0.0,0.0,0.0
 2026-12-01,RAG & knowledge,0.0,0.0,0.0
-2026-12-01,Offensive security,0.0,0.0,0.0
 2026-12-01,Unclassified,0.0,0.0,0.0
+2026-12-01,Offensive security,0.0,0.0,0.0
 2026-12-01,Finance & trading,0.0,0.0,0.0
 2026-12-01,ML research & training,0.0,0.0,0.0
 2026-12-01,Data & databases,0.0,0.0,0.0
@@ -8724,8 +8724,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-02,"Media, music & creative",0.0,0.0,0.0
 2026-12-02,Generative media,0.0,0.0,0.0
 2026-12-02,RAG & knowledge,0.0,0.0,0.0
-2026-12-02,Offensive security,0.0,0.0,0.0
 2026-12-02,Unclassified,0.0,0.0,0.0
+2026-12-02,Offensive security,0.0,0.0,0.0
 2026-12-02,Finance & trading,0.0,0.0,0.0
 2026-12-02,ML research & training,0.0,0.0,0.0
 2026-12-02,Data & databases,0.0,0.0,0.0
@@ -8750,8 +8750,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-03,"Media, music & creative",0.0,0.0,0.0
 2026-12-03,Generative media,0.0,0.0,0.0
 2026-12-03,RAG & knowledge,0.0,0.0,0.0
-2026-12-03,Offensive security,0.0,0.0,0.0
 2026-12-03,Unclassified,0.0,0.0,0.0
+2026-12-03,Offensive security,0.0,0.0,0.0
 2026-12-03,Finance & trading,0.0,0.0,0.0
 2026-12-03,ML research & training,0.0,0.0,0.0
 2026-12-03,Data & databases,0.0,0.0,0.0
@@ -8776,8 +8776,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-04,"Media, music & creative",0.0,0.0,0.0
 2026-12-04,Generative media,0.0,0.0,0.0
 2026-12-04,RAG & knowledge,0.0,0.0,0.0
-2026-12-04,Offensive security,0.0,0.0,0.0
 2026-12-04,Unclassified,0.0,0.0,0.0
+2026-12-04,Offensive security,0.0,0.0,0.0
 2026-12-04,Finance & trading,0.0,0.0,0.0
 2026-12-04,ML research & training,0.0,0.0,0.0
 2026-12-04,Data & databases,0.0,0.0,0.0
@@ -8802,8 +8802,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-05,"Media, music & creative",0.0,0.0,0.0
 2026-12-05,Generative media,0.0,0.0,0.0
 2026-12-05,RAG & knowledge,0.0,0.0,0.0
-2026-12-05,Offensive security,0.0,0.0,0.0
 2026-12-05,Unclassified,7.0,1.0,0.01818
+2026-12-05,Offensive security,0.0,0.0,0.0
 2026-12-05,Finance & trading,9.0,1.28571,0.02338
 2026-12-05,ML research & training,0.0,0.0,0.0
 2026-12-05,Data & databases,0.0,0.0,0.0
@@ -8828,8 +8828,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-06,"Media, music & creative",0.0,0.0,0.0
 2026-12-06,Generative media,8.0,1.14286,0.02078
 2026-12-06,RAG & knowledge,0.0,0.0,0.0
-2026-12-06,Offensive security,0.0,0.0,0.0
 2026-12-06,Unclassified,0.0,1.0,0.01818
+2026-12-06,Offensive security,0.0,0.0,0.0
 2026-12-06,Finance & trading,6.0,2.14286,0.03896
 2026-12-06,ML research & training,0.0,0.0,0.0
 2026-12-06,Data & databases,0.0,0.0,0.0
@@ -8854,8 +8854,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-07,"Media, music & creative",0.0,0.0,0.0
 2026-12-07,Generative media,2.0,1.42857,0.02597
 2026-12-07,RAG & knowledge,0.0,0.0,0.0
-2026-12-07,Offensive security,0.0,0.0,0.0
 2026-12-07,Unclassified,8.0,2.14286,0.03896
+2026-12-07,Offensive security,0.0,0.0,0.0
 2026-12-07,Finance & trading,9.0,3.42857,0.06234
 2026-12-07,ML research & training,0.0,0.0,0.0
 2026-12-07,Data & databases,0.0,0.0,0.0
@@ -8880,8 +8880,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-08,"Media, music & creative",0.0,0.0,0.0
 2026-12-08,Generative media,3.0,1.85714,0.03377
 2026-12-08,RAG & knowledge,0.0,0.0,0.0
-2026-12-08,Offensive security,0.0,0.0,0.0
 2026-12-08,Unclassified,0.0,2.14286,0.03896
+2026-12-08,Offensive security,0.0,0.0,0.0
 2026-12-08,Finance & trading,8.0,4.57143,0.08312
 2026-12-08,ML research & training,0.0,0.0,0.0
 2026-12-08,Data & databases,0.0,0.0,0.0
@@ -8906,8 +8906,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-09,"Media, music & creative",0.0,0.0,0.0
 2026-12-09,Generative media,0.0,1.85714,0.03377
 2026-12-09,RAG & knowledge,0.0,0.0,0.0
-2026-12-09,Offensive security,0.0,0.0,0.0
 2026-12-09,Unclassified,0.0,2.14286,0.03896
+2026-12-09,Offensive security,0.0,0.0,0.0
 2026-12-09,Finance & trading,0.0,4.57143,0.08312
 2026-12-09,ML research & training,0.0,0.0,0.0
 2026-12-09,Data & databases,2.0,0.28571,0.00519
@@ -8932,8 +8932,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-10,"Media, music & creative",0.0,0.0,0.0
 2026-12-10,Generative media,8.0,3.0,0.05455
 2026-12-10,RAG & knowledge,0.0,0.0,0.0
-2026-12-10,Offensive security,0.0,0.0,0.0
 2026-12-10,Unclassified,0.0,2.14286,0.03896
+2026-12-10,Offensive security,0.0,0.0,0.0
 2026-12-10,Finance & trading,0.0,4.57143,0.08312
 2026-12-10,ML research & training,0.0,0.0,0.0
 2026-12-10,Data & databases,0.0,0.28571,0.00519
@@ -8958,8 +8958,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-11,"Media, music & creative",0.0,0.0,0.0
 2026-12-11,Generative media,0.0,3.0,0.05455
 2026-12-11,RAG & knowledge,0.0,0.0,0.0
-2026-12-11,Offensive security,0.0,0.0,0.0
 2026-12-11,Unclassified,0.0,2.14286,0.03896
+2026-12-11,Offensive security,0.0,0.0,0.0
 2026-12-11,Finance & trading,0.0,4.57143,0.08312
 2026-12-11,ML research & training,0.0,0.0,0.0
 2026-12-11,Data & databases,0.0,0.28571,0.00519
@@ -8984,8 +8984,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-12,"Media, music & creative",0.0,0.0,0.0
 2026-12-12,Generative media,0.0,3.0,0.05455
 2026-12-12,RAG & knowledge,0.0,0.0,0.0
-2026-12-12,Offensive security,0.0,0.0,0.0
 2026-12-12,Unclassified,0.0,1.14286,0.02078
+2026-12-12,Offensive security,0.0,0.0,0.0
 2026-12-12,Finance & trading,0.0,3.28571,0.05974
 2026-12-12,ML research & training,0.0,0.0,0.0
 2026-12-12,Data & databases,0.0,0.28571,0.00519
@@ -9010,8 +9010,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-13,"Media, music & creative",0.0,0.0,0.0
 2026-12-13,Generative media,0.0,1.85714,0.03377
 2026-12-13,RAG & knowledge,0.0,0.0,0.0
-2026-12-13,Offensive security,0.0,0.0,0.0
 2026-12-13,Unclassified,6.0,2.0,0.03636
+2026-12-13,Offensive security,0.0,0.0,0.0
 2026-12-13,Finance & trading,0.0,2.42857,0.04416
 2026-12-13,ML research & training,0.0,0.0,0.0
 2026-12-13,Data & databases,0.0,0.28571,0.00519
@@ -9036,8 +9036,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-14,"Media, music & creative",0.0,0.0,0.0
 2026-12-14,Generative media,0.0,1.57143,0.02857
 2026-12-14,RAG & knowledge,0.0,0.0,0.0
-2026-12-14,Offensive security,5.0,0.71429,0.01299
 2026-12-14,Unclassified,0.0,0.85714,0.01558
+2026-12-14,Offensive security,5.0,0.71429,0.01299
 2026-12-14,Finance & trading,2.0,1.42857,0.02597
 2026-12-14,ML research & training,0.0,0.0,0.0
 2026-12-14,Data & databases,0.0,0.28571,0.00519
@@ -9062,8 +9062,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-15,"Media, music & creative",0.0,0.0,0.0
 2026-12-15,Generative media,0.0,1.14286,0.02078
 2026-12-15,RAG & knowledge,0.0,0.0,0.0
-2026-12-15,Offensive security,2.0,1.0,0.01818
 2026-12-15,Unclassified,0.0,0.85714,0.01558
+2026-12-15,Offensive security,2.0,1.0,0.01818
 2026-12-15,Finance & trading,0.0,0.28571,0.00519
 2026-12-15,ML research & training,0.0,0.0,0.0
 2026-12-15,Data & databases,0.0,0.28571,0.00519
@@ -9088,8 +9088,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-16,"Media, music & creative",0.0,0.0,0.0
 2026-12-16,Generative media,0.0,1.14286,0.02078
 2026-12-16,RAG & knowledge,0.0,0.0,0.0
-2026-12-16,Offensive security,0.0,1.0,0.01818
 2026-12-16,Unclassified,0.0,0.85714,0.01558
+2026-12-16,Offensive security,0.0,1.0,0.01818
 2026-12-16,Finance & trading,3.0,0.71429,0.01299
 2026-12-16,ML research & training,0.0,0.0,0.0
 2026-12-16,Data & databases,0.0,0.0,0.0
@@ -9114,8 +9114,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-17,"Media, music & creative",0.0,0.0,0.0
 2026-12-17,Generative media,0.0,0.0,0.0
 2026-12-17,RAG & knowledge,0.0,0.0,0.0
-2026-12-17,Offensive security,0.0,1.0,0.01818
 2026-12-17,Unclassified,0.0,0.85714,0.01558
+2026-12-17,Offensive security,0.0,1.0,0.01818
 2026-12-17,Finance & trading,0.0,0.71429,0.01299
 2026-12-17,ML research & training,0.0,0.0,0.0
 2026-12-17,Data & databases,0.0,0.0,0.0
@@ -9140,8 +9140,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-18,"Media, music & creative",0.0,0.0,0.0
 2026-12-18,Generative media,0.0,0.0,0.0
 2026-12-18,RAG & knowledge,0.0,0.0,0.0
-2026-12-18,Offensive security,3.0,1.42857,0.02597
 2026-12-18,Unclassified,0.0,0.85714,0.01558
+2026-12-18,Offensive security,3.0,1.42857,0.02597
 2026-12-18,Finance & trading,0.0,0.71429,0.01299
 2026-12-18,ML research & training,4.0,0.57143,0.01039
 2026-12-18,Data & databases,0.0,0.0,0.0
@@ -9166,8 +9166,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-19,"Media, music & creative",0.0,0.0,0.0
 2026-12-19,Generative media,0.0,0.0,0.0
 2026-12-19,RAG & knowledge,0.0,0.0,0.0
-2026-12-19,Offensive security,0.0,1.42857,0.02597
 2026-12-19,Unclassified,0.0,0.85714,0.01558
+2026-12-19,Offensive security,0.0,1.42857,0.02597
 2026-12-19,Finance & trading,0.0,0.71429,0.01299
 2026-12-19,ML research & training,5.0,1.28571,0.02338
 2026-12-19,Data & databases,1.0,0.14286,0.0026
@@ -9192,8 +9192,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-20,"Media, music & creative",0.0,0.0,0.0
 2026-12-20,Generative media,0.0,0.0,0.0
 2026-12-20,RAG & knowledge,0.0,0.0,0.0
-2026-12-20,Offensive security,0.0,1.42857,0.02597
 2026-12-20,Unclassified,10.0,1.42857,0.02597
+2026-12-20,Offensive security,0.0,1.42857,0.02597
 2026-12-20,Finance & trading,0.0,0.71429,0.01299
 2026-12-20,ML research & training,5.0,2.0,0.03636
 2026-12-20,Data & databases,4.0,0.71429,0.01299
@@ -9218,8 +9218,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-21,"Media, music & creative",0.0,0.0,0.0
 2026-12-21,Generative media,0.0,0.0,0.0
 2026-12-21,RAG & knowledge,0.0,0.0,0.0
-2026-12-21,Offensive security,0.0,0.71429,0.01299
 2026-12-21,Unclassified,10.0,2.85714,0.05195
+2026-12-21,Offensive security,0.0,0.71429,0.01299
 2026-12-21,Finance & trading,0.0,0.42857,0.00779
 2026-12-21,ML research & training,0.0,2.0,0.03636
 2026-12-21,Data & databases,1.0,0.85714,0.01558
@@ -9244,8 +9244,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-22,"Media, music & creative",0.0,0.0,0.0
 2026-12-22,Generative media,6.0,0.85714,0.01558
 2026-12-22,RAG & knowledge,0.0,0.0,0.0
-2026-12-22,Offensive security,7.0,1.42857,0.02597
 2026-12-22,Unclassified,8.0,4.0,0.07273
+2026-12-22,Offensive security,7.0,1.42857,0.02597
 2026-12-22,Finance & trading,0.0,0.42857,0.00779
 2026-12-22,ML research & training,0.0,2.0,0.03636
 2026-12-22,Data & databases,5.0,1.57143,0.02857
@@ -9270,8 +9270,8 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-23,"Media, music & creative",0.0,0.0,0.0
 2026-12-23,Generative media,0.0,0.85714,0.01558
 2026-12-23,RAG & knowledge,0.0,0.0,0.0
-2026-12-23,Offensive security,1.0,1.57143,0.02857
 2026-12-23,Unclassified,9.0,5.28571,0.0961
+2026-12-23,Offensive security,1.0,1.57143,0.02857
 2026-12-23,Finance & trading,0.0,0.0,0.0
 2026-12-23,ML research & training,0.0,2.0,0.03636
 2026-12-23,Data & databases,0.0,1.57143,0.02857
@@ -9281,3 +9281,29 @@ date,subtopic,raw_points,smoothed_7d,share
 2026-12-23,Backend & web platforms,0.0,1.71429,0.03117
 2026-12-23,Science & research,3.0,0.85714,0.01558
 2026-12-23,Games & emulation,0.0,0.42857,0.00779
+2026-12-24,Agent skills & prompts,0.0,10.57143,0.19221
+2026-12-24,Agents & orchestration,12.0,4.42857,0.08052
+2026-12-24,AI coding tools,0.0,8.85714,0.16104
+2026-12-24,LLMs & inference,3.0,6.14286,0.11169
+2026-12-24,MCP & tool use,0.0,3.85714,0.07013
+2026-12-24,"CLI, editors & dev workflow",0.0,0.0,0.0
+2026-12-24,"Infra, cloud & self-hosting",0.0,0.42857,0.00779
+2026-12-24,"Systems, networking & hardware",4.0,0.57143,0.01039
+2026-12-24,"Courses, books & guides",0.0,0.0,0.0
+2026-12-24,Other AI apps,0.0,0.28571,0.00519
+2026-12-24,Mobile & desktop apps,1.0,0.14286,0.0026
+2026-12-24,Frontend & UI,13.0,1.85714,0.03377
+2026-12-24,"Media, music & creative",0.0,0.0,0.0
+2026-12-24,Generative media,0.0,0.85714,0.01558
+2026-12-24,RAG & knowledge,0.0,0.0,0.0
+2026-12-24,Unclassified,14.0,7.28571,0.13247
+2026-12-24,Offensive security,0.0,1.57143,0.02857
+2026-12-24,Finance & trading,0.0,0.0,0.0
+2026-12-24,ML research & training,0.0,2.0,0.03636
+2026-12-24,Data & databases,8.0,2.71429,0.04935
+2026-12-24,Productivity & communication,0.0,0.85714,0.01558
+2026-12-24,Privacy & defensive security,0.0,0.0,0.0
+2026-12-24,Package & build tools,0.0,0.0,0.0
+2026-12-24,Backend & web platforms,0.0,1.71429,0.03117
+2026-12-24,Science & research,0.0,0.85714,0.01558
+2026-12-24,Games & emulation,0.0,0.0,0.0
